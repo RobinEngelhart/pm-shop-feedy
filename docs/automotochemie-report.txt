@@ -1,13 +1,13 @@
 Dodavatel: Automotochemie (Drive)
-Položek ve feedu dodavatele: 1169
-Produktů ve výstupu: 889 (z toho bez skladu: 156)
-Cena z doporučené/prodejní ceny dodavatele: 0, cena z koeficientu: 889
+Položek ve feedu dodavatele: 1170
+Produktů ve výstupu: 891 (z toho bez skladu: 156)
+Cena z doporučené/prodejní ceny dodavatele: 0, cena z koeficientu: 891
 Zboží jen pro dospělé (18+): 0
-Viditelnost v e-shopu: {'visible': 733, 'hidden': 156}
+Viditelnost v e-shopu: {'visible': 735, 'hidden': 156}
 Ruční ceny z ceny-rucne.csv: 0
 Zmizelo z feedu dodavatele – ponecháno se skladem 0: 0, vypuštěno po lhůtě: 0
 
-Vyřazené položky (280):
+Vyřazené položky (279):
   - CS10P Přísada pro utěsnění chladící soustavy - kapalina (355 ml) – nákupní cena je 0 nebo chybí
   - 21304 Těsnící přísada do posilovače řízení (355 ml) – nákupní cena je 0 nebo chybí
   - 15209 Kompletní ošetření palivové soustavy diesel na 132 litrů phm (355 ml) – nákupní cena je 0 nebo chybí
@@ -19,7 +19,6 @@ Vyřazené položky (280):
   - 10270 Bandáž na opravu potrubí výfuku – nákupní cena je 0 nebo chybí
   - 30207 Čistič plátěné a vinylové střechy kabrioletu – nákupní cena je 0 nebo chybí
   - 30216 Auto speed detailr – nákupní cena je 0 nebo chybí
-  - 30247 Graphene Detailer Spray – nákupní cena je 0 nebo chybí
   - 21204 Čistič vstřikovacích trysek Benzín – nákupní cena je 0 nebo chybí
   - 30577 Čistič exterieru aut – nákupní cena je 0 nebo chybí
   - 230373 PAK 303 WW 50 – nákupní cena je 0 nebo chybí

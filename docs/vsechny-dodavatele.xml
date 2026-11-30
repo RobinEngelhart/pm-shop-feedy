@@ -13970,32 +13970,6 @@ Je to jen drobný dárek od vás, ale velký výbuch radosti pro toho, kdo jej d
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Pěnivá a šumivá bomba do koupele 80 g - Rex</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Šumivá bomba ve tvaru Tyranosaura Rexe vezme děti zpět v čase na pradávné dobrodružství s dinosaury. S naší bombou ve tvaru hrošíka budou děti koupání milovat.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Šumivá bomba ve tvaru Tyranosaura Rexe vezme děti zpět v čase na pradávné dobrodružství s dinosaury. S naší bombou ve tvaru hrošíka budou děti koupání milovat.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC210431-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/11/BC210431.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC210431</CODE>
-    <EAN>8595590770874</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>109.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Pěnivá a šumivá bomba do koupele 80 g - Dino</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Šumivá bomba ve tvaru dinosaura vezme děti zpět v čase na pradávné dobrodružství s bájnými zvířaty. S naší bombou ve tvaru stegosaura budou děti koupání milovat a v pěnovém království si užijí spoustu legrace.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Šumivá bomba ve tvaru dinosaura vezme děti zpět v čase na pradávné dobrodružství s bájnými zvířaty. S naší bombou ve tvaru stegosaura budou děti koupání milovat a v pěnovém království si užijí spoustu legrace.&lt;/p&gt;</DESCRIPTION>
@@ -40104,34 +40078,6 @@ Ušatý parťák do školy a školky na všechna dobrodružství tam i venku! Ve
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Vánoční plechový box - Vánoční vesnička</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Krásný vánoční dárek pro chvíle pohody. Nadělte svým blízkým pohodu a klid s naším vánočním plechovým boxem. Vděčný dárek pro rodinu nebo přátele. Plechovou dozu pak může obdarovaný použít na vánoční cukroví.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Krásný vánoční dárek pro chvíle pohody. Nadělte svým blízkým pohodu a klid s naším vánočním plechovým boxem. Vděčný dárek pro rodinu nebo přátele. Plechovou dozu pak může obdarovaný použít na vánoční cukroví.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Daruj Bednu</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC220236-vanoce-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/plech-box-ruzovy2.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/plech.-box-ruzovy.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/plech-box-ruzovy3.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC220236</CODE>
-    <EAN>8595590774100</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>399.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Kovový etažér ve tvaru stromku na čajové svíčky</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Vytvořte si doma jedinečnou vánoční atmosféru pomocí kovového etažéru ve tvaru vánočního stromku na čajové svíčky. Dno stromku si můžete ozdobit zelenými větvičkami s šiškami (které nejsou součástí…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Vytvořte si doma jedinečnou vánoční atmosféru pomocí kovového etažéru ve tvaru vánočního stromku na čajové svíčky. Dno stromku si můžete ozdobit zelenými větvičkami s šiškami (které nejsou součástí balení) nebo si jej vystlat vánočním cukrovím.&lt;/p&gt;</DESCRIPTION>
@@ -47553,127 +47499,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Dárková sada maxi hrnek 450 ml a čajový domek - radost</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Nádherná sada pro milovníky hrnků a čaje. Tímto dárkem uděláte radost naprosto každému. Barevnost hrnečku dle aktuální nabídky.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>Nádherná sada pro milovníky hrnků a čaje. Tímto dárkem uděláte radost naprosto každému.
-
-&lt;strong&gt;Barevnost hrnečku dle aktuální nabídky.&lt;/strong&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC240179-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240179_hrnek_radost.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240179_hrnek_radost_B.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/radost_tmavy_hrnek.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/Q99000110_maxi_hrnky.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC240179</CODE>
-    <EAN>8595590728509</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>259.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dárková sada maxi hrnek 450 ml a čajový domek - Vánoce</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Užívejte si Vánoce s touto jedinečnou sadou, která potěší každého milovníka pohody! Barevnost hrnečku dle aktuální nabídky.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Užívejte si Vánoce s touto jedinečnou sadou, která potěší každého milovníka pohody!&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Barevnost hrnečku dle aktuální nabídky.&lt;/strong&gt;&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC240180-vanoce-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240180_hrnek_vanoce.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240180_hrnek_vanoce_B.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/Q99000110_maxi_hrnky.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC240180</CODE>
-    <EAN>8595590728516</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>259.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dárková sada maxi hrnek 450 ml a čajový domek - štěstí</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Tento jedinečný set je pečlivě zabalený v celofánu a ozdobený mašlí, což z něj činí skvělý dárek. Kterým vždy vykouzlíte úsměv na rtu obdarovanému. Barevnost hrnečku dle aktuální nabídky.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>Tento jedinečný set je pečlivě zabalený v celofánu a ozdobený mašlí, což z něj činí skvělý dárek. Kterým vždy vykouzlíte úsměv na rtu obdarovanému.
-
-&lt;strong&gt;Barevnost hrnečku dle aktuální nabídky.&lt;/strong&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC240181-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240181_hrnek_stesti.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240181_hrnek_stesti_B.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/stesti_tmavy_hrnek.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/Q99000110_maxi_hrnky.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC240181</CODE>
-    <EAN>8595590728530</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>259.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dárková sada maxi hrnek 450 ml a čajový domek - láska</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Nádherný velký hrnek s luxusní čajovou sadou udělá radost jak Vaší lásce tak Vašim blízkým. Barevnost hrnečku dle aktuální nabídky.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>Nádherný velký hrnek s luxusní čajovou sadou udělá radost jak Vaší lásce tak Vašim blízkým.
-
-&lt;strong&gt;Barevnost hrnečku dle aktuální nabídky.&lt;/strong&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC240184-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240184_hrnek_laska_B.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240184_hrnek_laska.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/laska_tmavy_hrnek.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/Q99000110_maxi_hrnky.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC240184</CODE>
-    <EAN>8595590728554</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>259.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Vánoční kosmetická sada - 2x sprchový gel 100 ml a dřevěná vánoční ozdoba</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Nádherný kosmetický balíček s dřevěnou vánoční ozdobou pro všechny milovníky Vánoc.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Nádherný kosmetický balíček s dřevěnou vánoční ozdobou pro všechny milovníky Vánoc.&lt;/p&gt;</DESCRIPTION>
@@ -47694,34 +47519,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>199.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dárková sada maxi hrnek 450 ml a čajový domek - pohoda</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dopřejte si nebo obdarujte své blízké kousek pohody s touto nádhernou dárkovou sadou! Barevnost hrnečku dle aktuální nabídky.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Dopřejte si nebo obdarujte své blízké kousek pohody s touto nádhernou dárkovou sadou!&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Barevnost hrnečku dle aktuální nabídky.&lt;/strong&gt;&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC240182-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240182_hrnek_pohoda.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240182_hrnek_pohoda_B.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/Q99000110_maxi_hrnky.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC240182</CODE>
-    <EAN>8595590728530</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>259.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
@@ -60853,6 +60650,32 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Bytový parfém 200 ml - krásné Vánoce (bergamot, amber, sandalwood)</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Krásné Vánoce (bergamot, amber, sandalwood) je elegantní vůně do domácnosti, která spojuje svěží tóny bergamotu, hřejivou ambru a jemné santalové dřevo. Krásný voňavý doplněk…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Krásné Vánoce (bergamot, amber, sandalwood) je elegantní vůně do domácnosti, která spojuje svěží tóny bergamotu, hřejivou ambru a jemné santalové dřevo. Krásný voňavý doplněk pro vytvoření útulné vánoční atmosféry i originální dárek pro vaše blízké.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260296-1.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260296.png</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260296</CODE>
+    <EAN>8595590736894</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>139.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Bytový parfém 200 ml - dobrou noc (eukalyptus, lavender, cedar wood)</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Dobrou noc (eukalyptus, levandule, cedrové dřevo) je elegantní vůně do domácnosti, která spojuje svěží eukalyptus, jemnou levanduli a hřejivé cedrové dřevo. Ideální pro…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Dobrou noc (eukalyptus, levandule, cedrové dřevo) je elegantní vůně do domácnosti, která spojuje svěží eukalyptus, jemnou levanduli a hřejivé cedrové dřevo. Ideální pro vytvoření klidné a útulné atmosféry při večerním odpočinku. Krásný voňavý dárek pro každého, kdo miluje chvíle relaxace a domácí pohody.&lt;/p&gt;</DESCRIPTION>
@@ -62278,33 +62101,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Dárková svíčka ve skle 260 g – Krásné Vánoce</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dárková svíčka ve skle 260 g – Krásné Vánoce je krásným vánočním dárkem, který vnese do domova příjemnou atmosféru a sváteční pohodu. Svíčka ve skleněném obalu s vánočním motivem potěší každého…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Dárková svíčka ve skle 260 g – Krásné Vánoce je krásným vánočním dárkem, který vnese do domova příjemnou atmosféru a sváteční pohodu. Svíčka ve skleněném obalu s vánočním motivem potěší každého milovníka útulného domova. Ideální jako drobný dárek pod stromeček nebo milá pozornost pro vaše blízké.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260480-svicka-krasne-vanoce-260g-interier.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260480-svicka-krasne-vanoce-260g.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260480-svicka-krasne-vanoce-260g-detail.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260480</CODE>
-    <EAN>8595590738768</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>299.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Dárkový box Skvělé kamarádce – sprchový gel 250 ml, mýdlo 100 g, krém, svíčka, šumivá bomba do koupele</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Dárkový box – Skvělé kamarádce je krásným dárkem plným voňavé péče a relaxace. Sada obsahuje sprchový gel 250 ml, tuhé mýdlo 100 g, krém, svíčku a šumivou bombu do koupele. Dárkové balení s milým…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Dárkový box – Skvělé kamarádce je krásným dárkem plným voňavé péče a relaxace. Sada obsahuje sprchový gel 250 ml, tuhé mýdlo 100 g, krém, svíčku a šumivou bombu do koupele. Dárkové balení s milým věnováním potěší každou kamarádku k narozeninám, svátku, Vánocům nebo jen tak pro radost.&lt;/p&gt;</DESCRIPTION>
@@ -62901,6 +62697,236 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Pěnivá a šumivá bomba do koupele 80 g - Rex</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Šumivá bomba ve tvaru Tyranosaura Rexe vezme děti zpět v čase na pradávné dobrodružství s dinosaury. S naší bombou ve tvaru hrošíka budou děti koupání milovat.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Šumivá bomba ve tvaru Tyranosaura Rexe vezme děti zpět v čase na pradávné dobrodružství s dinosaury. S naší bombou ve tvaru hrošíka budou děti koupání milovat.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC210431-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/11/BC210431.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC210431</CODE>
+    <EAN>8595590770874</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>109.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vánoční plechový box - Vánoční vesnička</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Krásný vánoční dárek pro chvíle pohody. Nadělte svým blízkým pohodu a klid s naším vánočním plechovým boxem. Vděčný dárek pro rodinu nebo přátele. Plechovou dozu pak může obdarovaný použít na vánoční cukroví.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Krásný vánoční dárek pro chvíle pohody. Nadělte svým blízkým pohodu a klid s naším vánočním plechovým boxem. Vděčný dárek pro rodinu nebo přátele. Plechovou dozu pak může obdarovaný použít na vánoční cukroví.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Daruj Bednu</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC220236-vanoce-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/plech-box-ruzovy2.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/plech.-box-ruzovy.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/plech-box-ruzovy3.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC220236</CODE>
+    <EAN>8595590774100</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>399.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dárková sada maxi hrnek 450 ml a čajový domek - radost</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Nádherná sada pro milovníky hrnků a čaje. Tímto dárkem uděláte radost naprosto každému. Barevnost hrnečku dle aktuální nabídky.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>Nádherná sada pro milovníky hrnků a čaje. Tímto dárkem uděláte radost naprosto každému.
+
+&lt;strong&gt;Barevnost hrnečku dle aktuální nabídky.&lt;/strong&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC240179-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240179_hrnek_radost.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240179_hrnek_radost_B.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/radost_tmavy_hrnek.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/Q99000110_maxi_hrnky.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC240179</CODE>
+    <EAN>8595590728509</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>259.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dárková sada maxi hrnek 450 ml a čajový domek - Vánoce</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Užívejte si Vánoce s touto jedinečnou sadou, která potěší každého milovníka pohody! Barevnost hrnečku dle aktuální nabídky.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Užívejte si Vánoce s touto jedinečnou sadou, která potěší každého milovníka pohody!&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Barevnost hrnečku dle aktuální nabídky.&lt;/strong&gt;&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC240180-vanoce-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240180_hrnek_vanoce.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240180_hrnek_vanoce_B.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/Q99000110_maxi_hrnky.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC240180</CODE>
+    <EAN>8595590728516</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>259.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dárková sada maxi hrnek 450 ml a čajový domek - štěstí</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Tento jedinečný set je pečlivě zabalený v celofánu a ozdobený mašlí, což z něj činí skvělý dárek. Kterým vždy vykouzlíte úsměv na rtu obdarovanému. Barevnost hrnečku dle aktuální nabídky.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>Tento jedinečný set je pečlivě zabalený v celofánu a ozdobený mašlí, což z něj činí skvělý dárek. Kterým vždy vykouzlíte úsměv na rtu obdarovanému.
+
+&lt;strong&gt;Barevnost hrnečku dle aktuální nabídky.&lt;/strong&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC240181-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240181_hrnek_stesti.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240181_hrnek_stesti_B.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/stesti_tmavy_hrnek.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/Q99000110_maxi_hrnky.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC240181</CODE>
+    <EAN>8595590728530</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>259.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dárková sada maxi hrnek 450 ml a čajový domek - láska</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Nádherný velký hrnek s luxusní čajovou sadou udělá radost jak Vaší lásce tak Vašim blízkým. Barevnost hrnečku dle aktuální nabídky.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>Nádherný velký hrnek s luxusní čajovou sadou udělá radost jak Vaší lásce tak Vašim blízkým.
+
+&lt;strong&gt;Barevnost hrnečku dle aktuální nabídky.&lt;/strong&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC240184-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240184_hrnek_laska_B.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240184_hrnek_laska.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/laska_tmavy_hrnek.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/Q99000110_maxi_hrnky.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC240184</CODE>
+    <EAN>8595590728554</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>259.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dárková sada maxi hrnek 450 ml a čajový domek - pohoda</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dopřejte si nebo obdarujte své blízké kousek pohody s touto nádhernou dárkovou sadou! Barevnost hrnečku dle aktuální nabídky.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Dopřejte si nebo obdarujte své blízké kousek pohody s touto nádhernou dárkovou sadou!&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Barevnost hrnečku dle aktuální nabídky.&lt;/strong&gt;&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC240182-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240182_hrnek_pohoda.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240182_hrnek_pohoda_B.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/Q99000110_maxi_hrnky.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC240182</CODE>
+    <EAN>8595590728530</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>259.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dárková svíčka ve skle 260 g – Krásné Vánoce</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dárková svíčka ve skle 260 g – Krásné Vánoce je krásným vánočním dárkem, který vnese do domova příjemnou atmosféru a sváteční pohodu. Svíčka ve skleněném obalu s vánočním motivem potěší každého…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Dárková svíčka ve skle 260 g – Krásné Vánoce je krásným vánočním dárkem, který vnese do domova příjemnou atmosféru a sváteční pohodu. Svíčka ve skleněném obalu s vánočním motivem potěší každého milovníka útulného domova. Ideální jako drobný dárek pod stromeček nebo milá pozornost pro vaše blízké.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260480-svicka-krasne-vanoce-260g-interier.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260480-svicka-krasne-vanoce-260g.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260480-svicka-krasne-vanoce-260g-detail.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260480</CODE>
+    <EAN>8595590738768</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>299.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Kameninový podtácek 10cm – Nejlepší babička</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Kameninový podtácek pod skleničku nebo hrníček pro babičku s nápisem Nejlepší babička. Břidlicová podložka pod hrnek, která ochrání stůl před zašpiněním a poškrábáním. Drobný dárek pro babičku.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Kameninový podtácek pod skleničku nebo hrníček pro babičku s nápisem Nejlepší babička. Břidlicová podložka pod hrnek, která ochrání stůl před zašpiněním a poškrábáním. Drobný dárek pro babičku.&lt;/p&gt;</DESCRIPTION>
@@ -62977,32 +63003,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>259.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Bytový parfém 200 ml - krásné Vánoce (bergamot, amber, sandalwood)</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Krásné Vánoce (bergamot, amber, sandalwood) je elegantní vůně do domácnosti, která spojuje svěží tóny bergamotu, hřejivou ambru a jemné santalové dřevo. Krásný voňavý doplněk…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Krásné Vánoce (bergamot, amber, sandalwood) je elegantní vůně do domácnosti, která spojuje svěží tóny bergamotu, hřejivou ambru a jemné santalové dřevo. Krásný voňavý doplněk pro vytvoření útulné vánoční atmosféry i originální dárek pro vaše blízké.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260296-1.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260296.png</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260296</CODE>
-    <EAN>8595590736894</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>139.00</PRICE_VAT>
     <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
       <AMOUNT>0</AMOUNT>
@@ -114437,6 +114437,40 @@ Zkontrolujte zda je vypnutý elektrický obvod a případně odpojte zdroj energ
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Graphene Detailer Spray (473 ml)</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Profesionální lesk bez námahy&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Produkt zcela nové generace s obsahem nanočástic grafenu (polymerů uhlíku), které posilují odolnost laku proti poškrábání a UV záření. Svými parametry a jednoduchou aplikací překonává přípravky na bázi keramiky nebo přírodních vosků, poskytuje nejrychlejší způsob docílení zářivého a hlubokého lesku. Lze použít na suché i mokré povrchy - vyhnete se zdlouhavému sušení jako u klasických vosků na autolaky. Nezanechává šmouhy ani bílý povlak, je ideální pro pravidelnou profesionální péči o kompletní exterier : lak, plastové díly, chrom, sklo.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Použití: &lt;/strong&gt;Před použitím spray řádně protřepte. Lze aplikovat i na přímém slunci, které zároveň urychlí proces vytvrdnutí. Nastříkejte na houbičku nebo utěrku z mikrovlákna přiměřené množství přípravku a nanášejte křížovými pohyby na čisté povrchy. Postupujte po menších plochách (např. 1/4 kapoty) - a ihned rozleštěte čistou měkkou utěrkou.&lt;/p&gt;
+
+</DESCRIPTION>
+    <MANUFACTURER>Gold Eagle</MANUFACTURER>
+    <SUPPLIER>Automotochemie (Drive)</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Auto-moto &gt; Autokosmetika &gt; Vosky a leštěnky</CATEGORY>
+      <DEFAULT_CATEGORY>Auto-moto &gt; Autokosmetika &gt; Vosky a leštěnky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/303/30247.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/303/30247_b.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30247_d.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30247_c.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30247_a.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30247_b.jpg</IMAGE>
+    </IMAGES>
+    <CODE>AC-30247</CODE>
+    <EAN>082043302471</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>799.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Impregnace na vinylovou střechu kabrioletu</NAME>
     <SUPPLIER>Automotochemie (Drive)</SUPPLIER>
     <ITEM_TYPE>product</ITEM_TYPE>
@@ -131692,6 +131726,61 @@ P337 + P313 &amp;nbsp; Přetrvává-li podráždění očí: Vyhledejte lékařs
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>170.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Graphene Duo Pack</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Prémiová grafenová ochrana exterieru automobilu ve zvýhodněném balení.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Proč pořídit set jako Duo Pack?&lt;!--TgQPHd|||[]--&gt;&lt;!--TgQPHd|||[]--&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Dokonalá synergie:&lt;/strong&gt;&lt;!--TgQPHd|||[]--&gt; Detailer je vyvinutý přímo pro údržbu grafenového povlaku – nenarušuje ho, ale naopak přiživuje.&lt;!--TgQPHd|||[]--&gt;&lt;!--TgQPHd|||[]--&gt;&lt;br /&gt;
+&lt;strong&gt;Výhodnější cena:&lt;/strong&gt;&lt;!--TgQPHd|||[]--&gt; Nákupem sady ušetříte oproti pořízení obou lahví samostatně.&lt;!--TgQPHd|||[]--&gt;&lt;!--TgQPHd|||[]--&gt;&lt;br /&gt;
+&lt;strong&gt;Všestranné použití:&lt;/strong&gt;&lt;!--TgQPHd|||[]--&gt; Oba přípravky můžete bezpečně použít nejen na lak, ale i na okna, kola, chrom nebo nelakované plasty.&lt;!--TgQPHd|||[]--&gt;&lt;!--TgQPHd|||[]--&gt;&lt;br /&gt;
+&lt;!--TgQPHd|||[]--&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;&lt;span&gt;Výhodný Duo Pack obsahuje:&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;30237&lt;/strong&gt; - Graphene Nano Spray Coating - 473 ml&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.automotochemie.cz/graphene-nano-spray-473-ml"&gt;https://www.automotochemie.cz/graphene-nano-spray-473-ml&lt;/a&gt;&lt;/p&gt;
+
+
+
+&lt;p&gt;&lt;strong&gt;30247&lt;/strong&gt; - Graphene Detailer - 473 ml&lt;/p&gt;
+
+&lt;p&gt;&lt;a href="https://www.automotochemie.cz/graphene-detailer"&gt;https://www.automotochemie.cz/graphene-detailer&lt;/a&gt;&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+</DESCRIPTION>
+    <MANUFACTURER>Gold Eagle</MANUFACTURER>
+    <SUPPLIER>Automotochemie (Drive)</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Auto-moto &gt; Autokosmetika &gt; Vosky a leštěnky</CATEGORY>
+      <DEFAULT_CATEGORY>Auto-moto &gt; Autokosmetika &gt; Vosky a leštěnky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30247_d.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30247_a.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30300_-_graphene-spray-and-shine-kit.jpg</IMAGE>
+    </IMAGES>
+    <CODE>AC-30300</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>1380.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
