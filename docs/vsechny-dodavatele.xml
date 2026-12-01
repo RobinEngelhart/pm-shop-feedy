@@ -72,7 +72,7 @@
     <PRICE_VAT>485.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>18</AMOUNT>
+      <AMOUNT>58</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -97,7 +97,7 @@
     <PRICE_VAT>79.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>246</AMOUNT>
+      <AMOUNT>222</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -147,7 +147,7 @@
     <PRICE_VAT>156.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>111</AMOUNT>
+      <AMOUNT>141</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -172,7 +172,7 @@
     <PRICE_VAT>38.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>272</AMOUNT>
+      <AMOUNT>252</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -347,7 +347,7 @@
     <PRICE_VAT>132.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>204</AMOUNT>
+      <AMOUNT>24</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -397,7 +397,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>4572</AMOUNT>
+      <AMOUNT>4570</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -497,7 +497,7 @@
     <PRICE_VAT>87.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>215</AMOUNT>
+      <AMOUNT>265</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -572,7 +572,7 @@
     <PRICE_VAT>95.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>650</AMOUNT>
+      <AMOUNT>640</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -672,7 +672,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>3393</AMOUNT>
+      <AMOUNT>3153</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -697,7 +697,7 @@
     <PRICE_VAT>87.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>330</AMOUNT>
+      <AMOUNT>570</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -897,7 +897,7 @@
     <PRICE_VAT>21.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1204</AMOUNT>
+      <AMOUNT>1144</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -972,7 +972,7 @@
     <PRICE_VAT>113.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>92</AMOUNT>
+      <AMOUNT>132</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -997,7 +997,7 @@
     <PRICE_VAT>179.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>139</AMOUNT>
+      <AMOUNT>169</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1022,7 +1022,7 @@
     <PRICE_VAT>63.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>2637</AMOUNT>
+      <AMOUNT>2625</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1070,9 +1070,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>175.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>172</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1172,7 +1172,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>475</AMOUNT>
+      <AMOUNT>427</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1222,7 +1222,7 @@
     <PRICE_VAT>20.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>612</AMOUNT>
+      <AMOUNT>602</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1272,7 +1272,7 @@
     <PRICE_VAT>102.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>784</AMOUNT>
+      <AMOUNT>778</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1422,7 +1422,7 @@
     <PRICE_VAT>39.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>424</AMOUNT>
+      <AMOUNT>244</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1472,7 +1472,7 @@
     <PRICE_VAT>49.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1914</AMOUNT>
+      <AMOUNT>1170</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1522,7 +1522,7 @@
     <PRICE_VAT>70.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>632</AMOUNT>
+      <AMOUNT>500</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1622,7 +1622,7 @@
     <PRICE_VAT>168.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>138</AMOUNT>
+      <AMOUNT>258</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1697,7 +1697,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>83</AMOUNT>
+      <AMOUNT>167</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1722,7 +1722,7 @@
     <PRICE_VAT>116.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>80</AMOUNT>
+      <AMOUNT>120</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1747,7 +1747,7 @@
     <PRICE_VAT>41.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>335</AMOUNT>
+      <AMOUNT>325</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1795,9 +1795,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>156.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
+    <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>0</AMOUNT>
+      <AMOUNT>126</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1870,9 +1870,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>286.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
+    <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>0</AMOUNT>
+      <AMOUNT>687</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1972,7 +1972,7 @@
     <PRICE_VAT>158.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>17</AMOUNT>
+      <AMOUNT>47</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1997,7 +1997,7 @@
     <PRICE_VAT>606.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>8</AMOUNT>
+      <AMOUNT>4</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2097,7 +2097,7 @@
     <PRICE_VAT>86.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>70</AMOUNT>
+      <AMOUNT>34</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2122,7 +2122,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>465</AMOUNT>
+      <AMOUNT>405</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2172,7 +2172,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>29</AMOUNT>
+      <AMOUNT>119</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2247,7 +2247,7 @@
     <PRICE_VAT>102.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>875</AMOUNT>
+      <AMOUNT>869</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2347,7 +2347,7 @@
     <PRICE_VAT>134.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>48</AMOUNT>
+      <AMOUNT>128</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2397,7 +2397,7 @@
     <PRICE_VAT>115.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>96</AMOUNT>
+      <AMOUNT>90</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2572,7 +2572,7 @@
     <PRICE_VAT>239.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>14</AMOUNT>
+      <AMOUNT>8</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2597,7 +2597,7 @@
     <PRICE_VAT>194.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>40</AMOUNT>
+      <AMOUNT>100</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2645,9 +2645,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>111.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
+    <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>0</AMOUNT>
+      <AMOUNT>898</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2672,7 +2672,7 @@
     <PRICE_VAT>220.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>83</AMOUNT>
+      <AMOUNT>143</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2697,7 +2697,7 @@
     <PRICE_VAT>87.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>378</AMOUNT>
+      <AMOUNT>478</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2747,7 +2747,7 @@
     <PRICE_VAT>49.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>463</AMOUNT>
+      <AMOUNT>427</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2772,7 +2772,7 @@
     <PRICE_VAT>168.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>131</AMOUNT>
+      <AMOUNT>171</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2795,9 +2795,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>229.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
+    <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>0</AMOUNT>
+      <AMOUNT>57</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2822,7 +2822,7 @@
     <PRICE_VAT>50.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>422</AMOUNT>
+      <AMOUNT>62</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3072,7 +3072,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>97</AMOUNT>
+      <AMOUNT>157</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3122,7 +3122,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>2335</AMOUNT>
+      <AMOUNT>2323</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3172,7 +3172,7 @@
     <PRICE_VAT>588.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>18</AMOUNT>
+      <AMOUNT>16</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3222,7 +3222,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>55</AMOUNT>
+      <AMOUNT>115</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3272,7 +3272,7 @@
     <PRICE_VAT>286.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>86</AMOUNT>
+      <AMOUNT>290</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3347,7 +3347,7 @@
     <PRICE_VAT>33.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>85</AMOUNT>
+      <AMOUNT>135</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3470,9 +3470,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>60.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
+    <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>0</AMOUNT>
+      <AMOUNT>81</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3497,7 +3497,7 @@
     <PRICE_VAT>24.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>198</AMOUNT>
+      <AMOUNT>848</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3647,7 +3647,7 @@
     <PRICE_VAT>132.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>130</AMOUNT>
+      <AMOUNT>10</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3672,7 +3672,7 @@
     <PRICE_VAT>165.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>110</AMOUNT>
+      <AMOUNT>140</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3697,7 +3697,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>3379</AMOUNT>
+      <AMOUNT>3367</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3722,7 +3722,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>75</AMOUNT>
+      <AMOUNT>135</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3747,7 +3747,7 @@
     <PRICE_VAT>85.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>134</AMOUNT>
+      <AMOUNT>129</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3922,7 +3922,7 @@
     <PRICE_VAT>102.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>906</AMOUNT>
+      <AMOUNT>900</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3945,9 +3945,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>74.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>100</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3972,7 +3972,7 @@
     <PRICE_VAT>90.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>123</AMOUNT>
+      <AMOUNT>223</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3997,7 +3997,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>4012</AMOUNT>
+      <AMOUNT>4000</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4120,9 +4120,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>39.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
+    <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>0</AMOUNT>
+      <AMOUNT>798</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4147,7 +4147,7 @@
     <PRICE_VAT>53.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>254</AMOUNT>
+      <AMOUNT>234</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4172,7 +4172,7 @@
     <PRICE_VAT>272.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>27</AMOUNT>
+      <AMOUNT>47</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4322,7 +4322,7 @@
     <PRICE_VAT>175.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>384</AMOUNT>
+      <AMOUNT>203</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4347,7 +4347,7 @@
     <PRICE_VAT>63.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>158</AMOUNT>
+      <AMOUNT>153</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4372,7 +4372,7 @@
     <PRICE_VAT>31.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>280</AMOUNT>
+      <AMOUNT>196</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4397,7 +4397,7 @@
     <PRICE_VAT>86.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>3016</AMOUNT>
+      <AMOUNT>2992</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4472,7 +4472,7 @@
     <PRICE_VAT>73.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>628</AMOUNT>
+      <AMOUNT>604</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4497,7 +4497,7 @@
     <PRICE_VAT>134.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>131</AMOUNT>
+      <AMOUNT>101</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4522,7 +4522,7 @@
     <PRICE_VAT>185.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>103</AMOUNT>
+      <AMOUNT>91</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4547,7 +4547,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>68</AMOUNT>
+      <AMOUNT>56</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4797,7 +4797,7 @@
     <PRICE_VAT>184.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>83</AMOUNT>
+      <AMOUNT>81</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4847,7 +4847,7 @@
     <PRICE_VAT>319.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>27</AMOUNT>
+      <AMOUNT>24</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4872,7 +4872,7 @@
     <PRICE_VAT>220.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>6</AMOUNT>
+      <AMOUNT>124</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5022,7 +5022,7 @@
     <PRICE_VAT>20.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1275</AMOUNT>
+      <AMOUNT>1155</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5070,9 +5070,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>74.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>104</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5097,7 +5097,7 @@
     <PRICE_VAT>86.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1015</AMOUNT>
+      <AMOUNT>990</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5120,9 +5120,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>73.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
+    <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>0</AMOUNT>
+      <AMOUNT>88</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5247,7 +5247,7 @@
     <PRICE_VAT>153.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>92</AMOUNT>
+      <AMOUNT>88</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5272,7 +5272,7 @@
     <PRICE_VAT>199.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>158</AMOUNT>
+      <AMOUNT>116</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5422,7 +5422,7 @@
     <PRICE_VAT>89.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>549</AMOUNT>
+      <AMOUNT>489</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5497,7 +5497,7 @@
     <PRICE_VAT>50.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1554</AMOUNT>
+      <AMOUNT>858</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5622,7 +5622,7 @@
     <PRICE_VAT>134.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>8</AMOUNT>
+      <AMOUNT>108</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5647,7 +5647,7 @@
     <PRICE_VAT>87.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>524</AMOUNT>
+      <AMOUNT>356</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5670,9 +5670,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>50.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>336</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5697,7 +5697,7 @@
     <PRICE_VAT>78.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>377</AMOUNT>
+      <AMOUNT>367</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5747,7 +5747,7 @@
     <PRICE_VAT>53.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>103</AMOUNT>
+      <AMOUNT>43</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5795,9 +5795,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>60.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
+    <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>0</AMOUNT>
+      <AMOUNT>307</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5847,7 +5847,7 @@
     <PRICE_VAT>20.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1530</AMOUNT>
+      <AMOUNT>1350</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5872,7 +5872,7 @@
     <PRICE_VAT>111.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>215</AMOUNT>
+      <AMOUNT>95</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5897,7 +5897,7 @@
     <PRICE_VAT>149.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>102</AMOUNT>
+      <AMOUNT>78</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5947,7 +5947,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>73</AMOUNT>
+      <AMOUNT>55</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6022,7 +6022,7 @@
     <PRICE_VAT>137.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>99</AMOUNT>
+      <AMOUNT>87</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6047,7 +6047,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>88</AMOUNT>
+      <AMOUNT>112</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6097,7 +6097,7 @@
     <PRICE_VAT>68.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>156</AMOUNT>
+      <AMOUNT>132</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6272,7 +6272,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>85</AMOUNT>
+      <AMOUNT>103</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6297,7 +6297,7 @@
     <PRICE_VAT>37.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>566</AMOUNT>
+      <AMOUNT>516</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6395,9 +6395,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>50.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>369</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6420,9 +6420,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>24.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>10</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -48776,34 +48776,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Dětský dárkový kufřík s jednorožcem</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Originální dárkový kufřík pro děti s plyšovým jednorožcem, gelovou koupelovou pěnou s hračkou (700 ml) a jemným dětským sprchovým gelem (250 ml). Skvělý dárkový set pro malé milovníky plyšáků a hravé koupelové kosmetiky.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Originální dárkový kufřík pro děti s plyšovým jednorožcem, gelovou koupelovou pěnou s hračkou (700 ml) a jemným dětským sprchovým gelem (250 ml). Skvělý dárkový set pro malé milovníky plyšáků a hravé koupelové kosmetiky.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Daruj Bednu</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC250102-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/08/BC250102_C_LQ.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/08/BC250102_A_LQ.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/08/BC250102_D_LQ.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC250102</CODE>
-    <EAN>8595590731059</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>599.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Mýdlový meduňkový domek - tuhé mýdlo 80 g s vůní meduňky</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Voňavý Mýdlový meduňkový domek – tuhé mýdlo (80 g) s jemnou citrusově bylinnou vůní meduňky. Originální balení v papírové krabičce s ručně malovaným motivem domečku potěší jako drobný dárek i krásná dekorace.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>Voňavý &lt;strong data-start="129" data-end="156"&gt;Mýdlový meduňkový domek&lt;/strong&gt; – tuhé mýdlo (80 g) s jemnou citrusově bylinnou vůní meduňky. Originální balení v papírové krabičce s ručně malovaným motivem domečku potěší jako drobný dárek i krásná dekorace.</DESCRIPTION>
@@ -62489,10 +62461,10 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do koupele 115 g – Pivní bomba, Chvíle pohody</NAME>
+    <NAME>Šumivá a pěnivá bomba do koupele 115 g – Pivní lázně</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Pivní bomba do koupele Chvíle pohody 115 g je šumivá pěnivá bomba ve tvaru lahve. Oranžové provedení a karta s pivním motivem z ní dělají vtipnou pozornost pro pivaře, kteří si rádi dopřejí koupel.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Pivní bomba do koupele Chvíle pohody 115 g&lt;/strong&gt; je šumivá pěnivá bomba ve tvaru lahve. Oranžové provedení a karta s pivním motivem z ní dělají vtipnou pozornost pro pivaře, kteří si rádi dopřejí koupel.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
     <SUPPLIER>Bohemia Gifts</SUPPLIER>
     <ITEM_TYPE>product</ITEM_TYPE>
     <UNIT>ks</UNIT>
@@ -62515,7 +62487,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 115 g – Bublinky štěstí</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 115 g – Bublinky štěstí</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Bublinky štěstí 115 g jsou šumivá pěnivá bomba do vany ve tvaru lahve. Bílá bomba s ozdobným štítkem na černozlaté kartě působí slavnostně a hodí se jako drobný dárek k přání.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Bublinky štěstí 115 g&lt;/strong&gt; jsou šumivá pěnivá bomba do vany ve tvaru lahve. Bílá bomba s ozdobným štítkem na černozlaté kartě působí slavnostně a hodí se jako drobný dárek k přání.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -62541,7 +62513,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 115 g – Bublináda Borůvka</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 115 g – Bublináda Borůvka</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Bublináda Borůvka 115 g je modrá šumivá pěnivá bomba do vany ve tvaru lahve. Borůvkový motiv na štítku i kartě zaujme milovníky barevných a neobvyklých dárků.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Bublináda Borůvka 115 g&lt;/strong&gt; je modrá šumivá pěnivá bomba do vany ve tvaru lahve. Borůvkový motiv na štítku i kartě zaujme milovníky barevných a neobvyklých dárků.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -62567,7 +62539,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 115 g – Bublináda Jahoda</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 115 g – Bublináda Jahoda</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Bublináda Jahoda 115 g je růžová šumivá pěnivá bomba do vany ve tvaru lahve. Štítek s jahodami a výrazná červená karta tvoří veselou drobnost pro milovníky koupelí.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Bublináda Jahoda 115 g&lt;/strong&gt; je růžová šumivá pěnivá bomba do vany ve tvaru lahve. Štítek s jahodami a výrazná červená karta tvoří veselou drobnost pro milovníky koupelí.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -62593,7 +62565,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 115 g – Bublináda Limetka</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 115 g – Bublináda Limetka</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Bublináda Limetka 115 g zaujme žlutou barvou a limetkovým motivem. Šumivá pěnivá bomba do vany ve tvaru lahve je umístěná na zelené kartě a hodí se jako hravá dárková drobnost.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Bublináda Limetka 115 g&lt;/strong&gt; zaujme žlutou barvou a limetkovým motivem. Šumivá pěnivá bomba do vany ve tvaru lahve je umístěná na zelené kartě a hodí se jako hravá dárková drobnost.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -62619,7 +62591,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 115 g – Mléčná bomba</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 115 g – Mléčná bomba</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Mléčná bomba do vany 115 g je bílá šumivá pěnivá bomba ve tvaru lahve. Venkovské ilustrace a štítek s motivem „Mléko a med“ jí dávají osobitý retro vzhled.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Mléčná bomba do vany 115 g&lt;/strong&gt; je bílá šumivá pěnivá bomba ve tvaru lahve. Venkovské ilustrace a štítek s motivem „Mléko a med“ jí dávají osobitý retro vzhled.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -62645,7 +62617,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 95 g – Energie do vany, oranžová</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 95 g – Energie do vany, oranžová</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Energie do vany – oranžová 95 g je šumivá pěnivá bomba ve tvaru plechovky. Oranžová karta s bleskem a vodními motivy podtrhuje její výrazný, hravý design.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Energie do vany – oranžová 95 g&lt;/strong&gt; je šumivá pěnivá bomba ve tvaru plechovky. Oranžová karta s bleskem a vodními motivy podtrhuje její výrazný, hravý design.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -62671,7 +62643,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 95 g – Energie do vany, modrá</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 95 g – Energie do vany, modrá</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Energie do vany – modrá 95 g je šumivá pěnivá bomba ve tvaru plechovky. Modré provedení doplňuje tmavá karta se žlutými blesky a vodními motivy.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Energie do vany – modrá 95 g&lt;/strong&gt; je šumivá pěnivá bomba ve tvaru plechovky. Modré provedení doplňuje tmavá karta se žlutými blesky a vodními motivy.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -62694,6 +62666,34 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dětský dárkový kufřík s jednorožcem</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Originální dárkový kufřík pro děti s plyšovým jednorožcem, gelovou koupelovou pěnou s hračkou (700 ml) a jemným dětským sprchovým gelem (250 ml). Skvělý dárkový set pro malé milovníky plyšáků a hravé koupelové kosmetiky.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Originální dárkový kufřík pro děti s plyšovým jednorožcem, gelovou koupelovou pěnou s hračkou (700 ml) a jemným dětským sprchovým gelem (250 ml). Skvělý dárkový set pro malé milovníky plyšáků a hravé koupelové kosmetiky.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Daruj Bednu</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC250102-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/08/BC250102_C_LQ.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/08/BC250102_A_LQ.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/08/BC250102_D_LQ.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC250102</CODE>
+    <EAN>8595590731059</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>599.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>

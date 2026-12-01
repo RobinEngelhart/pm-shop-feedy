@@ -42176,34 +42176,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Dětský dárkový kufřík s jednorožcem</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Originální dárkový kufřík pro děti s plyšovým jednorožcem, gelovou koupelovou pěnou s hračkou (700 ml) a jemným dětským sprchovým gelem (250 ml). Skvělý dárkový set pro malé milovníky plyšáků a hravé koupelové kosmetiky.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Originální dárkový kufřík pro děti s plyšovým jednorožcem, gelovou koupelovou pěnou s hračkou (700 ml) a jemným dětským sprchovým gelem (250 ml). Skvělý dárkový set pro malé milovníky plyšáků a hravé koupelové kosmetiky.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Daruj Bednu</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC250102-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/08/BC250102_C_LQ.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/08/BC250102_A_LQ.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/08/BC250102_D_LQ.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC250102</CODE>
-    <EAN>8595590731059</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>599.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Mýdlový meduňkový domek - tuhé mýdlo 80 g s vůní meduňky</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Voňavý Mýdlový meduňkový domek – tuhé mýdlo (80 g) s jemnou citrusově bylinnou vůní meduňky. Originální balení v papírové krabičce s ručně malovaným motivem domečku potěší jako drobný dárek i krásná dekorace.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>Voňavý &lt;strong data-start="129" data-end="156"&gt;Mýdlový meduňkový domek&lt;/strong&gt; – tuhé mýdlo (80 g) s jemnou citrusově bylinnou vůní meduňky. Originální balení v papírové krabičce s ručně malovaným motivem domečku potěší jako drobný dárek i krásná dekorace.</DESCRIPTION>
@@ -55889,10 +55861,10 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do koupele 115 g – Pivní bomba, Chvíle pohody</NAME>
+    <NAME>Šumivá a pěnivá bomba do koupele 115 g – Pivní lázně</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Pivní bomba do koupele Chvíle pohody 115 g je šumivá pěnivá bomba ve tvaru lahve. Oranžové provedení a karta s pivním motivem z ní dělají vtipnou pozornost pro pivaře, kteří si rádi dopřejí koupel.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Pivní bomba do koupele Chvíle pohody 115 g&lt;/strong&gt; je šumivá pěnivá bomba ve tvaru lahve. Oranžové provedení a karta s pivním motivem z ní dělají vtipnou pozornost pro pivaře, kteří si rádi dopřejí koupel.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
     <SUPPLIER>Bohemia Gifts</SUPPLIER>
     <ITEM_TYPE>product</ITEM_TYPE>
     <UNIT>ks</UNIT>
@@ -55915,7 +55887,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 115 g – Bublinky štěstí</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 115 g – Bublinky štěstí</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Bublinky štěstí 115 g jsou šumivá pěnivá bomba do vany ve tvaru lahve. Bílá bomba s ozdobným štítkem na černozlaté kartě působí slavnostně a hodí se jako drobný dárek k přání.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Bublinky štěstí 115 g&lt;/strong&gt; jsou šumivá pěnivá bomba do vany ve tvaru lahve. Bílá bomba s ozdobným štítkem na černozlaté kartě působí slavnostně a hodí se jako drobný dárek k přání.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -55941,7 +55913,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 115 g – Bublináda Borůvka</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 115 g – Bublináda Borůvka</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Bublináda Borůvka 115 g je modrá šumivá pěnivá bomba do vany ve tvaru lahve. Borůvkový motiv na štítku i kartě zaujme milovníky barevných a neobvyklých dárků.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Bublináda Borůvka 115 g&lt;/strong&gt; je modrá šumivá pěnivá bomba do vany ve tvaru lahve. Borůvkový motiv na štítku i kartě zaujme milovníky barevných a neobvyklých dárků.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -55967,7 +55939,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 115 g – Bublináda Jahoda</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 115 g – Bublináda Jahoda</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Bublináda Jahoda 115 g je růžová šumivá pěnivá bomba do vany ve tvaru lahve. Štítek s jahodami a výrazná červená karta tvoří veselou drobnost pro milovníky koupelí.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Bublináda Jahoda 115 g&lt;/strong&gt; je růžová šumivá pěnivá bomba do vany ve tvaru lahve. Štítek s jahodami a výrazná červená karta tvoří veselou drobnost pro milovníky koupelí.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -55993,7 +55965,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 115 g – Bublináda Limetka</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 115 g – Bublináda Limetka</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Bublináda Limetka 115 g zaujme žlutou barvou a limetkovým motivem. Šumivá pěnivá bomba do vany ve tvaru lahve je umístěná na zelené kartě a hodí se jako hravá dárková drobnost.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Bublináda Limetka 115 g&lt;/strong&gt; zaujme žlutou barvou a limetkovým motivem. Šumivá pěnivá bomba do vany ve tvaru lahve je umístěná na zelené kartě a hodí se jako hravá dárková drobnost.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -56019,7 +55991,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 115 g – Mléčná bomba</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 115 g – Mléčná bomba</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Mléčná bomba do vany 115 g je bílá šumivá pěnivá bomba ve tvaru lahve. Venkovské ilustrace a štítek s motivem „Mléko a med“ jí dávají osobitý retro vzhled.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Mléčná bomba do vany 115 g&lt;/strong&gt; je bílá šumivá pěnivá bomba ve tvaru lahve. Venkovské ilustrace a štítek s motivem „Mléko a med“ jí dávají osobitý retro vzhled.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -56045,7 +56017,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 95 g – Energie do vany, oranžová</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 95 g – Energie do vany, oranžová</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Energie do vany – oranžová 95 g je šumivá pěnivá bomba ve tvaru plechovky. Oranžová karta s bleskem a vodními motivy podtrhuje její výrazný, hravý design.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Energie do vany – oranžová 95 g&lt;/strong&gt; je šumivá pěnivá bomba ve tvaru plechovky. Oranžová karta s bleskem a vodními motivy podtrhuje její výrazný, hravý design.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -56071,7 +56043,7 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá pěnivá bomba do vany 95 g – Energie do vany, modrá</NAME>
+    <NAME>Šumivá a pěnivá bomba do vany 95 g – Energie do vany, modrá</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Energie do vany – modrá 95 g je šumivá pěnivá bomba ve tvaru plechovky. Modré provedení doplňuje tmavá karta se žlutými blesky a vodními motivy.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Energie do vany – modrá 95 g&lt;/strong&gt; je šumivá pěnivá bomba ve tvaru plechovky. Modré provedení doplňuje tmavá karta se žlutými blesky a vodními motivy.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Jedem Bomby</MANUFACTURER>
@@ -56094,6 +56066,34 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dětský dárkový kufřík s jednorožcem</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Originální dárkový kufřík pro děti s plyšovým jednorožcem, gelovou koupelovou pěnou s hračkou (700 ml) a jemným dětským sprchovým gelem (250 ml). Skvělý dárkový set pro malé milovníky plyšáků a hravé koupelové kosmetiky.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Originální dárkový kufřík pro děti s plyšovým jednorožcem, gelovou koupelovou pěnou s hračkou (700 ml) a jemným dětským sprchovým gelem (250 ml). Skvělý dárkový set pro malé milovníky plyšáků a hravé koupelové kosmetiky.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Daruj Bednu</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC250102-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/08/BC250102_C_LQ.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/08/BC250102_A_LQ.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/08/BC250102_D_LQ.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC250102</CODE>
+    <EAN>8595590731059</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>599.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
