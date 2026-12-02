@@ -33294,7 +33294,7 @@ POZOR! Produkt se nedá použít, pokud pneumatika vyjela z ráfku, nebo je jej�
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Barva na výfuky - černá (400 ml)</NAME>
+    <NAME>Barva na výfuky - černá (500 ml)</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Barva na tepelně vysoce namáhané kovové díly.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Speciální barva v rozprašovači na tepelně vysoce namáhané kovové díly jako blok motoru a výfukový system. Odolává působení olejů, pohonných hmot, vlhkosti a teplotám do 800 °C. Není vyžadován žádný základní nátěr.&amp;nbsp;&lt;/p&gt;
 
@@ -33393,7 +33393,6 @@ POZOR! Produkt se nedá použít, pokud pneumatika vyjela z ráfku, nebo je jej�
       <DEFAULT_CATEGORY>Auto-moto &gt; Autochemie &gt; Brzdy a výfuk</DEFAULT_CATEGORY>
     </CATEGORIES>
     <IMAGES>
-      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/Holts/GGEPB.jpg</IMAGE>
       <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/Holts/SIMVHT20D.jpg</IMAGE>
     </IMAGES>
     <CODE>AC-GGEPB</CODE>
@@ -62670,7 +62669,7 @@ Před použitím řádně zatřepte! Vytlačte přiměřené množství emulze n
       <DEFAULT_CATEGORY>Auto-moto &gt; Autochemie &gt; Brzdy a výfuk</DEFAULT_CATEGORY>
     </CATEGORIES>
     <IMAGES>
-      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/Holts/GGEPS-new.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/Holts/SIMVHT22D.jpg</IMAGE>
     </IMAGES>
     <CODE>AC-GGEPS_VYP</CODE>
     <CURRENCY>CZK</CURRENCY>

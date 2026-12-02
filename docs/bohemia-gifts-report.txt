@@ -5,7 +5,7 @@ Cena z doporučené/prodejní ceny dodavatele: 2086, cena z koeficientu: 0
 Zboží jen pro dospělé (18+): 191
 Viditelnost v e-shopu: {'visible': 1895, 'showRegistered': 191}
 Ruční ceny z ceny-rucne.csv: 0
-Zmizelo z feedu dodavatele – ponecháno se skladem 0: 156, vypuštěno po lhůtě: 0
+Zmizelo z feedu dodavatele – ponecháno se skladem 0: 157, vypuštěno po lhůtě: 0
 
 Vyřazené položky (165):
   - BC220247 Dětské body s vlastním potiskem – personalizovaný produkt (nutné zadání od zákazníka)
