@@ -63532,9 +63532,9 @@ balení 1 ks&lt;/p&gt;</DESCRIPTION>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>455.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>5</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -63645,9 +63645,9 @@ VW: Caddy, Corrado, Derby, Golf 1-3, Jetta, Fox, Lupo, Passat B4, B5, B6, Polo, 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>199.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>5</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -63677,9 +63677,9 @@ VW: Caddy, Corrado, Derby, Golf 1-3, Jetta, Fox, Lupo, Passat B4, B5, B6, Polo, 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>240.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>5</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -64557,9 +64557,9 @@ Plastová krabička náhradních autožárovek a pojistek, homologace E.&lt;/p&g
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>121.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>5</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -64581,9 +64581,9 @@ Plastová krabička náhradních autožárovek a pojistek, homologace E.&lt;/p&g
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>216.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>5</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -64633,9 +64633,9 @@ Sada&amp;nbsp;2 kusů&amp;nbsp; je vhodná&amp;nbsp;pro obě sedadla.&lt;/p&gt;<
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>240.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>5</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -64660,9 +64660,9 @@ Sada&amp;nbsp;2 kusů&amp;nbsp; je vhodná&amp;nbsp;pro obě sedadla.&lt;/p&gt;<
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>119.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>5</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -64684,9 +64684,9 @@ Sada&amp;nbsp;2 kusů&amp;nbsp; je vhodná&amp;nbsp;pro obě sedadla.&lt;/p&gt;<
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>119.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>5</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -64858,7 +64858,7 @@ P337 + P313 &amp;nbsp; Přetrvává-li podráždění očí: Vyhledejte lékařs
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Graphene Duo Pack</NAME>
+    <NAME>Graphene Duo Pack (2x 473 ml)</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Prémiová grafenová ochrana exterieru automobilu ve zvýhodněném balení.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Proč pořídit set jako Duo Pack?&lt;!--TgQPHd|||[]--&gt;&lt;!--TgQPHd|||[]--&gt;&lt;/p&gt;
 
@@ -64901,7 +64901,7 @@ P337 + P313 &amp;nbsp; Přetrvává-li podráždění očí: Vyhledejte lékařs
     <IMAGES>
       <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30247_d.jpg</IMAGE>
       <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30247_a.jpg</IMAGE>
-      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30300_-_graphene-spray-and-shine-kit.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/303/30300_Graphene_Duo_Pack.jpg</IMAGE>
     </IMAGES>
     <CODE>AC-30300</CODE>
     <CURRENCY>CZK</CURRENCY>

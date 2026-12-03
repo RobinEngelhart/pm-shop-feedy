@@ -1,13 +1,13 @@
 Dodavatel: Bohemia Gifts
-Položek ve feedu dodavatele: 2251
-Produktů ve výstupu: 2086 (z toho bez skladu: 0)
-Cena z doporučené/prodejní ceny dodavatele: 2086, cena z koeficientu: 0
+Položek ve feedu dodavatele: 2264
+Produktů ve výstupu: 2100 (z toho bez skladu: 0)
+Cena z doporučené/prodejní ceny dodavatele: 2100, cena z koeficientu: 0
 Zboží jen pro dospělé (18+): 191
-Viditelnost v e-shopu: {'visible': 1895, 'showRegistered': 191}
+Viditelnost v e-shopu: {'visible': 1909, 'showRegistered': 191}
 Ruční ceny z ceny-rucne.csv: 0
-Zmizelo z feedu dodavatele – ponecháno se skladem 0: 157, vypuštěno po lhůtě: 0
+Zmizelo z feedu dodavatele – ponecháno se skladem 0: 148, vypuštěno po lhůtě: 0
 
-Vyřazené položky (165):
+Vyřazené položky (164):
   - BC220247 Dětské body s vlastním potiskem – personalizovaný produkt (nutné zadání od zákazníka)
   - BC220248 Tričko s vlastním potiskem - klasický střih – personalizovaný produkt (nutné zadání od zákazníka)
   - BC220249 Dámské bílé tričko s vlastním potiskem – personalizovaný produkt (nutné zadání od zákazníka)
@@ -154,7 +154,6 @@ Vyřazené položky (165):
   - BC210213-1-1-1-3-1-1-2-1 Pánské tričko - Idiot – oblečení – feed neobsahuje velikosti
   - DH8057420 – chybí prodejní cena
   - HZ1992030 – chybí prodejní cena
-  - HZ1992660 – chybí prodejní cena
   - BC610062 Pivrncovo dámské tričko s potiskem – univerzální žena – oblečení – feed neobsahuje velikosti
   - BC610051 Pivrnec tričko s potiskem – počítačový závislák – oblečení – feed neobsahuje velikosti
   - BC610063 Pivrnec dámské tričko s potiskem – tlumič vášně – oblečení – feed neobsahuje velikosti
@@ -367,5 +366,6 @@ Označeno jako 18+ (191) – zkontrolujte:
   - BC260392 Dárkové víno Merlot 0,75 l – Dnes se slaví narozeniny
   - BC260393 Dárkové bílé víno Chardonnay 0,75 l – Narodil se Kristus Pán
 
-Nezařazené do kategorie – spadly do 'Dárky a dekorace > Další dárky' (1):
+Nezařazené do kategorie – spadly do 'Dárky a dekorace > Další dárky' (2):
   - MC1700240 Zápisník A5 s kroužkovou vazbou (kategorie dodavatele: Akční nabídka)
+  - S33000050 Sada sponek a gumiček do vlasů s jednorožcem (kategorie dodavatele: Dárky pro > Akční nabídka > Dárky pro holky > Dárky pro děti)
