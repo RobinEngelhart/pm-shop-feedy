@@ -1,5 +1,5 @@
 Dodavatel: Automotochemie (Drive)
-Položek ve feedu dodavatele: 1170
+Položek ve feedu dodavatele: 1171
 Produktů ve výstupu: 891 (z toho bez skladu: 164)
 Cena z doporučené/prodejní ceny dodavatele: 0, cena z koeficientu: 891
 Zboží jen pro dospělé (18+): 0
@@ -7,7 +7,7 @@ Viditelnost v e-shopu: {'visible': 727, 'hidden': 164}
 Ruční ceny z ceny-rucne.csv: 0
 Zmizelo z feedu dodavatele – ponecháno se skladem 0: 0, vypuštěno po lhůtě: 0
 
-Vyřazené položky (279):
+Vyřazené položky (280):
   - CS10P Přísada pro utěsnění chladící soustavy - kapalina (355 ml) – nákupní cena je 0 nebo chybí
   - 21304 Těsnící přísada do posilovače řízení (355 ml) – nákupní cena je 0 nebo chybí
   - 15209 Kompletní ošetření palivové soustavy diesel na 132 litrů phm (355 ml) – nákupní cena je 0 nebo chybí
@@ -287,6 +287,7 @@ Vyřazené položky (279):
   - N097 N097 – chybí název (jen kód)
   - N098 N098 – chybí název (jen kód)
   - N099 N099 – chybí název (jen kód)
+  - 613250 Leštěnka na metalické a perleťové laky (473 ml) – nákupní cena je 0 nebo chybí
 
 Označeno jako 18+ (0) – zkontrolujte:
 
