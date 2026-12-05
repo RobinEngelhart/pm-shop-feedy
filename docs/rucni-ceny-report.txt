@@ -1,6 +1,6 @@
 Ruční ceny – hlídání změn v e-shopu
 
-Poslední kontrola: 05. 12. 2026 18:19 UTC – OK – načteno 3546 cen z e-shopu
+Poslední kontrola: 05. 12. 2026 20:26 UTC – OK – načteno 3546 cen z e-shopu
 
 Nově zamčeno v posledním běhu (0):
 
