@@ -1,11 +1,11 @@
 Dodavatel: Bohemia Gifts
-Položek ve feedu dodavatele: 2261
-Produktů ve výstupu: 2097 (z toho bez skladu: 0)
-Cena z doporučené/prodejní ceny dodavatele: 2097, cena z koeficientu: 0
-Zboží jen pro dospělé (18+): 191
-Viditelnost v e-shopu: {'visible': 1906, 'showRegistered': 191}
+Položek ve feedu dodavatele: 2250
+Produktů ve výstupu: 2086 (z toho bez skladu: 0)
+Cena z doporučené/prodejní ceny dodavatele: 2086, cena z koeficientu: 0
+Zboží jen pro dospělé (18+): 190
+Viditelnost v e-shopu: {'visible': 1896, 'showRegistered': 190}
 Ruční ceny z ceny-rucne.csv: 0
-Zmizelo z feedu dodavatele – ponecháno se skladem 0: 151, vypuštěno po lhůtě: 0
+Zmizelo z feedu dodavatele – ponecháno se skladem 0: 162, vypuštěno po lhůtě: 0
 
 Vyřazené položky (164):
   - BC220247 Dětské body s vlastním potiskem – personalizovaný produkt (nutné zadání od zákazníka)
@@ -173,7 +173,7 @@ Vyřazené položky (164):
   - BC210002 Pánské tričko s potiskem - Hory volají – oblečení – feed neobsahuje velikosti
   - BC850006 Zlatá medovina pro babičku 100 ml – medovina s 15 % a více alkoholu – možná lihovina (koncese/kolky), do vyjasnění vyřazeno
 
-Označeno jako 18+ (191) – zkontrolujte:
+Označeno jako 18+ (190) – zkontrolujte:
   - BC006223 Dárkové bílé víno pro tatínka 0,75 l - Chardonnay
   - BC006224 Dárkové červené víno mamince 0,75 l - Merlot
   - BC006225 Dárkové červené víno pro babičku 0,75 l - Merlot
@@ -254,7 +254,6 @@ Označeno jako 18+ (191) – zkontrolujte:
   - BC210158 Velikonoční červené víno 0,75 l - Merlot
   - BC210386 Dárková dřevěná bedna pro pivaře - Beer
   - BC210403 Dřevěná dárková bedna pro novomanžele - dokonalé manželství
-  - BC210404 Dárková pivní sada vybraných lokálních piv
   - BC210414 Vánoční dárková dřevěná bedna - Vánoční pohoda
   - BC210419 Dárková dřevěná bedna - pro štěstí
   - BC220036 Plechový dárkový koš - Vše nejlepší
