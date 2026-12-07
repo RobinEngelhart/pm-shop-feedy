@@ -18187,34 +18187,6 @@ Kosmetika obsahuje parfém pačule - je to vůně s výraznými zemitými, dřev
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Kosmetická sada pro maminku - sprchový gel 100 ml, šampon 100 ml a mýdlo 100 g</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dárkový kosmetický balíček pro maminku. Kosmetická sada mamince obsahuje sprchový gel, vlasový šampon a ručně vyráběné mýdlo. Balíček je krásný dárek pro maminku k narozeninám, svátku nebo k vánocům.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Dárkový kosmetický balíček pro maminku. Kosmetická sada mamince obsahuje sprchový gel, vlasový šampon a ručně vyráběné mýdlo. Balíček je krásný dárek pro maminku k narozeninám, svátku nebo k vánocům.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/2d185922-d858-46b5-8333-d35c7efc2e11.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC210183-2.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2018/09/BC210183_C.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2018/09/BC210183_B.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC210183</CODE>
-    <EAN>8595590708877</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>219.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Kosmetická sada pro tatínka - sprchový gel 100 ml, šampon 100 ml a mýdlo 100 g</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Dárkový kosmetický balíček pro tatínka. Kosmetická sada pro tátu obsahuje sprchový gel, vlasový šampon a ručně vyráběné mýdlo. Balíček je krásný dárek pro tatínka k narozeninám, svátku nebo k Vánocům.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Dárkový kosmetický balíček pro tatínka. Kosmetická sada pro tátu obsahuje sprchový gel, vlasový šampon a ručně vyráběné mýdlo. Balíček je krásný dárek pro tatínka k narozeninám, svátku nebo k Vánocům.&lt;/p&gt;</DESCRIPTION>
@@ -40121,6 +40093,32 @@ Ušatý parťák do školy a školky na všechna dobrodružství tam i venku! Ve
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Kulaté žvýkačky v plastové dóze, 100 g - Na cesty</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Kulaté žvýkažky v praktické plastové dóze, která zůstane po spotřebování k dalšímu užití. Váha 100 g&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Kulaté žvýkažky v praktické plastové dóze, která zůstane po spotřebování k dalšímu užití. Váha 100 g&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Sladkosti</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Sladkosti</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC220063-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/11/BC220063_kulate_zvykacky_plast_doza_100g_na_cesty.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC220063</CODE>
+    <EAN>8595590772205</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>12.00</VAT>
+    <PRICE_VAT>79.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Kulaté žvýkačky v plastové dóze, 100 g - Všechno nejlepší</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Kulaté žvýkačky v praktické plastové dóze, která zůstane po spotřebování k dalšímu užití. Váha 100 g&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Kulaté žvýkačky v praktické plastové dóze, která zůstane po spotřebování k dalšímu užití. Váha 100 g&lt;/p&gt;</DESCRIPTION>
@@ -48151,33 +48149,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>12.00</VAT>
     <PRICE_VAT>99.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Čokoládové pralinky pro paní učitelku 90 g</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Udělejte radost paní učitelce a poděkujte jí za její trpělivost, vědomosti a péči tímto lahodným a elegantním dárkem. Čokoládové pralinky pro paní učitelku – sladká odměna za skvělou práci!&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>Udělejte radost paní učitelce a poděkujte jí za její trpělivost, vědomosti a péči tímto lahodným a elegantním dárkem. &lt;strong&gt;Čokoládové pralinky pro paní učitelku – sladká odměna za skvělou práci!&lt;/strong&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Sladkosti</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Sladkosti</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/05/5e8826ed-0439-4336-b0f3-a80d29c6fcd6.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/05/BC250028-PRO-PANI-UCITELKU.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/pralinky.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC250028</CODE>
-    <EAN>8595590729599</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>12.00</VAT>
-    <PRICE_VAT>249.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
@@ -61945,33 +61916,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Dárková svíčka ve skle 260 g – Jablko a skořice</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dárková svíčka ve skle 260 g – Jablko a skořice provoní domov příjemnou kombinací sladkého jablka a hřejivé skořice. Vonná svíčka ve skleněném obalu vytvoří útulnou atmosféru během podzimních a…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Dárková svíčka ve skle 260 g – Jablko a skořice provoní domov příjemnou kombinací sladkého jablka a hřejivé skořice. Vonná svíčka ve skleněném obalu vytvoří útulnou atmosféru během podzimních a zimních večerů. Krásný dárek k Vánocům, narozeninám nebo jen tak pro radost.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260478-svicka-jablko-skorice-260g-interier.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260478-svicka-jablko-skorice-260g.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260478-svicka-jablko-skorice-260g-detail.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260478</CODE>
-    <EAN>8595590738744</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>299.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Dárková svíčka ve skle 260 g – Vánoční jmelí</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Dárková svíčka ve skle 260 g – Vánoční jmelí vnese do domova příjemnou sváteční vůni a kouzlo Vánoc. Vonná svíčka s vůní jmelí ve skleněném obalu vytvoří útulnou atmosféru během adventních a zimních…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Dárková svíčka ve skle 260 g – Vánoční jmelí vnese do domova příjemnou sváteční vůni a kouzlo Vánoc. Vonná svíčka s vůní jmelí ve skleněném obalu vytvoří útulnou atmosféru během adventních a zimních večerů. Krásný vánoční dárek pro vaše blízké nebo dekorace do domácnosti.&lt;/p&gt;</DESCRIPTION>
@@ -62648,6 +62592,88 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Kosmetická sada pro maminku - sprchový gel 100 ml, šampon 100 ml a mýdlo 100 g</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dárkový kosmetický balíček pro maminku. Kosmetická sada mamince obsahuje sprchový gel, vlasový šampon a ručně vyráběné mýdlo. Balíček je krásný dárek pro maminku k narozeninám, svátku nebo k vánocům.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Dárkový kosmetický balíček pro maminku. Kosmetická sada mamince obsahuje sprchový gel, vlasový šampon a ručně vyráběné mýdlo. Balíček je krásný dárek pro maminku k narozeninám, svátku nebo k vánocům.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/2d185922-d858-46b5-8333-d35c7efc2e11.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC210183-2.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2018/09/BC210183_C.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2018/09/BC210183_B.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC210183</CODE>
+    <EAN>8595590708877</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>219.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Čokoládové pralinky pro paní učitelku 90 g</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Udělejte radost paní učitelce a poděkujte jí za její trpělivost, vědomosti a péči tímto lahodným a elegantním dárkem. Čokoládové pralinky pro paní učitelku – sladká odměna za skvělou práci!&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>Udělejte radost paní učitelce a poděkujte jí za její trpělivost, vědomosti a péči tímto lahodným a elegantním dárkem. &lt;strong&gt;Čokoládové pralinky pro paní učitelku – sladká odměna za skvělou práci!&lt;/strong&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Sladkosti</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Sladkosti</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/05/5e8826ed-0439-4336-b0f3-a80d29c6fcd6.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/05/BC250028-PRO-PANI-UCITELKU.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/pralinky.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC250028</CODE>
+    <EAN>8595590729599</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>12.00</VAT>
+    <PRICE_VAT>249.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dárková svíčka ve skle 260 g – Jablko a skořice</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dárková svíčka ve skle 260 g – Jablko a skořice provoní domov příjemnou kombinací sladkého jablka a hřejivé skořice. Vonná svíčka ve skleněném obalu vytvoří útulnou atmosféru během podzimních a…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Dárková svíčka ve skle 260 g – Jablko a skořice provoní domov příjemnou kombinací sladkého jablka a hřejivé skořice. Vonná svíčka ve skleněném obalu vytvoří útulnou atmosféru během podzimních a zimních večerů. Krásný dárek k Vánocům, narozeninám nebo jen tak pro radost.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260478-svicka-jablko-skorice-260g-interier.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260478-svicka-jablko-skorice-260g.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260478-svicka-jablko-skorice-260g-detail.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260478</CODE>
+    <EAN>8595590738744</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>299.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Plechový dárkový koš - kosmetika s kokosovým olejem</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Dárkový plechový box s kosmetikou s kokosovým olejem obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý kosmetický dárek pro ženu k narozeninám,…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Dárkový plechový box s kosmetikou s kokosovým olejem obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý kosmetický dárek pro ženu k narozeninám, k svátku, pro radost nebo k Vánocům.&lt;/p&gt;</DESCRIPTION>
@@ -62728,32 +62754,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>499.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Kulaté žvýkačky v plastové dóze, 100 g - Na cesty</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Kulaté žvýkažky v praktické plastové dóze, která zůstane po spotřebování k dalšímu užití. Váha 100 g&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Kulaté žvýkažky v praktické plastové dóze, která zůstane po spotřebování k dalšímu užití. Váha 100 g&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Sladkosti</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Sladkosti</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC220063-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/11/BC220063_kulate_zvykacky_plast_doza_100g_na_cesty.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC220063</CODE>
-    <EAN>8595590772205</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>12.00</VAT>
-    <PRICE_VAT>79.00</PRICE_VAT>
     <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
       <AMOUNT>0</AMOUNT>
