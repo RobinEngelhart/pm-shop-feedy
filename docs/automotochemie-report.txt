@@ -1,9 +1,9 @@
 Dodavatel: Automotochemie (Drive)
-Položek ve feedu dodavatele: 1171
-Produktů ve výstupu: 891 (z toho bez skladu: 164)
-Cena z doporučené/prodejní ceny dodavatele: 0, cena z koeficientu: 891
+Položek ve feedu dodavatele: 1173
+Produktů ve výstupu: 893 (z toho bez skladu: 164)
+Cena z doporučené/prodejní ceny dodavatele: 0, cena z koeficientu: 893
 Zboží jen pro dospělé (18+): 0
-Viditelnost v e-shopu: {'visible': 727, 'hidden': 164}
+Viditelnost v e-shopu: {'visible': 729, 'hidden': 164}
 Ruční ceny z ceny-rucne.csv: 0
 Zmizelo z feedu dodavatele – ponecháno se skladem 0: 0, vypuštěno po lhůtě: 0
 

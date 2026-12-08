@@ -17783,36 +17783,6 @@ Kosmetika obsahuje parfém pačule - je to vůně s výraznými zemitými, dřev
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Plechový dárkový koš - s arganovým olejem</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Kovový dárkový koš s kosmetikou s arganovým olejem obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý kosmetický dárek pro ženu k narozeninám, k…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Kovový dárkový koš s kosmetikou s arganovým olejem obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý kosmetický dárek pro ženu k narozeninám, k svátku, pro radost nebo k Vánocům, navíc s praktickým plechovým boxem.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Herbs</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/86289886-f229-452a-8978-9ce2edfeba12.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200140-darkovy-plechovy-box-argan.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055005-argan-pena-do-koupele.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055003-argan-sampon.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055002-argan-sprchovy-gel.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055006-argan-tuhe-mydlo.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC200140</CODE>
-    <EAN>8595590790667</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>699.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Plechový dárkový koš - kosmetika s olivovým olejem</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Dárkový koš s kosmetikou s olivovým olejem obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, tuhé mýdlo, pěnivou a šumivou bombu do koupele a praktický plechový box. Skvělý luxucní dárek pro…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Dárkový koš s kosmetikou s olivovým olejem obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, tuhé mýdlo, pěnivou a šumivou bombu do koupele a praktický plechový box. Skvělý luxucní dárek pro ženu k narozeninám, k svátku, pro radost nebo k Vánocům.&lt;/p&gt;</DESCRIPTION>
@@ -21744,32 +21714,6 @@ Kosmetika obsahuje parfém pačule - je to vůně s výraznými zemitými, dřev
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>59.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Vánoční mléčná čokoláda 10 g - holčička v červeném</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Sladký vánoční dárek. Dárková vánoční mléčná čokoláda 10 g s vánočním motivem - holčička v červeném. Krásný drobný, ale milý vánoční dáreček.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Sladký vánoční dárek. Dárková vánoční mléčná čokoláda 10 g s vánočním motivem - holčička v červeném. Krásný drobný, ale milý vánoční dáreček.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Sladkosti</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Sladkosti</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC620055-vanoce-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC620055-mala-cokolada-modr.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC620055</CODE>
-    <EAN>8595590779037</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>12.00</VAT>
-    <PRICE_VAT>34.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
@@ -27332,32 +27276,6 @@ Kosmetika obsahuje parfém pačule - je to vůně s výraznými zemitými, dřev
     </IMAGES>
     <CODE>BG-BC190356</CODE>
     <EAN>8595590788497</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>399.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dřevěné nástěnné hodiny 24 cm - do hospody včas</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dřevěné hodiny s potiskem pro muže pivaře - do hospody choď vždy včas. Dřevěné hodiny jsou krásný dárek pro muže a pěkná dekorace k zavěšení do kuchyně, kanceláře nebo pracovny.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Dřevěné hodiny s potiskem pro muže pivaře - do hospody choď vždy včas. Dřevěné hodiny jsou krásný dárek pro muže a pěkná dekorace k zavěšení do kuchyně, kanceláře nebo pracovny.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC190362-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2019/10/products-BC190362-hodiny-do-hospody.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC190362</CODE>
-    <EAN>8595590788558</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>399.00</PRICE_VAT>
@@ -39739,35 +39657,6 @@ Ušatý parťák do školy a školky na všechna dobrodružství tam i venku! Ve
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Vánoční trpaslice s dlouhýma nohama</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Nalaďte si doma vánoční atmosféru pomocí tohoto vánočního trpaslíka na dlouhých nohách. Trpaslíci jsou ale i skvělým dárkem milovaným lidem, jelikož jsou každoročním strážcem dobré atmosféry. Takový…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Nalaďte si doma vánoční atmosféru pomocí tohoto vánočního trpaslíka na dlouhých nohách. Trpaslíci jsou ale i skvělým dárkem milovaným lidem, jelikož jsou každoročním strážcem dobré atmosféry. Takový trpaslík doma je známkou úspěšných svátků.
-
-&amp;amp;nbsp;&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/skritek03-vanoce-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/trpaslice-dlouha-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/trpaslice-dlouhy-nohy-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/trpaslici-mix-dlouhy-1.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-skritek03</CODE>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>499.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Chlapeček sedící - červený</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Santův pomocník s roztomilou červenou čepicí je určen k sezení a bude tak krásně zdobit krbovou římsu či okno. Roztomilé figurky v červeném oblečku vám budou dělat radost po celou dobu adventu.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Santův pomocník s roztomilou červenou čepicí je určen k sezení a bude tak krásně zdobit krbovou římsu či okno. Roztomilé figurky v červeném oblečku vám budou dělat radost po celou dobu adventu.&lt;/p&gt;</DESCRIPTION>
@@ -47457,34 +47346,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Dětská kosmetická sada pro holky - sprchový gel 200 ml a sada gumiček do vlasů Jednorožec</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Přineste trochu magie do každého dne s naším dárkovým balením "Jednorožec"!&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Přineste trochu magie do každého dne s naším dárkovým balením "Jednorožec"!&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC240078-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240078_W.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC240078.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC240078B.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC240078</CODE>
-    <EAN>8595590727410</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>149.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Beer Spa pivní sprchový gel 100 ml s extrakty pivních kvasnic a chmele</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Pivní sprchový gel s extrakty z pivních kvasnic a chmele. Sprchový gel obsahuje kvalitní mycí a ošetřující složky, vyvážené pH a účinně myje pokožku.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Pivní sprchový gel s extrakty z pivních kvasnic a chmele. Sprchový gel obsahuje kvalitní mycí a ošetřující složky, vyvážené pH a účinně myje pokožku.&lt;/p&gt;</DESCRIPTION>
@@ -50706,36 +50567,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
       <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/stromekB.jpg</IMAGE>
     </IMAGES>
     <CODE>BG-BC250141</CODE>
-    <EAN>8595590731714</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>249.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Vánoční dárková sada v plechovém boxu - 2x sprchový gel 100 ml, sada svíček a plechová krabička "srdce" - louskáček</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Stylová vánoční sada s motivem Louskáčka. Plechový box ukrývá dva sprchové gely 100 ml s vůní jablka a skořice, čtyři svíčky ve tvaru perníčků a plechové srdce.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Stylová vánoční sada s motivem Louskáčka. Plechový box ukrývá dva sprchové gely 100 ml s vůní jablka a skořice, čtyři svíčky ve tvaru perníčků a plechové srdce.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC250142-vanoce-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/louskacek-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/BC250142_W.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/BC250139_SVICKY.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/louskacekB.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/louskacekC.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC250142</CODE>
     <EAN>8595590731714</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
@@ -60129,58 +59960,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Krbové zápalky XL - pro krásné vánoční chvíle</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Krbové zápalky XL – Pro krásné vánoční chvíle jsou extra dlouhé zápalky v originálním vánočním tubusu. Praktický a stylový doplněk ke krbu či kamnům, který potěší také jako milý vánoční dárek.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;strong&gt;Krbové zápalky XL – Pro krásné vánoční chvíle&lt;/strong&gt; jsou extra dlouhé zápalky v originálním vánočním tubusu. Praktický a stylový doplněk ke krbu či kamnům, který potěší také jako milý vánoční dárek.</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/09/BC260386-1.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/09/BC260386.png</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260386</CODE>
-    <EAN>8595590737822</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>169.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Krbové zápalky XL - Krásné Vánoce</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Krbové zápalky XL – Krásné Vánoce jsou extra dlouhé zápalky v originálním vánočním tubusu. Praktický a stylový doplněk ke krbu či kamnům a zároveň milý vánoční dárek pro chvíle plné tepla a pohody.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;strong&gt;Krbové zápalky XL – Krásné Vánoce&lt;/strong&gt; jsou extra dlouhé zápalky v originálním vánočním tubusu. Praktický a stylový doplněk ke krbu či kamnům a zároveň milý vánoční dárek pro chvíle plné tepla a pohody.</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/09/BC260387-1.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/09/BC260387.png</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260387</CODE>
-    <EAN>8595590737839</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>169.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Krbové zápalky XL - Na horách je dobře</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Krbové zápalky XL – Na horách je dobře jsou extra dlouhé zápalky v originálním dárkovém tubusu s horským motivem. Praktický a stylový doplněk ke krbu či kamnům, ideální pro všechny milovníky hor, chat a chalup.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;strong&gt;Krbové zápalky XL – Na horách je dobře&lt;/strong&gt; jsou extra dlouhé zápalky v originálním dárkovém tubusu s horským motivem. Praktický a stylový doplněk ke krbu či kamnům, ideální pro všechny milovníky hor, chat a chalup.</DESCRIPTION>
@@ -62589,6 +62368,227 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Plechový dárkový koš - s arganovým olejem</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Kovový dárkový koš s kosmetikou s arganovým olejem obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý kosmetický dárek pro ženu k narozeninám, k…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Kovový dárkový koš s kosmetikou s arganovým olejem obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý kosmetický dárek pro ženu k narozeninám, k svátku, pro radost nebo k Vánocům, navíc s praktickým plechovým boxem.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Herbs</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/86289886-f229-452a-8978-9ce2edfeba12.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200140-darkovy-plechovy-box-argan.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055005-argan-pena-do-koupele.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055003-argan-sampon.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055002-argan-sprchovy-gel.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055006-argan-tuhe-mydlo.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC200140</CODE>
+    <EAN>8595590790667</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>699.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vánoční mléčná čokoláda 10 g - holčička v červeném</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Sladký vánoční dárek. Dárková vánoční mléčná čokoláda 10 g s vánočním motivem - holčička v červeném. Krásný drobný, ale milý vánoční dáreček.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Sladký vánoční dárek. Dárková vánoční mléčná čokoláda 10 g s vánočním motivem - holčička v červeném. Krásný drobný, ale milý vánoční dáreček.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Sladkosti</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Sladkosti</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC620055-vanoce-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC620055-mala-cokolada-modr.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC620055</CODE>
+    <EAN>8595590779037</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>12.00</VAT>
+    <PRICE_VAT>34.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dřevěné nástěnné hodiny 24 cm - do hospody včas</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dřevěné hodiny s potiskem pro muže pivaře - do hospody choď vždy včas. Dřevěné hodiny jsou krásný dárek pro muže a pěkná dekorace k zavěšení do kuchyně, kanceláře nebo pracovny.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Dřevěné hodiny s potiskem pro muže pivaře - do hospody choď vždy včas. Dřevěné hodiny jsou krásný dárek pro muže a pěkná dekorace k zavěšení do kuchyně, kanceláře nebo pracovny.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC190362-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2019/10/products-BC190362-hodiny-do-hospody.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC190362</CODE>
+    <EAN>8595590788558</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>399.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vánoční trpaslice s dlouhýma nohama</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Nalaďte si doma vánoční atmosféru pomocí tohoto vánočního trpaslíka na dlouhých nohách. Trpaslíci jsou ale i skvělým dárkem milovaným lidem, jelikož jsou každoročním strážcem dobré atmosféry. Takový…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Nalaďte si doma vánoční atmosféru pomocí tohoto vánočního trpaslíka na dlouhých nohách. Trpaslíci jsou ale i skvělým dárkem milovaným lidem, jelikož jsou každoročním strážcem dobré atmosféry. Takový trpaslík doma je známkou úspěšných svátků.
+
+&amp;amp;nbsp;&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/skritek03-vanoce-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/trpaslice-dlouha-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/trpaslice-dlouhy-nohy-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/trpaslici-mix-dlouhy-1.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-skritek03</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>499.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dětská kosmetická sada pro holky - sprchový gel 200 ml a sada gumiček do vlasů Jednorožec</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Přineste trochu magie do každého dne s naším dárkovým balením "Jednorožec"!&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Přineste trochu magie do každého dne s naším dárkovým balením "Jednorožec"!&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC240078-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240078_W.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC240078.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC240078B.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC240078</CODE>
+    <EAN>8595590727410</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>149.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vánoční dárková sada v plechovém boxu - 2x sprchový gel 100 ml, sada svíček a plechová krabička "srdce" - louskáček</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Stylová vánoční sada s motivem Louskáčka. Plechový box ukrývá dva sprchové gely 100 ml s vůní jablka a skořice, čtyři svíčky ve tvaru perníčků a plechové srdce.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Stylová vánoční sada s motivem Louskáčka. Plechový box ukrývá dva sprchové gely 100 ml s vůní jablka a skořice, čtyři svíčky ve tvaru perníčků a plechové srdce.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC250142-vanoce-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/louskacek-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/BC250142_W.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/BC250139_SVICKY.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/louskacekB.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/louskacekC.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC250142</CODE>
+    <EAN>8595590731714</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>249.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Krbové zápalky XL - pro krásné vánoční chvíle</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Krbové zápalky XL – Pro krásné vánoční chvíle jsou extra dlouhé zápalky v originálním vánočním tubusu. Praktický a stylový doplněk ke krbu či kamnům, který potěší také jako milý vánoční dárek.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;strong&gt;Krbové zápalky XL – Pro krásné vánoční chvíle&lt;/strong&gt; jsou extra dlouhé zápalky v originálním vánočním tubusu. Praktický a stylový doplněk ke krbu či kamnům, který potěší také jako milý vánoční dárek.</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/09/BC260386-1.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/09/BC260386.png</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260386</CODE>
+    <EAN>8595590737822</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>169.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Krbové zápalky XL - Krásné Vánoce</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Krbové zápalky XL – Krásné Vánoce jsou extra dlouhé zápalky v originálním vánočním tubusu. Praktický a stylový doplněk ke krbu či kamnům a zároveň milý vánoční dárek pro chvíle plné tepla a pohody.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;strong&gt;Krbové zápalky XL – Krásné Vánoce&lt;/strong&gt; jsou extra dlouhé zápalky v originálním vánočním tubusu. Praktický a stylový doplněk ke krbu či kamnům a zároveň milý vánoční dárek pro chvíle plné tepla a pohody.</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/09/BC260387-1.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/09/BC260387.png</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260387</CODE>
+    <EAN>8595590737839</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>169.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -131937,6 +131937,81 @@ P337 + P313 &amp;nbsp; Přetrvává-li podráždění očí: Vyhledejte lékařs
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>1380.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Protiskluzová podložka SILICON GRANDE černá - Compass 06245</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Silikonová protiskluzová podložka - extra přilnavá&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Jedinečná podložka s velmi silnou přilnavostí, i na velmi šikmých plochách pevně drží a zajišťuje různé předměty před samovolným sklouznutím.&lt;/p&gt;
+
+&lt;p&gt;Vysoké bočnice zadrží i rozměrnější předměty. Jedinečný tvar s výřezy na stranách umožňuje umístit telefon jako do držáku. Díky výřezům v horní i dolní části je možné položit telefon i s napájecím kabelem tak, že bočnice nepřekážejí.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Pokud podložka časem díky prachu ztratí svou přilnavost, stačí ji jen omýt vlažnou vodou se saponátem a efekt přilnavosti bude obnoven.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;rozměry vnější 10 x 15 x 2 cm&lt;br /&gt;
+rozměry vnitřní 7,6 x 12,9 cm&lt;/p&gt;</DESCRIPTION>
+    <SUPPLIER>Automotochemie (Drive)</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Auto-moto &gt; Autodoplňky</CATEGORY>
+      <DEFAULT_CATEGORY>Auto-moto &gt; Autodoplňky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/06245.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/06245_3.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/06245_1.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/06245_2.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/06245_4.jpg</IMAGE>
+    </IMAGES>
+    <CODE>AC-06245</CODE>
+    <EAN>8591686062458</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>109.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Sada nářadí (23ks) - VIGOR Equipment V3734</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Gola sada 23 ks nářadí v plastovém kufříku.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Gola sada 1/4", 23 dílů – &lt;!--TgQPHd||||[]--&gt;VIGOR V3734&lt;!--TgQPHd|||kB0Yic|[[&amp;quot;/goto?url\u003dCAESagHEIkXXDJdYP0TEIBlwFNBv7e6tA_eFfK2ikbkFh4NBVJo0lGuDRrORgEVG04KLiXuMIYTz4ycxbBPlvVNYCGtBY9zO3KrlN1YM6tvj_6-BXwAd3VHtBGOa4wMfYmP575DnIcDp6hV_TCc&amp;quot;,null,[null,null,1,null,null,null,null,null,null,[[1796718063748231,100549883,1144659971],null,null,null,null,[[2,13]]],null,null,[244939,null,2],null,null,[{&amp;quot;1218&amp;quot;:[12,null,null,null,[7,null,null,null,1,6]]}]],null,null,2,null,null,null,null,0]]--&gt;&lt;!--TgQPHd|||kB0Yic;u9afN;kEV45c|[[[&amp;quot;VIGOR&amp;quot;,&amp;quot;&amp;quot;,&amp;quot;shop.alfavaria.cz&amp;quot;,&amp;quot;https://encrypted-tbn0.gstatic.com/faviconV2?url\u003dhttps://shop.alfavaria.cz\u0026client\u003dAIM\u0026size\u003d32\u0026type\u003dFAVICON\u0026fallback_opts\u003dTYPE,SIZE,URL&amp;quot;,&amp;quot;&amp;quot;,&amp;quot;0894244c-31b2-4848-801e-e73d45fb4b25&amp;quot;,[[1796718063748231,100549883,1144659971],null,null,null,null,[[2,13]]],&amp;quot;/goto?url\u003dCAESagHEIkXXDJdYP0TEIBlwFNBv7e6tA_eFfK2ikbkFh4NBVJo0lGuDRrORgEVG04KLiXuMIYTz4ycxbBPlvVNYCGtBY9zO3KrlN1YM6tvj_6-BXwAd3VHtBGOa4wMfYmP575DnIcDp6hV_TCc&amp;quot;],null,null,[[null,null,1,null,null,null,null,null,null,[[1796718063748231,100549883,1144659971],null,null,null,null,[[2,13]]],null,null,[244939,null,2],null,null,[{&amp;quot;1218&amp;quot;:[12,null,null,null,[7,null,null,null,1,6]]}]],null,&amp;quot;https://encrypted-tbn0.gstatic.com/faviconV2?url\u003dhttps://shop.alfavaria.cz\u0026client\u003dAIM\u0026size\u003d32\u0026type\u003dFAVICON\u0026fallback_opts\u003dTYPE,SIZE,URL&amp;quot;,null,[null,null,null,null,null,null,null,null,null,null,null,null,[327770,null,0]]]],{&amp;quot;u&amp;quot;:0},{&amp;quot;u&amp;quot;:0}]--&gt;&lt;!--TgQPHd||||[]--&gt;&lt;!--TgQPHd||||[]--&gt;&lt;br /&gt;
+&lt;!--TgQPHd||||[]--&gt;&lt;br /&gt;
+Kompaktní a odolná 23dílná gola sada německé značky VIGOR Equipment s upínacím čtyřhranem 1/4" (6,3 mm) je ideální volbou pro autoservisy, řemeslníky i náročné domácí kutily. Všechny díly jsou přehledně uloženy v pevném plastovém kufříku, který se snadno vejde do dílenského vozíku, brašny i přihrádky v autě.&lt;/p&gt;
+
+&lt;p&gt;1× přepínací ráčna 1/4"&lt;!--TgQPHd||||[]--&gt; (kód V1038, délka 150 mm)&lt;!--TgQPHd||||[]--&gt;&lt;!--TgQPHd||||[]--&gt;&lt;br /&gt;
+1× prodlužovací nástavec 1/4"&lt;!--TgQPHd||||[]--&gt; (kód V2456, délka 100 mm)&lt;!--TgQPHd||||[]--&gt;&lt;!--TgQPHd||||[]--&gt;&lt;br /&gt;
+1× adaptér na bity 1/4"&lt;!--TgQPHd||||[]--&gt; (kód V3651, 4hran na 6hran, délka 25 mm)&lt;!--TgQPHd||||[]--&gt;&lt;!--TgQPHd||||[]--&gt;&lt;br /&gt;
+12× nástrčná hlavice 1/4" (6hran, délka 25 mm):&lt;!--TgQPHd||||[]--&gt; 4; 4,5; 5; 5,5; 6; 7; 8; 9; 10; 11; 12; 13 mm&lt;!--TgQPHd||||[]--&gt;&lt;!--TgQPHd||||[]--&gt;&lt;br /&gt;
+8× šroubovací bit 1/4":&lt;!--TgQPHd||||[]--&gt;&lt;!--TgQPHd||||[]--&gt;&lt;/p&gt;
+
+&lt;p&gt;Křížové (PH): PH1, PH2&lt;!--TgQPHd||||[]--&gt;&lt;!--TgQPHd||||[]--&gt;&lt;br /&gt;
+Křížové (PZ): PZ1, PZ2&lt;!--TgQPHd||||[]--&gt;&lt;!--TgQPHd||||[]--&gt;&lt;br /&gt;
+TORX: T15, T20, T25, T30&lt;!--TgQPHd||||[]--&gt;&lt;!--TgQPHd||||[]--&gt;&lt;br /&gt;
+&lt;!--TgQPHd||||[]--&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;!--TgQPHd||||[]--&gt;&lt;br /&gt;
+&lt;!--TgQPHd||||[]--&gt;&lt;/p&gt;</DESCRIPTION>
+    <SUPPLIER>Automotochemie (Drive)</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Auto-moto &gt; Autodoplňky</CATEGORY>
+      <DEFAULT_CATEGORY>Auto-moto &gt; Autodoplňky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/Vigor_V3734.png</IMAGE>
+    </IMAGES>
+    <CODE>AC-HAZV3734</CODE>
+    <EAN>4047728037341</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>1813.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
