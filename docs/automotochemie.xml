@@ -82,7 +82,9 @@ Pokud se aplikuje mezi delšími výměnami oleje, doplňuje veškerá nezbytná
   <SHOPITEM>
     <NAME>Koncentrovaný diesel aditiv zimní Anti-Gel na 950 litrů nafty (946 ml)</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;V zimním období brání gelovatění nafty a podporuje snadné nastartování.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Koncentrovaný diesel aditiv zimní na 950 litrů nafty. Přísada udržuje v čistotě palivové cesty a vnitřní prostory diesel motorů. Absorbuje vodu, která se v palivové soustavě vytváří kondenzací, odstraňuje veškeré nečistoty z trysek a ventilů. V zimním období zabraňuje houstnutí a gelovatění nafty (vylučování parafinových částic, které mohou ucpat palivový filtr a soustavu) a tím podporuje snadné startování. Optimalizuje spotřebu paliva, snižuje kouřivost motoru.&lt;/p&gt;
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Pozor: Výrobek má poškozený obal -&amp;nbsp;odřenou etiketu!&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Koncentrovaný diesel aditiv zimní na 950 litrů nafty. Přísada udržuje v čistotě palivové cesty a vnitřní prostory diesel motorů. Absorbuje vodu, která se v palivové soustavě vytváří kondenzací, odstraňuje veškeré nečistoty z trysek a ventilů. V zimním období zabraňuje houstnutí a gelovatění nafty (vylučování parafinových částic, které mohou ucpat palivový filtr a soustavu) a tím podporuje snadné startování. Optimalizuje spotřebu paliva, snižuje kouřivost motoru.&lt;/p&gt;
 
 &lt;p&gt;&lt;strong&gt;Použití a dávkování:&lt;/strong&gt;&lt;/p&gt;
 
@@ -31459,9 +31461,9 @@ Díky vysoce koncentrované vůni a dřevěnému difuzéru je vůně stále a op
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>34.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>5</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -64524,9 +64526,9 @@ Plastová krabička náhradních autožárovek a pojistek, homologace E.&lt;/p&g
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>146.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>5</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
