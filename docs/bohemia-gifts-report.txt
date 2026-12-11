@@ -1,18 +1,17 @@
 Dodavatel: Bohemia Gifts
-Položek ve feedu dodavatele: 2226
-Produktů ve výstupu: 2062 (z toho bez skladu: 0)
-Cena z doporučené/prodejní ceny dodavatele: 2062, cena z koeficientu: 0
+Položek ve feedu dodavatele: 2231
+Produktů ve výstupu: 2068 (z toho bez skladu: 0)
+Cena z doporučené/prodejní ceny dodavatele: 2068, cena z koeficientu: 0
 Zboží jen pro dospělé (18+): 190
-Viditelnost v e-shopu: {'visible': 1872, 'showRegistered': 190}
+Viditelnost v e-shopu: {'visible': 1878, 'showRegistered': 190}
 Ruční ceny z ceny-rucne.csv: 0
 Zmizelo z feedu dodavatele – ponecháno se skladem 0: 186, vypuštěno po lhůtě: 0
 
-Vyřazené položky (164):
+Vyřazené položky (163):
   - BC220247 Dětské body s vlastním potiskem – personalizovaný produkt (nutné zadání od zákazníka)
   - BC220248 Tričko s vlastním potiskem - klasický střih – personalizovaný produkt (nutné zadání od zákazníka)
   - BC220249 Dámské bílé tričko s vlastním potiskem – personalizovaný produkt (nutné zadání od zákazníka)
   - SU200102VL Keramický hrnek s vlastním potiskem 330 ml v krabičce – personalizovaný produkt (nutné zadání od zákazníka)
-  - SU220022VL Mega hrnek s vlastním potiskem 550 ml – personalizovaný produkt (nutné zadání od zákazníka)
   - SU200101VL Plechový smaltovaný hrnek s vlastním potiskem – personalizovaný produkt (nutné zadání od zákazníka)
   - SU220031VL Skleněný pivní půllitr s vlastním potiskem 500 ml v dárkové krabici – personalizovaný produkt (nutné zadání od zákazníka)
   - PE5VL Dárkové červené víno Merlot s vlastní etiketou 0,75 l – personalizovaný produkt (nutné zadání od zákazníka)
