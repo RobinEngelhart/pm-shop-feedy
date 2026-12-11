@@ -1,11 +1,11 @@
 Dodavatel: Bohemia Gifts
-Položek ve feedu dodavatele: 2231
-Produktů ve výstupu: 2068 (z toho bez skladu: 0)
-Cena z doporučené/prodejní ceny dodavatele: 2068, cena z koeficientu: 0
+Položek ve feedu dodavatele: 2229
+Produktů ve výstupu: 2066 (z toho bez skladu: 0)
+Cena z doporučené/prodejní ceny dodavatele: 2066, cena z koeficientu: 0
 Zboží jen pro dospělé (18+): 190
-Viditelnost v e-shopu: {'visible': 1878, 'showRegistered': 190}
+Viditelnost v e-shopu: {'visible': 1876, 'showRegistered': 190}
 Ruční ceny z ceny-rucne.csv: 0
-Zmizelo z feedu dodavatele – ponecháno se skladem 0: 186, vypuštěno po lhůtě: 0
+Zmizelo z feedu dodavatele – ponecháno se skladem 0: 188, vypuštěno po lhůtě: 0
 
 Vyřazené položky (163):
   - BC220247 Dětské body s vlastním potiskem – personalizovaný produkt (nutné zadání od zákazníka)

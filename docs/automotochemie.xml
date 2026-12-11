@@ -64755,9 +64755,9 @@ P501 &amp;nbsp; Odstraňte obsah/obal předáním oprávněné osobě k naklád�
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>363.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>5</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -64847,8 +64847,8 @@ P337 + P313 &amp;nbsp; Přetrvává-li podráždění očí: Vyhledejte lékařs
     <IMAGES>
       <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30247_d.jpg</IMAGE>
       <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30247_a.jpg</IMAGE>
-      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/303/30300_Graphene_Duo_Pack.jpg</IMAGE>
       <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30300.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/303/30300_kit.jpg</IMAGE>
     </IMAGES>
     <CODE>AC-30300</CODE>
     <CURRENCY>CZK</CURRENCY>

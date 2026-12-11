@@ -172,7 +172,7 @@
     <PRICE_VAT>38.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>192</AMOUNT>
+      <AMOUNT>172</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -397,7 +397,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>4246</AMOUNT>
+      <AMOUNT>4210</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -422,7 +422,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>5058</AMOUNT>
+      <AMOUNT>5022</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -470,9 +470,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>21.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>40</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -672,7 +672,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1622</AMOUNT>
+      <AMOUNT>1346</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -697,7 +697,7 @@
     <PRICE_VAT>87.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>322</AMOUNT>
+      <AMOUNT>302</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -897,7 +897,7 @@
     <PRICE_VAT>21.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>904</AMOUNT>
+      <AMOUNT>784</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1022,7 +1022,7 @@
     <PRICE_VAT>63.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>2433</AMOUNT>
+      <AMOUNT>2397</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1047,7 +1047,7 @@
     <PRICE_VAT>95.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>255</AMOUNT>
+      <AMOUNT>135</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1172,7 +1172,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>271</AMOUNT>
+      <AMOUNT>235</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1422,7 +1422,7 @@
     <PRICE_VAT>39.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>280</AMOUNT>
+      <AMOUNT>220</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1472,7 +1472,7 @@
     <PRICE_VAT>49.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>987</AMOUNT>
+      <AMOUNT>651</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1872,7 +1872,7 @@
     <PRICE_VAT>286.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1472</AMOUNT>
+      <AMOUNT>1443</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1920,9 +1920,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>149.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>1</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2122,7 +2122,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>222</AMOUNT>
+      <AMOUNT>210</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2297,7 +2297,7 @@
     <PRICE_VAT>87.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>296</AMOUNT>
+      <AMOUNT>295</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2447,7 +2447,7 @@
     <PRICE_VAT>1401.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>13</AMOUNT>
+      <AMOUNT>12</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2497,7 +2497,7 @@
     <PRICE_VAT>79.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>29</AMOUNT>
+      <AMOUNT>28</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2647,7 +2647,7 @@
     <PRICE_VAT>111.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1322</AMOUNT>
+      <AMOUNT>1286</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2672,7 +2672,7 @@
     <PRICE_VAT>220.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>162</AMOUNT>
+      <AMOUNT>160</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2872,7 +2872,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>324</AMOUNT>
+      <AMOUNT>288</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2997,7 +2997,7 @@
     <PRICE_VAT>485.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>23</AMOUNT>
+      <AMOUNT>21</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3272,7 +3272,7 @@
     <PRICE_VAT>286.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>361</AMOUNT>
+      <AMOUNT>349</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3697,7 +3697,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>2791</AMOUNT>
+      <AMOUNT>2635</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3897,7 +3897,7 @@
     <PRICE_VAT>63.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>145</AMOUNT>
+      <AMOUNT>143</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3997,7 +3997,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>3627</AMOUNT>
+      <AMOUNT>3626</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4122,7 +4122,7 @@
     <PRICE_VAT>39.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1254</AMOUNT>
+      <AMOUNT>1122</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4397,7 +4397,7 @@
     <PRICE_VAT>86.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1336</AMOUNT>
+      <AMOUNT>1276</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4572,7 +4572,7 @@
     <PRICE_VAT>153.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>199</AMOUNT>
+      <AMOUNT>198</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4722,7 +4722,7 @@
     <PRICE_VAT>327.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>54</AMOUNT>
+      <AMOUNT>52</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4872,7 +4872,7 @@
     <PRICE_VAT>220.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>116</AMOUNT>
+      <AMOUNT>112</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4922,7 +4922,7 @@
     <PRICE_VAT>79.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>46</AMOUNT>
+      <AMOUNT>45</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5497,7 +5497,7 @@
     <PRICE_VAT>50.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>419</AMOUNT>
+      <AMOUNT>299</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5772,7 +5772,7 @@
     <PRICE_VAT>51.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>69</AMOUNT>
+      <AMOUNT>57</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5847,7 +5847,7 @@
     <PRICE_VAT>20.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>797</AMOUNT>
+      <AMOUNT>717</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5872,7 +5872,7 @@
     <PRICE_VAT>111.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1448</AMOUNT>
+      <AMOUNT>1244</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6347,7 +6347,7 @@
     <PRICE_VAT>51.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>85</AMOUNT>
+      <AMOUNT>73</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6547,7 +6547,7 @@
     <PRICE_VAT>813.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>17</AMOUNT>
+      <AMOUNT>15</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -33526,6 +33526,32 @@ Přepadne-li Vás chuť na čokoládu, uvařte si čokoládový čaj!&lt;/p&gt;<
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Dekorační obrázek 15 x 42 cm - Rodina</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 15 x 42 cm - Rodina. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 15 x 42 cm - Rodina. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC210293-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC210293-2.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC210293</CODE>
+    <EAN>8595590709645</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>599.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Dekorační obrázek 20 x 35 cm - Domov</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 20 x 35 cm - Domov. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 20 x 35 cm - Domov. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</DESCRIPTION>
@@ -41086,32 +41112,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Vonná svíčka pro svělou kámošku v dárkovém obalu 200 g</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Luxusní vonná svíčka ve skle s papírovým víčkem.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Luxusní vonná svíčka ve skle s papírovým víčkem.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC220283-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/12/BC220283_kamoska_w.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC220283</CODE>
-    <EAN>8595590774575</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>269.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Vonná svíčka v dárkovém obalu 200 g - mockrát děkuji</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Luxusní vonná svíčka ve skle s papírovým víčkem.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Luxusní vonná svíčka ve skle s papírovým víčkem.&lt;/p&gt;</DESCRIPTION>
@@ -45132,32 +45132,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Prodejní display - pěnivé a šumivé bomby do vany 16 ks</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Prodejní display obsahuje 16 kusů ručně vyráběných šumivých a pěnivých bomb do vany ve tvaru koule.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Prodejní display obsahuje 16 kusů ručně vyráběných šumivých a pěnivých bomb do vany ve tvaru koule.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/08/e5614848-2445-4adf-b973-3525fd347f94.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/08/bomby-display-novy.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC200181</CODE>
-    <EAN>8595590790407</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>1549.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Tuhé mýdlo pro děti 100 g s hračkou VODNÍ SVĚT</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Objevte zábavné a voňavé borůvkové mýdlo s překvapením uvnitř! Každé toaletní mýdlo ukrývá malou hračku, která se objeví, jakmile se mýdlo spotřebuje. Ideální volba pro děti, které promění každé mytí…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Objevte zábavné a voňavé borůvkové mýdlo s překvapením uvnitř! Každé toaletní mýdlo ukrývá malou hračku, která se objeví, jakmile se mýdlo spotřebuje. Ideální volba pro děti, které promění každé mytí rukou v napínavé dobrodružství. K dispozici ve variantách s motivem jednorožce, mořského světa, farma či safari svět.&lt;/p&gt;</DESCRIPTION>
@@ -46420,33 +46394,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </IMAGES>
     <CODE>BG-BC240069</CODE>
     <EAN>8595590727328</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>199.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Keramický aroma domeček - Krásné Vánoce</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Provoňte Váš domov s naším vánočním vonným kamenem, který je dokonalým spojením elegance a pohody. Sada obsahuje keramický domeček a parfém na navonění.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Provoňte Váš domov s naším vánočním vonným kamenem, který je dokonalým spojením elegance a pohody. Sada obsahuje keramický domeček a parfém na navonění.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC240070-vanoce-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/09/BC240070_vanoce_w.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/09/difuzer-domky.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC240070</CODE>
-    <EAN>8595590727335</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>199.00</PRICE_VAT>
@@ -59249,32 +59196,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Sůl do koupele 690 g ve skle - levandule</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Sůl do koupele 690 g ve skle – Levandule . Voňavá koupelová sůl s příjemnou levandulovou vůní pro chvíle relaxace a domácí pohody. Elegantní skleněné balení z ní dělá také krásný dárek.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>Sůl do koupele 690 g ve skle – &lt;strong data-start="55" data-end="68"&gt;Levandule&lt;/strong&gt;. Voňavá koupelová sůl s příjemnou levandulovou vůní pro chvíle relaxace a domácí pohody. Elegantní skleněné balení z ní dělá také krásný dárek.</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/08/BC260290.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/08/BC260290-.png</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260290</CODE>
-    <EAN>8595590736832</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>249.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Kosmetická sada pro muže - sprchový gel 100ml, mýdlo 100 g a sprchový gel 4v1 100 ml</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Dárková kosmetická sada Pro báječného muže obsahuje sprchový gel 100 ml, tuhé mýdlo 100 g a sprchový gel 4v1 100 ml. Praktický a originální dárek pro každého báječného muže, který si zaslouží trochu péče.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p class="PDq2pG_selectionAnchorContainer" data-start="24" data-end="232"&gt;Dárková kosmetická sada &lt;strong data-start="48" data-end="70"&gt;Pro báječného muže&lt;/strong&gt; obsahuje sprchový gel 100 ml, tuhé mýdlo 100 g a sprchový gel 4v1 100 ml. Praktický a originální dárek pro každého báječného muže, který si zaslouží trochu péče.&lt;/p&gt;</DESCRIPTION>
@@ -59780,32 +59701,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Myslivecké krbové zápalky XL</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Myslivecké krbové zápalky XL jsou extra dlouhé zápalky v originálním dárkovém tubusu s mysliveckým motivem. Praktický a stylový dárek pro myslivce, lovce a milovníky přírody, vhodný k pohodlnému…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;strong&gt;Myslivecké krbové zápalky XL&lt;/strong&gt; jsou extra dlouhé zápalky v originálním dárkovém tubusu s mysliveckým motivem. Praktický a stylový dárek pro myslivce, lovce a milovníky přírody, vhodný k pohodlnému zapalování krbu, kamen nebo grilu.</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/09/BC260382-1.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/09/BC260382.png</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260382</CODE>
-    <EAN>8595590737785</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>169.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Krbové zápalky XL pro rybáře</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Krbové zápalky XL pro rybáře jsou extra dlouhé zápalky v originálním dárkovém tubusu s rybářským motivem. Praktický a stylový dárek pro každého rybáře, vhodný k pohodlnému zapalování krbu, kamen nebo grilu.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;strong&gt;Krbové zápalky XL pro rybáře&lt;/strong&gt; jsou extra dlouhé zápalky v originálním dárkovém tubusu s rybářským motivem. Praktický a stylový dárek pro každého rybáře, vhodný k pohodlnému zapalování krbu, kamen nebo grilu.</DESCRIPTION>
@@ -60092,9 +59987,9 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Vonná svíčka v porcelánu - pro maminku</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Pro maminku je elegantní a voňavý dárek, který spojuje krásu porcelánové nádobky s příjemnou atmosférou hořící svíčky. Milá pozornost pro maminku k narozeninám, svátku, Dni…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Pro maminku je elegantní a voňavý dárek, který spojuje krásu porcelánové nádobky s příjemnou atmosférou hořící svíčky. Milá pozornost pro maminku k narozeninám, svátku, Dni matek, Vánocům nebo jednoduše jako poděkování za její lásku a péči.&lt;/p&gt;</DESCRIPTION>
+    <NAME>Vonná svíčka v porcelánu - Anděl štěstí</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Anděl štěstí je elegantní a voňavý dárek s krásným symbolickým motivem anděla, který představuje štěstí, ochranu a pozitivní energii. Spojení jemného světla svíčky a…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Anděl štěstí je elegantní a voňavý dárek s krásným symbolickým motivem anděla, který představuje štěstí, ochranu a pozitivní energii. Spojení jemného světla svíčky a porcelánové nádobky vytváří příjemnou atmosféru domova. Originální dárek pro vaše blízké k narozeninám, svátku, Vánocům nebo jednoduše jako milé přání štěstí.&lt;/p&gt;</DESCRIPTION>
     <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
     <SUPPLIER>Bohemia Gifts</SUPPLIER>
     <ITEM_TYPE>product</ITEM_TYPE>
@@ -60104,12 +59999,66 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
       <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
     </CATEGORIES>
     <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260361-1.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260362-1.png</IMAGE>
       <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-13-at-11.59.37.jpeg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260361.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260362.png</IMAGE>
     </IMAGES>
-    <CODE>BG-BC260361</CODE>
-    <EAN>8595590737570</EAN>
+    <CODE>BG-BC260362</CODE>
+    <EAN>8595590737587</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>199.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vonná svíčka v porcelánu - veselé Vánoce (klučina zdobí stromeček)</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Veselé Vánoce (klučina zdobí stromeček) je krásný voňavý dárek s nostalgickým vánočním motivem malého chlapce, který zdobí vánoční stromeček. Elegantní porcelánová nádobka…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Veselé Vánoce (klučina zdobí stromeček) je krásný voňavý dárek s nostalgickým vánočním motivem malého chlapce, který zdobí vánoční stromeček. Elegantní porcelánová nádobka a příjemné světlo svíčky pomohou vytvořit kouzelnou atmosféru tradičních Vánoc. Milá pozornost pro rodinu, přátele i všechny milovníky vánoční pohody.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260363-1.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260363.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-13-at-11.59.37.jpeg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260363</CODE>
+    <EAN>8595590737594</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>199.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vonná svíčka v porcelánu - Štastné a Veselé</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Šťastné a veselé je elegantní vánoční svíčka v krásné porcelánové nádobce se svátečním motivem. Spojuje příjemnou vůni, jemné světlo plamínku a kouzlo tradičních Vánoc.…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Šťastné a veselé je elegantní vánoční svíčka v krásné porcelánové nádobce se svátečním motivem. Spojuje příjemnou vůni, jemné světlo plamínku a kouzlo tradičních Vánoc. Krásná vánoční dekorace i originální voňavý dárek pro rodinu, přátele a všechny milovníky vánoční pohody.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260364-1.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-13-at-11.59.37.jpeg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260364.png</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260364</CODE>
+    <EAN>8595590737600</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>199.00</PRICE_VAT>
@@ -62176,6 +62125,164 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Vonná svíčka pro svělou kámošku v dárkovém obalu 200 g</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Luxusní vonná svíčka ve skle s papírovým víčkem.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Luxusní vonná svíčka ve skle s papírovým víčkem.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC220283-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/12/BC220283_kamoska_w.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC220283</CODE>
+    <EAN>8595590774575</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>269.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Prodejní display - pěnivé a šumivé bomby do vany 16 ks</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Prodejní display obsahuje 16 kusů ručně vyráběných šumivých a pěnivých bomb do vany ve tvaru koule.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Prodejní display obsahuje 16 kusů ručně vyráběných šumivých a pěnivých bomb do vany ve tvaru koule.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/08/e5614848-2445-4adf-b973-3525fd347f94.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/08/bomby-display-novy.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC200181</CODE>
+    <EAN>8595590790407</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>1549.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Keramický aroma domeček - Krásné Vánoce</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Provoňte Váš domov s naším vánočním vonným kamenem, který je dokonalým spojením elegance a pohody. Sada obsahuje keramický domeček a parfém na navonění.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Provoňte Váš domov s naším vánočním vonným kamenem, který je dokonalým spojením elegance a pohody. Sada obsahuje keramický domeček a parfém na navonění.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC240070-vanoce-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/09/BC240070_vanoce_w.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/09/difuzer-domky.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC240070</CODE>
+    <EAN>8595590727335</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>199.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Sůl do koupele 690 g ve skle - levandule</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Sůl do koupele 690 g ve skle – Levandule . Voňavá koupelová sůl s příjemnou levandulovou vůní pro chvíle relaxace a domácí pohody. Elegantní skleněné balení z ní dělá také krásný dárek.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>Sůl do koupele 690 g ve skle – &lt;strong data-start="55" data-end="68"&gt;Levandule&lt;/strong&gt;. Voňavá koupelová sůl s příjemnou levandulovou vůní pro chvíle relaxace a domácí pohody. Elegantní skleněné balení z ní dělá také krásný dárek.</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/08/BC260290.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/08/BC260290-.png</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260290</CODE>
+    <EAN>8595590736832</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>249.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Myslivecké krbové zápalky XL</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Myslivecké krbové zápalky XL jsou extra dlouhé zápalky v originálním dárkovém tubusu s mysliveckým motivem. Praktický a stylový dárek pro myslivce, lovce a milovníky přírody, vhodný k pohodlnému…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;strong&gt;Myslivecké krbové zápalky XL&lt;/strong&gt; jsou extra dlouhé zápalky v originálním dárkovém tubusu s mysliveckým motivem. Praktický a stylový dárek pro myslivce, lovce a milovníky přírody, vhodný k pohodlnému zapalování krbu, kamen nebo grilu.</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/09/BC260382-1.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/09/BC260382.png</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260382</CODE>
+    <EAN>8595590737785</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>169.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vonná svíčka v porcelánu - pro maminku</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Pro maminku je elegantní a voňavý dárek, který spojuje krásu porcelánové nádobky s příjemnou atmosférou hořící svíčky. Milá pozornost pro maminku k narozeninám, svátku, Dni…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Pro maminku je elegantní a voňavý dárek, který spojuje krásu porcelánové nádobky s příjemnou atmosférou hořící svíčky. Milá pozornost pro maminku k narozeninám, svátku, Dni matek, Vánocům nebo jednoduše jako poděkování za její lásku a péči.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260361-1.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-13-at-11.59.37.jpeg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260361.png</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260361</CODE>
+    <EAN>8595590737570</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>199.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Pěnivá a šumivá bomba do koupele s urychlovačem 110 g - Mars - vesmírné dobrodružství</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Nechte se unést do vesmírného dobrodružství – přímo ve vaší koupelně! Jedinečná dvoubarevná pěnivá a šumivá bomba do vany s urychlovači bouřlivého efektu vás přenese přímo na Mars. Vhoďte bombu do…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Nechte se unést do vesmírného dobrodružství – přímo ve vaší koupelně! Jedinečná dvoubarevná pěnivá a šumivá bomba do vany s urychlovači bouřlivého efektu vás přenese přímo na Mars. Vhoďte bombu do koupele a vychutnávejte její bouřlivé šumění a dvoubarevnou pěnu.&lt;/p&gt;</DESCRIPTION>
@@ -62198,32 +62305,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>129.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dekorační obrázek 15 x 42 cm - Rodina</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 15 x 42 cm - Rodina. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 15 x 42 cm - Rodina. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC210293-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC210293-2.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC210293</CODE>
-    <EAN>8595590709645</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>599.00</PRICE_VAT>
     <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
       <AMOUNT>0</AMOUNT>
@@ -63111,33 +63192,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>149.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Vonná svíčka v porcelánu - Štastné a Veselé</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Šťastné a veselé je elegantní vánoční svíčka v krásné porcelánové nádobce se svátečním motivem. Spojuje příjemnou vůni, jemné světlo plamínku a kouzlo tradičních Vánoc.…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Šťastné a veselé je elegantní vánoční svíčka v krásné porcelánové nádobce se svátečním motivem. Spojuje příjemnou vůni, jemné světlo plamínku a kouzlo tradičních Vánoc. Krásná vánoční dekorace i originální voňavý dárek pro rodinu, přátele a všechny milovníky vánoční pohody.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260364-1.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-13-at-11.59.37.jpeg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260364.png</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260364</CODE>
-    <EAN>8595590737600</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>199.00</PRICE_VAT>
     <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
       <AMOUNT>0</AMOUNT>
@@ -64039,60 +64093,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </IMAGES>
     <CODE>BG-BC260360</CODE>
     <EAN>8595590737563</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>199.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Vonná svíčka v porcelánu - Anděl štěstí</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Anděl štěstí je elegantní a voňavý dárek s krásným symbolickým motivem anděla, který představuje štěstí, ochranu a pozitivní energii. Spojení jemného světla svíčky a…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Anděl štěstí je elegantní a voňavý dárek s krásným symbolickým motivem anděla, který představuje štěstí, ochranu a pozitivní energii. Spojení jemného světla svíčky a porcelánové nádobky vytváří příjemnou atmosféru domova. Originální dárek pro vaše blízké k narozeninám, svátku, Vánocům nebo jednoduše jako milé přání štěstí.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260362-1.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-13-at-11.59.37.jpeg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260362.png</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260362</CODE>
-    <EAN>8595590737587</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>199.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Vonná svíčka v porcelánu - veselé Vánoce (klučina zdobí stromeček)</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Veselé Vánoce (klučina zdobí stromeček) je krásný voňavý dárek s nostalgickým vánočním motivem malého chlapce, který zdobí vánoční stromeček. Elegantní porcelánová nádobka…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Veselé Vánoce (klučina zdobí stromeček) je krásný voňavý dárek s nostalgickým vánočním motivem malého chlapce, který zdobí vánoční stromeček. Elegantní porcelánová nádobka a příjemné světlo svíčky pomohou vytvořit kouzelnou atmosféru tradičních Vánoc. Milá pozornost pro rodinu, přátele i všechny milovníky vánoční pohody.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260363-1.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260363.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-13-at-11.59.37.jpeg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260363</CODE>
-    <EAN>8595590737594</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>199.00</PRICE_VAT>
@@ -131947,9 +131947,9 @@ P501 &amp;nbsp; Odstraňte obsah/obal předáním oprávněné osobě k naklád�
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>363.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>5</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -132039,8 +132039,8 @@ P337 + P313 &amp;nbsp; Přetrvává-li podráždění očí: Vyhledejte lékařs
     <IMAGES>
       <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30247_d.jpg</IMAGE>
       <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30247_a.jpg</IMAGE>
-      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/303/30300_Graphene_Duo_Pack.jpg</IMAGE>
       <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/GoldEagle/30300.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/303/30300_kit.jpg</IMAGE>
     </IMAGES>
     <CODE>AC-30300</CODE>
     <CURRENCY>CZK</CURRENCY>
