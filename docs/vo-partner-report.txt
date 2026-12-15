@@ -1,13 +1,13 @@
 Dodavatel: VO partner (Conectiv)
-Položek ve feedu dodavatele: 288
-Produktů ve výstupu: 264 (z toho bez skladu: 37)
+Položek ve feedu dodavatele: 289
+Produktů ve výstupu: 264 (z toho bez skladu: 41)
 Cena z doporučené/prodejní ceny dodavatele: 26, cena z koeficientu: 238
 Zboží jen pro dospělé (18+): 0
-Viditelnost v e-shopu: {'visible': 227, 'hidden': 37}
+Viditelnost v e-shopu: {'visible': 223, 'hidden': 41}
 Ruční ceny z ceny-rucne.csv: 0
 Zmizelo z feedu dodavatele – ponecháno se skladem 0: 0, vypuštěno po lhůtě: 0
 
-Vyřazené položky (24):
+Vyřazené položky (25):
   - ESV032 – vyřazeno v konfiguraci
   - BDT018 – chybí název
   - ECR033 – chybí název
@@ -32,6 +32,7 @@ Vyřazené položky (24):
   - EZA005 – chybí název
   - XBD019 – chybí název
   - WM004 – chybí název
+  - EVS002 – chybí název
 
 Označeno jako 18+ (0) – zkontrolujte:
 

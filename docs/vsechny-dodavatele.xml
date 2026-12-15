@@ -172,7 +172,7 @@
     <PRICE_VAT>38.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>172</AMOUNT>
+      <AMOUNT>152</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -197,7 +197,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>27</AMOUNT>
+      <AMOUNT>10</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -297,7 +297,7 @@
     <PRICE_VAT>24.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>520</AMOUNT>
+      <AMOUNT>440</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -347,7 +347,7 @@
     <PRICE_VAT>132.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>304</AMOUNT>
+      <AMOUNT>178</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -470,9 +470,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>21.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>280</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -672,7 +672,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1130</AMOUNT>
+      <AMOUNT>1094</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -697,7 +697,7 @@
     <PRICE_VAT>87.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>282</AMOUNT>
+      <AMOUNT>382</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -897,7 +897,7 @@
     <PRICE_VAT>21.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>784</AMOUNT>
+      <AMOUNT>484</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -922,7 +922,7 @@
     <PRICE_VAT>519.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>51</AMOUNT>
+      <AMOUNT>49</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -972,7 +972,7 @@
     <PRICE_VAT>113.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>77</AMOUNT>
+      <AMOUNT>61</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -997,7 +997,7 @@
     <PRICE_VAT>179.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>50</AMOUNT>
+      <AMOUNT>47</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1022,7 +1022,7 @@
     <PRICE_VAT>63.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>2325</AMOUNT>
+      <AMOUNT>2313</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1047,7 +1047,7 @@
     <PRICE_VAT>95.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>135</AMOUNT>
+      <AMOUNT>3</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1072,7 +1072,7 @@
     <PRICE_VAT>175.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>528</AMOUNT>
+      <AMOUNT>63</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1172,7 +1172,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>186</AMOUNT>
+      <AMOUNT>162</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1222,7 +1222,7 @@
     <PRICE_VAT>20.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>447</AMOUNT>
+      <AMOUNT>397</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1247,7 +1247,7 @@
     <PRICE_VAT>89.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>248</AMOUNT>
+      <AMOUNT>247</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1272,7 +1272,7 @@
     <PRICE_VAT>102.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>568</AMOUNT>
+      <AMOUNT>544</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1372,7 +1372,7 @@
     <PRICE_VAT>222.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>31</AMOUNT>
+      <AMOUNT>26</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1397,7 +1397,7 @@
     <PRICE_VAT>241.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>23</AMOUNT>
+      <AMOUNT>13</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1422,7 +1422,7 @@
     <PRICE_VAT>39.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>496</AMOUNT>
+      <AMOUNT>256</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1472,7 +1472,7 @@
     <PRICE_VAT>49.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>7455</AMOUNT>
+      <AMOUNT>6615</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1522,7 +1522,7 @@
     <PRICE_VAT>70.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>571</AMOUNT>
+      <AMOUNT>499</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1547,7 +1547,7 @@
     <PRICE_VAT>491.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>30</AMOUNT>
+      <AMOUNT>24</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1622,7 +1622,7 @@
     <PRICE_VAT>168.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>170</AMOUNT>
+      <AMOUNT>163</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1697,7 +1697,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>68</AMOUNT>
+      <AMOUNT>43</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1722,7 +1722,7 @@
     <PRICE_VAT>116.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>92</AMOUNT>
+      <AMOUNT>88</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1747,7 +1747,7 @@
     <PRICE_VAT>41.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>545</AMOUNT>
+      <AMOUNT>525</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1822,7 +1822,7 @@
     <PRICE_VAT>52.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>64</AMOUNT>
+      <AMOUNT>40</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1847,7 +1847,7 @@
     <PRICE_VAT>113.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>82</AMOUNT>
+      <AMOUNT>70</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1872,7 +1872,7 @@
     <PRICE_VAT>286.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1378</AMOUNT>
+      <AMOUNT>658</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1947,7 +1947,7 @@
     <PRICE_VAT>268.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>16</AMOUNT>
+      <AMOUNT>13</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -1995,9 +1995,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>606.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>4</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2097,7 +2097,7 @@
     <PRICE_VAT>86.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>190</AMOUNT>
+      <AMOUNT>178</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2122,7 +2122,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>138</AMOUNT>
+      <AMOUNT>112</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2147,7 +2147,7 @@
     <PRICE_VAT>230.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>110</AMOUNT>
+      <AMOUNT>100</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2172,7 +2172,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>27</AMOUNT>
+      <AMOUNT>25</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2222,7 +2222,7 @@
     <PRICE_VAT>51.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>262</AMOUNT>
+      <AMOUNT>212</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2322,7 +2322,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>33</AMOUNT>
+      <AMOUNT>15</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2347,7 +2347,7 @@
     <PRICE_VAT>134.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>8</AMOUNT>
+      <AMOUNT>6</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2397,7 +2397,7 @@
     <PRICE_VAT>115.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>90</AMOUNT>
+      <AMOUNT>54</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2422,7 +2422,7 @@
     <PRICE_VAT>424.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>2</AMOUNT>
+      <AMOUNT>1</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2647,7 +2647,7 @@
     <PRICE_VAT>111.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1285</AMOUNT>
+      <AMOUNT>1249</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2697,7 +2697,7 @@
     <PRICE_VAT>87.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>305</AMOUNT>
+      <AMOUNT>405</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2747,7 +2747,7 @@
     <PRICE_VAT>49.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>3691</AMOUNT>
+      <AMOUNT>3427</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2797,7 +2797,7 @@
     <PRICE_VAT>229.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>397</AMOUNT>
+      <AMOUNT>385</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2822,7 +2822,7 @@
     <PRICE_VAT>50.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>5309</AMOUNT>
+      <AMOUNT>4730</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2897,7 +2897,7 @@
     <PRICE_VAT>89.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>108</AMOUNT>
+      <AMOUNT>60</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2920,9 +2920,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>20.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>334</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -2997,7 +2997,7 @@
     <PRICE_VAT>485.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>21</AMOUNT>
+      <AMOUNT>13</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3047,7 +3047,7 @@
     <PRICE_VAT>113.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>28</AMOUNT>
+      <AMOUNT>16</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3072,7 +3072,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>139</AMOUNT>
+      <AMOUNT>127</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3122,7 +3122,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1561</AMOUNT>
+      <AMOUNT>1549</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3172,7 +3172,7 @@
     <PRICE_VAT>588.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>6</AMOUNT>
+      <AMOUNT>18</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3272,7 +3272,7 @@
     <PRICE_VAT>286.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>466</AMOUNT>
+      <AMOUNT>382</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3372,7 +3372,7 @@
     <PRICE_VAT>105.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>257</AMOUNT>
+      <AMOUNT>227</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3397,7 +3397,7 @@
     <PRICE_VAT>55.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>466</AMOUNT>
+      <AMOUNT>406</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3472,7 +3472,7 @@
     <PRICE_VAT>60.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1041</AMOUNT>
+      <AMOUNT>1005</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3497,7 +3497,7 @@
     <PRICE_VAT>24.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1428</AMOUNT>
+      <AMOUNT>1228</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3522,7 +3522,7 @@
     <PRICE_VAT>389.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>55</AMOUNT>
+      <AMOUNT>54</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3622,7 +3622,7 @@
     <PRICE_VAT>52.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>300</AMOUNT>
+      <AMOUNT>204</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3647,7 +3647,7 @@
     <PRICE_VAT>132.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>249</AMOUNT>
+      <AMOUNT>151</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3672,7 +3672,7 @@
     <PRICE_VAT>165.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>46</AMOUNT>
+      <AMOUNT>32</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3722,7 +3722,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>72</AMOUNT>
+      <AMOUNT>66</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3747,7 +3747,7 @@
     <PRICE_VAT>85.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>129</AMOUNT>
+      <AMOUNT>99</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3922,7 +3922,7 @@
     <PRICE_VAT>102.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>690</AMOUNT>
+      <AMOUNT>666</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3947,7 +3947,7 @@
     <PRICE_VAT>74.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>253</AMOUNT>
+      <AMOUNT>37</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -3997,7 +3997,7 @@
     <PRICE_VAT>75.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>3541</AMOUNT>
+      <AMOUNT>3385</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4122,7 +4122,7 @@
     <PRICE_VAT>39.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1102</AMOUNT>
+      <AMOUNT>742</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4297,7 +4297,7 @@
     <PRICE_VAT>168.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>79</AMOUNT>
+      <AMOUNT>63</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4322,7 +4322,7 @@
     <PRICE_VAT>175.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>472</AMOUNT>
+      <AMOUNT>412</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4347,7 +4347,7 @@
     <PRICE_VAT>63.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>177</AMOUNT>
+      <AMOUNT>147</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4397,7 +4397,7 @@
     <PRICE_VAT>86.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1200</AMOUNT>
+      <AMOUNT>408</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4472,7 +4472,7 @@
     <PRICE_VAT>73.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>136</AMOUNT>
+      <AMOUNT>112</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4497,7 +4497,7 @@
     <PRICE_VAT>134.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>89</AMOUNT>
+      <AMOUNT>77</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4522,7 +4522,7 @@
     <PRICE_VAT>185.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>238</AMOUNT>
+      <AMOUNT>232</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4547,7 +4547,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>29</AMOUNT>
+      <AMOUNT>23</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4572,7 +4572,7 @@
     <PRICE_VAT>153.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>196</AMOUNT>
+      <AMOUNT>182</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4622,7 +4622,7 @@
     <PRICE_VAT>191.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>33</AMOUNT>
+      <AMOUNT>28</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4647,7 +4647,7 @@
     <PRICE_VAT>35.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>184</AMOUNT>
+      <AMOUNT>134</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4672,7 +4672,7 @@
     <PRICE_VAT>24.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1036</AMOUNT>
+      <AMOUNT>896</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4822,7 +4822,7 @@
     <PRICE_VAT>1026.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>2</AMOUNT>
+      <AMOUNT>1</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4872,7 +4872,7 @@
     <PRICE_VAT>220.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>232</AMOUNT>
+      <AMOUNT>226</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -4895,9 +4895,9 @@
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>78.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
+    <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
-      <AMOUNT>78</AMOUNT>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5022,7 +5022,7 @@
     <PRICE_VAT>20.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>3261</AMOUNT>
+      <AMOUNT>2121</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5072,7 +5072,7 @@
     <PRICE_VAT>74.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>279</AMOUNT>
+      <AMOUNT>51</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5147,7 +5147,7 @@
     <PRICE_VAT>113.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>67</AMOUNT>
+      <AMOUNT>57</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5272,7 +5272,7 @@
     <PRICE_VAT>199.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>116</AMOUNT>
+      <AMOUNT>104</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5322,7 +5322,7 @@
     <PRICE_VAT>256.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>42</AMOUNT>
+      <AMOUNT>30</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5422,7 +5422,7 @@
     <PRICE_VAT>89.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>544</AMOUNT>
+      <AMOUNT>808</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5447,7 +5447,7 @@
     <PRICE_VAT>37.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>219</AMOUNT>
+      <AMOUNT>195</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5497,7 +5497,7 @@
     <PRICE_VAT>50.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>5315</AMOUNT>
+      <AMOUNT>4355</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5522,7 +5522,7 @@
     <PRICE_VAT>229.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>169</AMOUNT>
+      <AMOUNT>168</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5597,7 +5597,7 @@
     <PRICE_VAT>63.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>138</AMOUNT>
+      <AMOUNT>114</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5622,7 +5622,7 @@
     <PRICE_VAT>134.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>83</AMOUNT>
+      <AMOUNT>79</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5697,7 +5697,7 @@
     <PRICE_VAT>78.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>547</AMOUNT>
+      <AMOUNT>434</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5797,7 +5797,7 @@
     <PRICE_VAT>60.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1147</AMOUNT>
+      <AMOUNT>955</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5822,7 +5822,7 @@
     <PRICE_VAT>72.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>163</AMOUNT>
+      <AMOUNT>148</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5847,7 +5847,7 @@
     <PRICE_VAT>20.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1077</AMOUNT>
+      <AMOUNT>827</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5872,7 +5872,7 @@
     <PRICE_VAT>111.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1243</AMOUNT>
+      <AMOUNT>1147</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5897,7 +5897,7 @@
     <PRICE_VAT>149.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>125</AMOUNT>
+      <AMOUNT>101</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -5947,7 +5947,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>31</AMOUNT>
+      <AMOUNT>25</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6097,7 +6097,7 @@
     <PRICE_VAT>68.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>174</AMOUNT>
+      <AMOUNT>150</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6222,7 +6222,7 @@
     <PRICE_VAT>104.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>61</AMOUNT>
+      <AMOUNT>13</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6272,7 +6272,7 @@
     <PRICE_VAT>146.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>22</AMOUNT>
+      <AMOUNT>10</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6297,7 +6297,7 @@
     <PRICE_VAT>37.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>1141</AMOUNT>
+      <AMOUNT>1089</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6322,7 +6322,7 @@
     <PRICE_VAT>168.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>89</AMOUNT>
+      <AMOUNT>86</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6397,7 +6397,7 @@
     <PRICE_VAT>50.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>6343</AMOUNT>
+      <AMOUNT>5227</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6422,7 +6422,7 @@
     <PRICE_VAT>24.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>117</AMOUNT>
+      <AMOUNT>107</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6472,7 +6472,7 @@
     <PRICE_VAT>156.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>252</AMOUNT>
+      <AMOUNT>228</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6522,7 +6522,7 @@
     <PRICE_VAT>31.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>282</AMOUNT>
+      <AMOUNT>232</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -6597,7 +6597,7 @@
     <PRICE_VAT>79.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
-      <AMOUNT>256</AMOUNT>
+      <AMOUNT>232</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -24752,33 +24752,6 @@ Kosmetika obsahuje parfém pačule - je to vůně s výraznými zemitými, dřev
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Dřevěný stojan a 6 skleniček pro myslivce</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dřevěný stojan na skleničky na alkohol s potiskem pro hokejisty - Dáme lajnu na vítětství. Praktický držák na servírování panáků při společných oslavách a oslavě hokejových úspěchů.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Dřevěný stojan na skleničky na alkohol s potiskem pro hokejisty - Dáme lajnu na vítětství. Praktický držák na servírování panáků při společných oslavách a oslavě hokejových úspěchů.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC190224-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC190224-stojan-na-sklenicky-myslivec.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2019/10/products-stojan-na-sklenicky.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC190224</CODE>
-    <EAN>8595590787117</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>399.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Dřevěný stojan a 6 skleniček pro rybáře</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Dřevěný stojan na skleničky na alkohol s potiskem pro hokejisty - Dáme lajnu na vítětství. Praktický držák na servírování panáků při společných oslavách a oslavě hokejových úspěchů.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Dřevěný stojan na skleničky na alkohol s potiskem pro hokejisty - Dáme lajnu na vítětství. Praktický držák na servírování panáků při společných oslavách a oslavě hokejových úspěchů.&lt;/p&gt;</DESCRIPTION>
@@ -33291,32 +33264,6 @@ Přepadne-li Vás chuť na čokoládu, uvařte si čokoládový čaj!&lt;/p&gt;<
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Vánoční čokoláda 10 g – Kouzelné Vánoce</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Sladký vánoční dárek. Dárková vánoční mléčná čokoláda 10 g s vánočním motivem - Kouzelné vánoce. Krásný drobný, ale milý vánoční dáreček.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Sladký vánoční dárek. Dárková vánoční mléčná čokoláda 10 g s vánočním motivem - Kouzelné vánoce. Krásný drobný, ale milý vánoční dáreček.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Sladkosti</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Sladkosti</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC210131-vanoce-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC210131-2.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC210131</CODE>
-    <EAN>8595590708358</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>12.00</VAT>
-    <PRICE_VAT>34.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Vánoční čokoláda 10 g – Vánoční čas</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Sladký vánoční dárek. Dárková vánoční mléčná čokoláda 10 g s vánočním motivem - Vánoční čas. Krásný drobný, ale milý vánoční dáreček.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Sladký vánoční dárek. Dárková vánoční mléčná čokoláda 10 g s vánočním motivem - Vánoční čas. Krásný drobný, ale milý vánoční dáreček.&lt;/p&gt;</DESCRIPTION>
@@ -40056,31 +40003,6 @@ Ušatý parťák do školy a školky na všechna dobrodružství tam i venku! Ve
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Epsomská sůl s bylinkami 400 g – levandule</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Epsomská sůl je koupelová minerální sůl , která vyniká vysokým obsahem hořčíku. Teplá koupel se solí podporuje uvolnění svalů a jejich rychlejší regeneraci. Pozitivně působí na snižování stresu a…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Epsomská sůl je koupelová minerální sůl , která vyniká vysokým obsahem hořčíku. Teplá koupel se solí podporuje uvolnění svalů a jejich rychlejší regeneraci. Pozitivně působí na snižování stresu a celkovou relaxaci organizmu. Koupel se solí změkčuje ztvrdlou pokožku, pomáhá ji hydratovat a efektivně čistit. Sůl lze využít také jako peeling.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/11/BC220238_epsomska_sul.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC220238</CODE>
-    <EAN>8595590774124</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>149.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Epsomská sůl s bylinkami 400 g – růže</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Epsomská sůl je koupelová minerální sůl , která vyniká vysokým obsahem hořčíku. Teplá koupel se solí podporuje uvolnění svalů a jejich rychlejší regeneraci. Pozitivně působí na snižování stresu a…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Epsomská sůl je koupelová minerální sůl , která vyniká vysokým obsahem hořčíku. Teplá koupel se solí podporuje uvolnění svalů a jejich rychlejší regeneraci. Pozitivně působí na snižování stresu a celkovou relaxaci organizmu. Koupel se solí změkčuje ztvrdlou pokožku, pomáhá ji hydratovat a efektivně čistit. Sůl lze využít také jako peeling.&lt;/p&gt;</DESCRIPTION>
@@ -40491,31 +40413,6 @@ Ušatý parťák do školy a školky na všechna dobrodružství tam i venku! Ve
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>349.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Vánoční stuhy - Ptáčci (3ks)</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Zabalte své dárky i letos stylově, ozdobte dárky pro vaše blízké jůtovou stuhou s potiskem ptáčků.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Zabalte své dárky i letos stylově, ozdobte dárky pro vaše blízké jůtovou stuhou s potiskem ptáčků.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/11/vanocni-stuha-mix3-ptacci.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-009353-1</CODE>
-    <EAN>8719987683008</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>219.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
@@ -45079,6 +44976,32 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Prodejní display - pěnivé a šumivé bomby do vany 16 ks</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Prodejní display obsahuje 16 kusů ručně vyráběných šumivých a pěnivých bomb do vany ve tvaru koule.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Prodejní display obsahuje 16 kusů ručně vyráběných šumivých a pěnivých bomb do vany ve tvaru koule.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/08/e5614848-2445-4adf-b973-3525fd347f94.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/08/bomby-display-novy.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC200181</CODE>
+    <EAN>8595590790407</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>1549.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Tuhé mýdlo pro děti 100 g s hračkou VODNÍ SVĚT</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Objevte zábavné a voňavé borůvkové mýdlo s překvapením uvnitř! Každé toaletní mýdlo ukrývá malou hračku, která se objeví, jakmile se mýdlo spotřebuje. Ideální volba pro děti, které promění každé mytí…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Objevte zábavné a voňavé borůvkové mýdlo s překvapením uvnitř! Každé toaletní mýdlo ukrývá malou hračku, která se objeví, jakmile se mýdlo spotřebuje. Ideální volba pro děti, které promění každé mytí rukou v napínavé dobrodružství. K dispozici ve variantách s motivem jednorožce, mořského světa, farma či safari svět.&lt;/p&gt;</DESCRIPTION>
@@ -45610,32 +45533,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>449.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Krbové zápalky 20 cm XL - Zažehni teplo domova</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Zažehněte vánoční jiskru pomocí dlouhých dekorativních zápalek. Udělejte si vánoční pohodu, hoďte nohy nahoru a zapalte si svíčky nebo oheň v krbu a vychutnejte si praskání dřeva. Zápalky jsou balené…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Zažehněte vánoční jiskru pomocí dlouhých dekorativních zápalek. Udělejte si vánoční pohodu, hoďte nohy nahoru a zapalte si svíčky nebo oheň v krbu a vychutnejte si praskání dřeva. Zápalky jsou balené v černém tubusu se zlatým okrajem a samotné zápalky jsou zdobené červeným škrtátkem.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC240087-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/08/BC240087-w.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC240087</CODE>
-    <EAN>8595590727502</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>169.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
@@ -48814,33 +48711,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Sada pro děti Unicorn - sprchový gel 250 ml, vlasový šampon 250 ml a dětská hra</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Voňavá péče a kouzelná zábava! Sada pro děti Unicorn obsahuje sprchový gel 250 ml, vlasový šampon 250 ml a veselou hru s jednorožci. Ideální dárek pro malé milovníky pohádek a fantazie.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>Voňavá péče a kouzelná zábava! &lt;strong data-start="203" data-end="228"&gt;Sada pro děti Unicorn&lt;/strong&gt; obsahuje sprchový gel 250 ml, vlasový šampon 250 ml a veselou hru s jednorožci. Ideální dárek pro malé milovníky pohádek a fantazie.</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC250111-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/09/BC250111.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/09/BC250111_b.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC250111</CODE>
-    <EAN>8595590731202</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>299.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Sušenky s čokoládovým krémem 180 g - krásné Vánoce</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Lahodné sušenky s čokoládovým krémem v krásném vánočním balení. Sladký dárek, který potěší každého mlsouna a navodí tu pravou sváteční atmosféru.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Lahodné sušenky s čokoládovým krémem v krásném vánočním balení. Sladký dárek, který potěší každého mlsouna a navodí tu pravou sváteční atmosféru.&lt;/p&gt;</DESCRIPTION>
@@ -50284,36 +50154,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Vánoční dárková sada v plechovém boxu - 2x sprchový gel 100 ml, sada svíček a plechová krabička "srdce" - louskáček</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Stylová vánoční sada s motivem Louskáčka. Plechový box ukrývá dva sprchové gely 100 ml s vůní jablka a skořice, čtyři svíčky ve tvaru perníčků a plechové srdce.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Stylová vánoční sada s motivem Louskáčka. Plechový box ukrývá dva sprchové gely 100 ml s vůní jablka a skořice, čtyři svíčky ve tvaru perníčků a plechové srdce.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC250142-vanoce-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/louskacek-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/BC250142_W.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/BC250139_SVICKY.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/louskacekB.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/louskacekC.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC250142</CODE>
-    <EAN>8595590731714</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>249.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Dárková mléčná čokoláda 100 g - Amore Forte</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Dárková mléčná čokoláda 100 g Amore Forte je sladký "lék" na lásku! Na obalu najdete vtipné „dávkování“ i varování. Skvělý zamilovaný dárek pro partnera či partnerku z lásky nebo k Valentýnu.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Dárková mléčná čokoláda 100 g Amore Forte je sladký "lék" na lásku! Na obalu najdete vtipné „dávkování“ i varování. Skvělý zamilovaný dárek pro partnera či partnerku z lásky nebo k Valentýnu.&lt;/p&gt;</DESCRIPTION>
@@ -50611,32 +50451,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Kosmetická sada Veselé Vánoce - sprchový gel 250 ml a vlasový šampon 250 ml</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dárkové balení Veselé Vánoce obsahuje sprchový gel a vlasový šampon 250 ml v harmonické vánoční vůní jablka a skořice. Krásný voňavý vánoční dárek, který přináší svěžest, radost a sváteční pohodu.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Dárkové balení Veselé Vánoce obsahuje sprchový gel a vlasový šampon 250 ml v harmonické vánoční vůní jablka a skořice. Krásný voňavý vánoční dárek, který přináší svěžest, radost a sváteční pohodu.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC240026-vanoce-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/11/BC240026.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC240026</CODE>
-    <EAN>8595590726864</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>119.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Ručně vyráběná sypaná mléčná čokoláda 80 g – Krásné Vánoce</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Ručně vyráběná mléčná čokoláda 80 g s kousky mrazem sušeného manga a cukrářským zdobením. Vánoční edice „Krásné Vánoce“ v červeném obalu potěší jako milý dárek pod stromeček.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Ručně vyráběná mléčná čokoláda 80 g s kousky mrazem sušeného manga a cukrářským zdobením. Vánoční edice „Krásné Vánoce“ v červeném obalu potěší jako milý dárek pod stromeček.&lt;/p&gt;</DESCRIPTION>
@@ -50925,32 +50739,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Plechová vánoční ozdoba 10 cm – Santa</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Vintage plechová ozdoba se Santou dodá vánoční výzdobě nostalgii i teplo svátků. Ideální na stromek, větev nebo jako součást zimních aranžmá.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Vintage plechová ozdoba se Santou dodá vánoční výzdobě nostalgii i teplo svátků. Ideální na stromek, větev nebo jako součást zimních aranžmá.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/A83100040A-vanoce-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/11/A83100040A.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-A83100040A</CODE>
-    <EAN>8721037572194</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>119.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Plechová vánoční ozdoba 10 cm – Santova čepice</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Stylová plechová ozdoba ve tvaru Santovy čepice rozzáří každou vánoční výzdobu. Retro vzhled dodá domovu nostalgickou atmosféru.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Stylová plechová ozdoba ve tvaru Santovy čepice rozzáří každou vánoční výzdobu. Retro vzhled dodá domovu nostalgickou atmosféru.&lt;/p&gt;</DESCRIPTION>
@@ -50967,32 +50755,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
       <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/11/A83100040F.jpg</IMAGE>
     </IMAGES>
     <CODE>BG-A83100040F</CODE>
-    <EAN>8721037572194</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>119.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Plechová vánoční ozdoba 10 cm – Dárky</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Vintage plechová ozdoba s motivem dárků dodá výzdobě veselý, klasický a slavnostní vzhled.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Vintage plechová ozdoba s motivem dárků dodá výzdobě veselý, klasický a slavnostní vzhled.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/A83100040H-vanoce-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/11/A83100040H.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-A83100040H</CODE>
     <EAN>8721037572194</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
@@ -57052,32 +56814,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Bublinková koupel - Pro nejlepší maminku (koupelová pěna) 490 ml</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Bublinková koupel – Pro nejlepší maminku 490 ml. Voňavá koupelová pěna, která promění běžnou koupel v příjemné chvíle odpočinku a relaxace.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Bublinková koupel – Pro nejlepší maminku 490 ml. Voňavá koupelová pěna, která promění běžnou koupel v příjemné chvíle odpočinku a relaxace.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/06/BC260213-.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/06/BC260213.png</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260213</CODE>
-    <EAN>8595590735477</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>129.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Bublinková koupel - Pro nejlepší babičku (koupelová pěna) 490 ml</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Bublinková koupel – Pro nejlepší babičku 490 ml. Voňavá koupelová pěna, která promění každou koupel v příjemné chvíle odpočinku a relaxace.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Bublinková koupel – Pro nejlepší babičku 490 ml. Voňavá koupelová pěna, která promění každou koupel v příjemné chvíle odpočinku a relaxace.&lt;/p&gt;</DESCRIPTION>
@@ -61373,114 +61109,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Dárková sada hrnků pro maminku – 4 ks</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dárková sada hrnků pro maminku obsahuje 4 hrnky s reliéfem v mentolové, světle šedé, tmavě šedé a jemně růžové barvě. Vánoční přebal „Pro maminku – Za všechno teplo domova“ vyjadřuje poděkování za chvíle strávené spolu.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Dárková sada hrnků pro maminku&lt;/strong&gt; obsahuje 4 hrnky s reliéfem v mentolové, světle šedé, tmavě šedé a jemně růžové barvě. Vánoční přebal „Pro maminku – Za všechno teplo domova“ vyjadřuje poděkování za chvíle strávené spolu.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260411-sada-hrnku-vanocni-interier.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260411-darkova-sada-hrnku-4-ks-pro-maminku.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/darkova-sada-4-hrnky-detail-obsahu-v2-1000x1000-1.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260411</CODE>
-    <EAN>8595590738072</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>299.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dárková sada hrnků pro babičku – 4 ks</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dárková sada hrnků pro babičku se 4 barevnými hrnky s reliéfem potěší při rodinných návštěvách. Krabička s vánočním přebalem „Pro babičku – Za lásku, která hřeje“ je osobním dárkem pod stromeček od vnoučat i celé rodiny.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Dárková sada hrnků pro babičku&lt;/strong&gt; se 4 barevnými hrnky s reliéfem potěší při rodinných návštěvách. Krabička s vánočním přebalem „Pro babičku – Za lásku, která hřeje“ je osobním dárkem pod stromeček od vnoučat i celé rodiny.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260412-sada-hrnku-vanocni-interier.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260412-darkova-sada-hrnku-4-ks-pro-babicku.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/darkova-sada-4-hrnky-detail-obsahu-v2-1000x1000-1.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260412</CODE>
-    <EAN>8595590738089</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>299.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dárková sada hrnků pro kamarádku – 4 ks</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dárková sada hrnků pro kamarádku obsahuje 4 barevné hrnky s kosočtvercovým a šestiúhelníkovým reliéfem. Vánoční krabička nese věnování „Pro kamarádku – Na naše společné chvíle“. Dárek pro přátelská…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Dárková sada hrnků pro kamarádku&lt;/strong&gt; obsahuje 4 barevné hrnky s kosočtvercovým a šestiúhelníkovým reliéfem. Vánoční krabička nese věnování „Pro kamarádku – Na naše společné chvíle“. Dárek pro přátelská setkání u kávy nebo čaje.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260413-sada-hrnku-vanocni-interier.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260413-darkova-sada-hrnku-4-ks-pro-kamaradku.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/darkova-sada-4-hrnky-detail-obsahu-v2-1000x1000-1.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260413</CODE>
-    <EAN>8595590738096</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>299.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dárková sada hrnků pro paní učitelku – 4 ks</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dárková sada hrnků pro paní učitelku se 4 barevnými hrnky s reliéfem je vánočním poděkováním od dětí a rodičů. Dárkový přebal s knihami, tužkou a větvičkami doplňuje věnování „Pro paní učitelku – S poděkováním od srdce“.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Dárková sada hrnků pro paní učitelku&lt;/strong&gt; se 4 barevnými hrnky s reliéfem je vánočním poděkováním od dětí a rodičů. Dárkový přebal s knihami, tužkou a větvičkami doplňuje věnování „Pro paní učitelku – S poděkováním od srdce“.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260414-sada-hrnku-vanocni-interier.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260414-darkova-sada-hrnku-4-ks-pro-pani-ucitelku.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/darkova-sada-4-hrnky-detail-obsahu-v2-1000x1000-1.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260414</CODE>
-    <EAN>8595590738102</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>299.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Dárková mléčná čokoláda 100 g – Nejlepší kamarádka</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Mléčná čokoláda 100 g pro nejlepší kamarádku v dárkovém obalu s růžemi, srdíčky a milými vzkazy o přátelství. Sladká pozornost k narozeninám, svátku nebo jako poděkování za společné chvíle. Rozměry…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;strong&gt;Mléčná čokoláda 100 g pro nejlepší kamarádku&lt;/strong&gt; v dárkovém obalu s růžemi, srdíčky a milými vzkazy o přátelství. Sladká pozornost k narozeninám, svátku nebo jako poděkování za společné chvíle. Rozměry balení 13,5 × 21 × 1,3 cm.</DESCRIPTION>
@@ -61642,33 +61270,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá a pěnivá bomba do vany 115 g – Mléčná bomba</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Mléčná bomba do vany 115 g je bílá šumivá pěnivá bomba ve tvaru lahve. Venkovské ilustrace a štítek s motivem „Mléko a med“ jí dávají osobitý retro vzhled.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Mléčná bomba do vany 115 g&lt;/strong&gt; je bílá šumivá pěnivá bomba ve tvaru lahve. Venkovské ilustrace a štítek s motivem „Mléko a med“ jí dávají osobitý retro vzhled.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260486_8595590738829.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260486_8595590738829-2.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260486-samotna-bomba-1000.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260486</CODE>
-    <EAN>8595590738829</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>129.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Šumivá a pěnivá bomba do vany 95 g – Energie do vany, oranžová</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Energie do vany – oranžová 95 g je šumivá pěnivá bomba ve tvaru plechovky. Oranžová karta s bleskem a vodními motivy podtrhuje její výrazný, hravý design.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Energie do vany – oranžová 95 g&lt;/strong&gt; je šumivá pěnivá bomba ve tvaru plechovky. Oranžová karta s bleskem a vodními motivy podtrhuje její výrazný, hravý design.&lt;/p&gt;</DESCRIPTION>
@@ -61801,6 +61402,458 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Pěnivá a šumivá bomba do koupele 95 g - vánoční kapr</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Kapr ve vaně k českým Vánocům patří – tenhle ale neplave, šumí. Oranžová šumivá a pěnivá koule do koupele ve tvaru kapra váží 95 g, ve vodě se rozpustí a udělá jemnou pěnu. Ručně ji tvarujeme v naší dílně v Česku.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Kapr ve vaně k českým Vánocům patří – tenhle ale neplave, šumí. Oranžová šumivá a pěnivá koule do koupele ve tvaru kapra váží 95 g, ve vodě se rozpustí a udělá jemnou pěnu. Ručně ji tvarujeme v naší dílně v Česku.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260474_8595590738706-3.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260474_8595590738706.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260474_8595590738706-2.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260474</CODE>
+    <EAN>8595590738706</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>129.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dřevěný stojan a 6 skleniček pro myslivce</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dřevěný stojan na skleničky na alkohol s potiskem pro hokejisty - Dáme lajnu na vítětství. Praktický držák na servírování panáků při společných oslavách a oslavě hokejových úspěchů.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Dřevěný stojan na skleničky na alkohol s potiskem pro hokejisty - Dáme lajnu na vítětství. Praktický držák na servírování panáků při společných oslavách a oslavě hokejových úspěchů.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC190224-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC190224-stojan-na-sklenicky-myslivec.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2019/10/products-stojan-na-sklenicky.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC190224</CODE>
+    <EAN>8595590787117</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>399.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vánoční čokoláda 10 g – Kouzelné Vánoce</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Sladký vánoční dárek. Dárková vánoční mléčná čokoláda 10 g s vánočním motivem - Kouzelné vánoce. Krásný drobný, ale milý vánoční dáreček.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Sladký vánoční dárek. Dárková vánoční mléčná čokoláda 10 g s vánočním motivem - Kouzelné vánoce. Krásný drobný, ale milý vánoční dáreček.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Sladkosti</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Sladkosti</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC210131-vanoce-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC210131-2.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC210131</CODE>
+    <EAN>8595590708358</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>12.00</VAT>
+    <PRICE_VAT>34.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Epsomská sůl s bylinkami 400 g – levandule</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Epsomská sůl je koupelová minerální sůl , která vyniká vysokým obsahem hořčíku. Teplá koupel se solí podporuje uvolnění svalů a jejich rychlejší regeneraci. Pozitivně působí na snižování stresu a…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Epsomská sůl je koupelová minerální sůl , která vyniká vysokým obsahem hořčíku. Teplá koupel se solí podporuje uvolnění svalů a jejich rychlejší regeneraci. Pozitivně působí na snižování stresu a celkovou relaxaci organizmu. Koupel se solí změkčuje ztvrdlou pokožku, pomáhá ji hydratovat a efektivně čistit. Sůl lze využít také jako peeling.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/11/BC220238_epsomska_sul.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC220238</CODE>
+    <EAN>8595590774124</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>149.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vánoční stuhy - Ptáčci (3ks)</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Zabalte své dárky i letos stylově, ozdobte dárky pro vaše blízké jůtovou stuhou s potiskem ptáčků.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Zabalte své dárky i letos stylově, ozdobte dárky pro vaše blízké jůtovou stuhou s potiskem ptáčků.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/11/vanocni-stuha-mix3-ptacci.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-009353-1</CODE>
+    <EAN>8719987683008</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>219.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Krbové zápalky 20 cm XL - Zažehni teplo domova</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Zažehněte vánoční jiskru pomocí dlouhých dekorativních zápalek. Udělejte si vánoční pohodu, hoďte nohy nahoru a zapalte si svíčky nebo oheň v krbu a vychutnejte si praskání dřeva. Zápalky jsou balené…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Zažehněte vánoční jiskru pomocí dlouhých dekorativních zápalek. Udělejte si vánoční pohodu, hoďte nohy nahoru a zapalte si svíčky nebo oheň v krbu a vychutnejte si praskání dřeva. Zápalky jsou balené v černém tubusu se zlatým okrajem a samotné zápalky jsou zdobené červeným škrtátkem.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC240087-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/08/BC240087-w.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC240087</CODE>
+    <EAN>8595590727502</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>169.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Sada pro děti Unicorn - sprchový gel 250 ml, vlasový šampon 250 ml a dětská hra</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Voňavá péče a kouzelná zábava! Sada pro děti Unicorn obsahuje sprchový gel 250 ml, vlasový šampon 250 ml a veselou hru s jednorožci. Ideální dárek pro malé milovníky pohádek a fantazie.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>Voňavá péče a kouzelná zábava! &lt;strong data-start="203" data-end="228"&gt;Sada pro děti Unicorn&lt;/strong&gt; obsahuje sprchový gel 250 ml, vlasový šampon 250 ml a veselou hru s jednorožci. Ideální dárek pro malé milovníky pohádek a fantazie.</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC250111-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/09/BC250111.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/09/BC250111_b.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC250111</CODE>
+    <EAN>8595590731202</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>299.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vánoční dárková sada v plechovém boxu - 2x sprchový gel 100 ml, sada svíček a plechová krabička "srdce" - louskáček</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Stylová vánoční sada s motivem Louskáčka. Plechový box ukrývá dva sprchové gely 100 ml s vůní jablka a skořice, čtyři svíčky ve tvaru perníčků a plechové srdce.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Stylová vánoční sada s motivem Louskáčka. Plechový box ukrývá dva sprchové gely 100 ml s vůní jablka a skořice, čtyři svíčky ve tvaru perníčků a plechové srdce.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC250142-vanoce-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/louskacek-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/BC250142_W.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/BC250139_SVICKY.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/louskacekB.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/10/louskacekC.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC250142</CODE>
+    <EAN>8595590731714</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>249.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Kosmetická sada Veselé Vánoce - sprchový gel 250 ml a vlasový šampon 250 ml</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dárkové balení Veselé Vánoce obsahuje sprchový gel a vlasový šampon 250 ml v harmonické vánoční vůní jablka a skořice. Krásný voňavý vánoční dárek, který přináší svěžest, radost a sváteční pohodu.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Dárkové balení Veselé Vánoce obsahuje sprchový gel a vlasový šampon 250 ml v harmonické vánoční vůní jablka a skořice. Krásný voňavý vánoční dárek, který přináší svěžest, radost a sváteční pohodu.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC240026-vanoce-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/11/BC240026.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC240026</CODE>
+    <EAN>8595590726864</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>119.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Plechová vánoční ozdoba 10 cm – Santa</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Vintage plechová ozdoba se Santou dodá vánoční výzdobě nostalgii i teplo svátků. Ideální na stromek, větev nebo jako součást zimních aranžmá.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Vintage plechová ozdoba se Santou dodá vánoční výzdobě nostalgii i teplo svátků. Ideální na stromek, větev nebo jako součást zimních aranžmá.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/A83100040A-vanoce-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/11/A83100040A.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-A83100040A</CODE>
+    <EAN>8721037572194</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>119.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Plechová vánoční ozdoba 10 cm – Dárky</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Vintage plechová ozdoba s motivem dárků dodá výzdobě veselý, klasický a slavnostní vzhled.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Vintage plechová ozdoba s motivem dárků dodá výzdobě veselý, klasický a slavnostní vzhled.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Vánoční dekorace</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/A83100040H-vanoce-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2025/11/A83100040H.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-A83100040H</CODE>
+    <EAN>8721037572194</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>119.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Bublinková koupel - Pro nejlepší maminku (koupelová pěna) 490 ml</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Bublinková koupel – Pro nejlepší maminku 490 ml. Voňavá koupelová pěna, která promění běžnou koupel v příjemné chvíle odpočinku a relaxace.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Bublinková koupel – Pro nejlepší maminku 490 ml. Voňavá koupelová pěna, která promění běžnou koupel v příjemné chvíle odpočinku a relaxace.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/06/BC260213-.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/06/BC260213.png</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260213</CODE>
+    <EAN>8595590735477</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>129.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dárková sada hrnků pro maminku – 4 ks</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dárková sada hrnků pro maminku obsahuje 4 hrnky s reliéfem v mentolové, světle šedé, tmavě šedé a jemně růžové barvě. Vánoční přebal „Pro maminku – Za všechno teplo domova“ vyjadřuje poděkování za chvíle strávené spolu.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Dárková sada hrnků pro maminku&lt;/strong&gt; obsahuje 4 hrnky s reliéfem v mentolové, světle šedé, tmavě šedé a jemně růžové barvě. Vánoční přebal „Pro maminku – Za všechno teplo domova“ vyjadřuje poděkování za chvíle strávené spolu.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260411-sada-hrnku-vanocni-interier.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260411-darkova-sada-hrnku-4-ks-pro-maminku.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/darkova-sada-4-hrnky-detail-obsahu-v2-1000x1000-1.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260411</CODE>
+    <EAN>8595590738072</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>299.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dárková sada hrnků pro babičku – 4 ks</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dárková sada hrnků pro babičku se 4 barevnými hrnky s reliéfem potěší při rodinných návštěvách. Krabička s vánočním přebalem „Pro babičku – Za lásku, která hřeje“ je osobním dárkem pod stromeček od vnoučat i celé rodiny.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Dárková sada hrnků pro babičku&lt;/strong&gt; se 4 barevnými hrnky s reliéfem potěší při rodinných návštěvách. Krabička s vánočním přebalem „Pro babičku – Za lásku, která hřeje“ je osobním dárkem pod stromeček od vnoučat i celé rodiny.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260412-sada-hrnku-vanocni-interier.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260412-darkova-sada-hrnku-4-ks-pro-babicku.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/darkova-sada-4-hrnky-detail-obsahu-v2-1000x1000-1.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260412</CODE>
+    <EAN>8595590738089</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>299.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dárková sada hrnků pro kamarádku – 4 ks</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dárková sada hrnků pro kamarádku obsahuje 4 barevné hrnky s kosočtvercovým a šestiúhelníkovým reliéfem. Vánoční krabička nese věnování „Pro kamarádku – Na naše společné chvíle“. Dárek pro přátelská…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Dárková sada hrnků pro kamarádku&lt;/strong&gt; obsahuje 4 barevné hrnky s kosočtvercovým a šestiúhelníkovým reliéfem. Vánoční krabička nese věnování „Pro kamarádku – Na naše společné chvíle“. Dárek pro přátelská setkání u kávy nebo čaje.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260413-sada-hrnku-vanocni-interier.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260413-darkova-sada-hrnku-4-ks-pro-kamaradku.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/darkova-sada-4-hrnky-detail-obsahu-v2-1000x1000-1.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260413</CODE>
+    <EAN>8595590738096</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>299.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dárková sada hrnků pro paní učitelku – 4 ks</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dárková sada hrnků pro paní učitelku se 4 barevnými hrnky s reliéfem je vánočním poděkováním od dětí a rodičů. Dárkový přebal s knihami, tužkou a větvičkami doplňuje věnování „Pro paní učitelku – S poděkováním od srdce“.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Dárková sada hrnků pro paní učitelku&lt;/strong&gt; se 4 barevnými hrnky s reliéfem je vánočním poděkováním od dětí a rodičů. Dárkový přebal s knihami, tužkou a větvičkami doplňuje věnování „Pro paní učitelku – S poděkováním od srdce“.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260414-sada-hrnku-vanocni-interier.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260414-darkova-sada-hrnku-4-ks-pro-pani-ucitelku.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/darkova-sada-4-hrnky-detail-obsahu-v2-1000x1000-1.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260414</CODE>
+    <EAN>8595590738102</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>299.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Šumivá a pěnivá bomba do vany 115 g – Mléčná bomba</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Mléčná bomba do vany 115 g je bílá šumivá pěnivá bomba ve tvaru lahve. Venkovské ilustrace a štítek s motivem „Mléko a med“ jí dávají osobitý retro vzhled.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Mléčná bomba do vany 115 g&lt;/strong&gt; je bílá šumivá pěnivá bomba ve tvaru lahve. Venkovské ilustrace a štítek s motivem „Mléko a med“ jí dávají osobitý retro vzhled.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260486_8595590738829.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260486_8595590738829-2.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260486-samotna-bomba-1000.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260486</CODE>
+    <EAN>8595590738829</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>129.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -62098,33 +62151,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Pěnivá a šumivá bomba do koupele 95 g - vánoční kapr</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Kapr ve vaně k českým Vánocům patří – tenhle ale neplave, šumí. Oranžová šumivá a pěnivá koule do koupele ve tvaru kapra váží 95 g, ve vodě se rozpustí a udělá jemnou pěnu. Ručně ji tvarujeme v naší dílně v Česku.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Kapr ve vaně k českým Vánocům patří – tenhle ale neplave, šumí. Oranžová šumivá a pěnivá koule do koupele ve tvaru kapra váží 95 g, ve vodě se rozpustí a udělá jemnou pěnu. Ručně ji tvarujeme v naší dílně v Česku.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260474_8595590738706-3.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260474_8595590738706.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260474_8595590738706-2.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260474</CODE>
-    <EAN>8595590738706</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>129.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Vonná svíčka pro svělou kámošku v dárkovém obalu 200 g</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Luxusní vonná svíčka ve skle s papírovým víčkem.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Luxusní vonná svíčka ve skle s papírovým víčkem.&lt;/p&gt;</DESCRIPTION>
@@ -62145,32 +62171,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>269.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Prodejní display - pěnivé a šumivé bomby do vany 16 ks</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Prodejní display obsahuje 16 kusů ručně vyráběných šumivých a pěnivých bomb do vany ve tvaru koule.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Prodejní display obsahuje 16 kusů ručně vyráběných šumivých a pěnivých bomb do vany ve tvaru koule.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/08/e5614848-2445-4adf-b973-3525fd347f94.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/08/bomby-display-novy.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC200181</CODE>
-    <EAN>8595590790407</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>1549.00</PRICE_VAT>
     <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
       <AMOUNT>0</AMOUNT>
