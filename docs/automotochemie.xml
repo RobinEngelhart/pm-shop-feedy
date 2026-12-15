@@ -64934,4 +64934,33 @@ TORX: T15, T20, T25, T30&lt;!--TgQPHd||||[]--&gt;&lt;!--TgQPHd||||[]--&gt;&lt;br
       <AMOUNT>5</AMOUNT>
     </STOCK>
   </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Trojúhelník červený - odrazka 16x16cm</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Odrazka trojúhelník se 2 šrouby&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Rozměr 16 x 16 cm&lt;/p&gt;
+
+&lt;p&gt;Rozteč šroubů 7cm&lt;/p&gt;
+
+&lt;p&gt;Homologace&lt;/p&gt;</DESCRIPTION>
+    <SUPPLIER>Automotochemie (Drive)</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Auto-moto &gt; Autodoplňky</CATEGORY>
+      <DEFAULT_CATEGORY>Auto-moto &gt; Autodoplňky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/ODR334.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/ODR334_2.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/ODR334_1.jpg</IMAGE>
+    </IMAGES>
+    <CODE>AC-ODR334</CODE>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>60.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
 </SHOP>
