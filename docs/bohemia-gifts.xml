@@ -10398,36 +10398,6 @@ Kosmetika obsahuje parfém pačule - je to vůně s výraznými zemitými, dřev
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Kosmetická sada kniha pro hasiče – sprchový gel 250 ml a šampon 250 ml</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dárkové balení kosmetiky - pro hasiče. Kosmetický dárkový balíček - sprchový gel 250 ml a vlasový šampon 250 ml s olivovým olejem - v netradičním balení - kniha pro hasiče. Po odklopení přední strany…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Dárkové balení kosmetiky - pro hasiče. Kosmetický dárkový balíček - sprchový gel 250 ml a vlasový šampon 250 ml s olivovým olejem - v netradičním balení - kniha pro hasiče. Po odklopení přední strany krabičky si můžete přečíst několik krátkých hasičských vtipů.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC126027-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2014/09/BC126027_KNIHA_HASIC_C.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/09/BC126027_KNIHA_HASIC_OP.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2018/09/BC126027s_gel_HASIC_50x120_PE-.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2018/09/BC126027v_sampon_HASIC_50x120_PE-.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2018/09/BC126027_KNIHA_HASIC.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC126027</CODE>
-    <EAN>8595590775329</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>119.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Kosmetická sada Wine Spa – sprchový gel 200 ml a šampon 200 ml</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Wine Spa dárkové balení vinné kosmetiky s hroznovým olejem a extraktem z vinné révy. Obsahuje sprchový gel 200 ml a vlasový šampon 200 ml. Vinné lázně u vás doma.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Wine Spa dárkové balení vinné kosmetiky s hroznovým olejem a extraktem z vinné révy. Obsahuje sprchový gel 200 ml a vlasový šampon 200 ml. Vinné lázně u vás doma.&lt;/p&gt;</DESCRIPTION>
@@ -11091,36 +11061,6 @@ Kosmetika obsahuje parfém pačule - je to vůně s výraznými zemitými, dřev
     </IMAGES>
     <CODE>BG-BC200142</CODE>
     <EAN>8595590790681</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>699.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Plechový dárkový koš - s arganovým olejem</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Kovový dárkový koš s kosmetikou s arganovým olejem obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý kosmetický dárek pro ženu k narozeninám, k…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Kovový dárkový koš s kosmetikou s arganovým olejem obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý kosmetický dárek pro ženu k narozeninám, k svátku, pro radost nebo k Vánocům, navíc s praktickým plechovým boxem.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Herbs</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/86289886-f229-452a-8978-9ce2edfeba12.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200140-darkovy-plechovy-box-argan.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055005-argan-pena-do-koupele.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055003-argan-sampon.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055002-argan-sprchovy-gel.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055006-argan-tuhe-mydlo.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC200140</CODE>
-    <EAN>8595590790667</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>699.00</PRICE_VAT>
@@ -26898,32 +26838,6 @@ Přepadne-li Vás chuť na čokoládu, uvařte si čokoládový čaj!&lt;/p&gt;<
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Dekorační obrázek 20 x 35 cm - Kuchyně</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 20 x 35 cm - Kuchyně. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 20 x 35 cm - Kuchyně. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC210290-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC210290-2.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC210290</CODE>
-    <EAN>8595590709614</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>599.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Dekorační obrázek 20 x 35 cm - Mít rodinu</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 20 x 35 cm - Mít rodinu. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 20 x 35 cm - Mít rodinu. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</DESCRIPTION>
@@ -26941,58 +26855,6 @@ Přepadne-li Vás chuť na čokoládu, uvařte si čokoládový čaj!&lt;/p&gt;<
     </IMAGES>
     <CODE>BG-BC210289</CODE>
     <EAN>8595590709607</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>599.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dekorační obrázek 30 x 30 cm - Chaos</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 30 x 30 cm - Chaos Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 30 x 30 cm - Chaos Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC210294-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC210294-2.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC210294</CODE>
-    <EAN>8595590709652</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>599.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dekorační obrázek 30 x 30 cm - To jsme my</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 30 x 30 cm - To jsme my. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 30 x 30 cm - To jsme my. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC210295-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC210295-2.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC210295</CODE>
-    <EAN>8595590709669</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>599.00</PRICE_VAT>
@@ -30650,46 +30512,6 @@ Dárková bedna obsahuje:
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>199.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dárková bedna - Dokonalá Koupel</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Bedna plná nezbytností pro dokonalou koupel. Samotnou bednu pak můžete použít třeba na kosmetiku v koupelně. Dárková bedna obsahuje: Mycí žínka na dřevěné tyčce Houbička na mytí Koupací masážní…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>Bedna plná nezbytností pro dokonalou koupel. Samotnou bednu pak můžete použít třeba na kosmetiku v koupelně.
-
-Dárková bedna obsahuje:
-&lt;ul&gt;
- &lt;li&gt;Mycí žínka na dřevěné tyčce&lt;/li&gt;
- &lt;li&gt;Houbička na mytí&lt;/li&gt;
- &lt;li&gt;Koupací masážní rukavice&lt;/li&gt;
- &lt;li&gt;Šumivá pěnivá bomba do koupele Regenerace- 100 g&lt;/li&gt;
- &lt;li&gt;Dávkovač na mýdlo&lt;/li&gt;
- &lt;li&gt;Svíčka ve skle&lt;/li&gt;
-&lt;/ul&gt;</DESCRIPTION>
-    <MANUFACTURER>Daruj Bednu</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC220157-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/BC210258_dakrove_baleni_do_koupele_B.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/BC210258_dakrove_baleni_do_koupele.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/bedna-lazen3.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/bedna-lazne.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/bedna-lazen2.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC220157</CODE>
-    <EAN>8595590773240</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>1099.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
@@ -37027,6 +36849,32 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Bílá lucerna s kostelíčkem a LED svíčkou – Vánoční pohoda</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Vánoční pohoda je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční atmosféru. Plastová lucerna o výšce 22 cm s motivem kostelíčku…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Vánoční pohoda je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční atmosféru. Plastová lucerna o výšce 22 cm s motivem kostelíčku a LED svíčkou na baterie potěší svým nostalgickým vzhledem. Dostupná ve třech variantách.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/f6f394d5-a3f0-45f6-b6b9-74dca86c98e4.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/plechova-lucerna-s-kostelickem-xx8324040.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-XX8324040</CODE>
+    <EAN>8720573637305</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>249.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Čokoládové doutníky s vanilkovou příchutí 75 g</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Mléčná čokoláda Gianduja s lískovými oříšky a vanilkovou příchutí ve tvaru doutníků. Čokoládové doutníky jsou vynikající sladký dárek pro muže.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Mléčná čokoláda Gianduja s lískovými oříšky a vanilkovou příchutí ve tvaru doutníků. Čokoládové doutníky jsou vynikající sladký dárek pro muže.&lt;/p&gt;</DESCRIPTION>
@@ -40172,34 +40020,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </IMAGES>
     <CODE>BG-BC240156</CODE>
     <EAN>8595590728271</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>269.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Aroma lampa s vonnými vosky pro babičku</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Nádherná aroma lampa pro babičku s kvalitními vonnými vosky.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Nádherná aroma lampa pro babičku s kvalitními vonnými vosky.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/67d91e03-fac0-41ba-a1ce-fa83399aba34.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240152_svicen_babicka_A-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240152_svicen_babicka_B-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/vonny-vosk.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC240152</CODE>
-    <EAN>8595590728233</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>269.00</PRICE_VAT>
@@ -52779,6 +52599,84 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Bytový parfém 200 ml - krásné Vánoce (bergamot, amber, sandalwood)</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Krásné Vánoce (bergamot, amber, sandalwood) je elegantní vůně do domácnosti, která spojuje svěží tóny bergamotu, hřejivou ambru a jemné santalové dřevo. Krásný voňavý doplněk…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Krásné Vánoce (bergamot, amber, sandalwood) je elegantní vůně do domácnosti, která spojuje svěží tóny bergamotu, hřejivou ambru a jemné santalové dřevo. Krásný voňavý doplněk pro vytvoření útulné vánoční atmosféry i originální dárek pro vaše blízké.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260296-1.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260296.png</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260296</CODE>
+    <EAN>8595590736894</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>139.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Bytový parfém 200 ml - dobrou noc (eukalyptus, lavender, cedar wood)</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Dobrou noc (eukalyptus, levandule, cedrové dřevo) je elegantní vůně do domácnosti, která spojuje svěží eukalyptus, jemnou levanduli a hřejivé cedrové dřevo. Ideální pro…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Dobrou noc (eukalyptus, levandule, cedrové dřevo) je elegantní vůně do domácnosti, která spojuje svěží eukalyptus, jemnou levanduli a hřejivé cedrové dřevo. Ideální pro vytvoření klidné a útulné atmosféry při večerním odpočinku. Krásný voňavý dárek pro každého, kdo miluje chvíle relaxace a domácí pohody.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260297-1.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260297.png</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260297</CODE>
+    <EAN>8595590736900</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>139.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Bytový parfém 200 ml - domácí pohoda (mandarin, jasmin, vanilla)</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Domácí pohoda (mandarinka, jasmín, vanilka) je příjemná vůně do domácnosti, která spojuje svěží tóny mandarinky, jemný květinový jasmín a sladkou hřejivou vanilku. Harmonická…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Domácí pohoda (mandarinka, jasmín, vanilka) je příjemná vůně do domácnosti, která spojuje svěží tóny mandarinky, jemný květinový jasmín a sladkou hřejivou vanilku. Harmonická vonná kompozice pomůže vytvořit útulnou atmosféru plnou klidu a pohody. Krásný voňavý dárek pro každého, kdo miluje příjemné chvíle doma.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260298-1.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260298.png</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260298</CODE>
+    <EAN>8595590736917</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>139.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Bytový parfém 200 ml - chvilka klidu (rhubarb, pine apple, peach, vanilla)</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Chvilka klidu (rebarbora, ananas, broskev, vanilka) je příjemná ovocná vůně do domácnosti, která spojuje svěží tóny rebarbory, šťavnatý ananas, sladkou broskev a jemnou…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Chvilka klidu (rebarbora, ananas, broskev, vanilka) je příjemná ovocná vůně do domácnosti, která spojuje svěží tóny rebarbory, šťavnatý ananas, sladkou broskev a jemnou vanilku. Harmonická vonná kompozice pomůže vytvořit útulnou atmosféru pro chvíle odpočinku a relaxace. Krásný voňavý dárek pro každého, kdo si rád dopřeje chvilku jen pro sebe.&lt;/p&gt;</DESCRIPTION>
@@ -52799,33 +52697,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>139.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Vonná svíčka v porcelánu - Anděl štěstí</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Anděl štěstí je elegantní a voňavý dárek s krásným symbolickým motivem anděla, který představuje štěstí, ochranu a pozitivní energii. Spojení jemného světla svíčky a…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Anděl štěstí je elegantní a voňavý dárek s krásným symbolickým motivem anděla, který představuje štěstí, ochranu a pozitivní energii. Spojení jemného světla svíčky a porcelánové nádobky vytváří příjemnou atmosféru domova. Originální dárek pro vaše blízké k narozeninám, svátku, Vánocům nebo jednoduše jako milé přání štěstí.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260362-1.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-13-at-11.59.37.jpeg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260362.png</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260362</CODE>
-    <EAN>8595590737587</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>199.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
@@ -54095,6 +53966,58 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Bílá lucerna s kostelíčkem a LED svíčkou – Vánoční světlo</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Vánoční světlo je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční atmosféru. Plastová lucerna o výšce 22 cm s motivem kostelíčku…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Vánoční světlo je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční atmosféru. Plastová lucerna o výšce 22 cm s motivem kostelíčku a LED svíčkou na baterie potěší svým nostalgickým vzhledem. Ideální jako vánoční dekorace nebo milý dárek.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/d31b3c5b-c838-493a-9236-ad92fb5efee4.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/plechova-lucerna-s-kostelickem-xx8324040.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-XX8324040-1</CODE>
+    <EAN>8720573637305</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>249.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Bílá lucerna s kostelíčkem a LED svíčkou – kouzlo vanoc</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Kouzlo Vánoc je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční pohodu. Plastová lucerna o výšce 22 cm s motivem kostelíčku a LED…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Kouzlo Vánoc je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční pohodu. Plastová lucerna o výšce 22 cm s motivem kostelíčku a LED svíčkou na baterie zaujme svým nostalgickým vzhledem. Ideální jako vánoční dekorace nebo milý dárek pro vaše blízké.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/5026eaa3-b730-4644-ba4b-6a5c458fa96f.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/plechova-lucerna-s-kostelickem-xx8324040.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-XX8324040-1-1</CODE>
+    <EAN>8720573637305</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>249.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Dárkový box Pro báječnou maminku – sprchový gel 250 ml, tělový krém, svíčka, krém na ruce</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Dárkový box – Pro báječnou maminku je krásným dárkem plným voňavé péče a relaxace. Sada obsahuje sprchový gel 250 ml, tělový krém, svíčku a krém na ruce. Dárkové balení s milým věnováním potěší…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Dárkový box – Pro báječnou maminku je krásným dárkem plným voňavé péče a relaxace. Sada obsahuje sprchový gel 250 ml, tělový krém, svíčku a krém na ruce. Dárkové balení s milým věnováním potěší každou maminku k narozeninám, svátku, Dni matek nebo jen tak pro radost.&lt;/p&gt;</DESCRIPTION>
@@ -54432,32 +54355,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Šumivá a pěnivá bomba do vany 115 g – Bublinky štěstí</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Bublinky štěstí 115 g jsou šumivá pěnivá bomba do vany ve tvaru lahve. Bílá bomba s ozdobným štítkem na černozlaté kartě působí slavnostně a hodí se jako drobný dárek k přání.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Bublinky štěstí 115 g&lt;/strong&gt; jsou šumivá pěnivá bomba do vany ve tvaru lahve. Bílá bomba s ozdobným štítkem na černozlaté kartě působí slavnostně a hodí se jako drobný dárek k přání.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260482-pozadi-1000.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260482-samotna-bomba-1000.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260482</CODE>
-    <EAN>8595590738782</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>129.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Šumivá a pěnivá bomba do vany 115 g – Bublináda Limetka</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Bublináda Limetka 115 g zaujme žlutou barvou a limetkovým motivem. Šumivá pěnivá bomba do vany ve tvaru lahve je umístěná na zelené kartě a hodí se jako hravá dárková drobnost.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Bublináda Limetka 115 g&lt;/strong&gt; zaujme žlutou barvou a limetkovým motivem. Šumivá pěnivá bomba do vany ve tvaru lahve je umístěná na zelené kartě a hodí se jako hravá dárková drobnost.&lt;/p&gt;</DESCRIPTION>
@@ -54476,33 +54373,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </IMAGES>
     <CODE>BG-BC260485</CODE>
     <EAN>8595590738812</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>129.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Šumivá a pěnivá bomba do vany 95 g – Energie do vany, oranžová</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Energie do vany – oranžová 95 g je šumivá pěnivá bomba ve tvaru plechovky. Oranžová karta s bleskem a vodními motivy podtrhuje její výrazný, hravý design.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Energie do vany – oranžová 95 g&lt;/strong&gt; je šumivá pěnivá bomba ve tvaru plechovky. Oranžová karta s bleskem a vodními motivy podtrhuje její výrazný, hravý design.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260487_8595590738836.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260487_8595590738836-2.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260487-samotna-bomba-1000.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260487</CODE>
-    <EAN>8595590738836</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>129.00</PRICE_VAT>
@@ -54593,33 +54463,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Pěnivá a šumivá bomba do koupele 100 g Spa Ritual - pivoňka (blistr)</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Pivoňky kvetou pár týdnů v roce, tahle růžová lahvička Spa Rituál ale voní po nich kdykoli. Koupelová bomba vážící 100 g se po vhození do vody rozsyčí, provoní koupelnu květinami a na hladině vytvoří…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Pivoňky kvetou pár týdnů v roce, tahle růžová lahvička Spa Rituál ale voní po nich kdykoli. Koupelová bomba vážící 100 g se po vhození do vody rozsyčí, provoní koupelnu květinami a na hladině vytvoří jemnou pěnu. Hodí se na romantický večer i jako malá pozornost.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260473_8595590738690-3.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260473_8595590738690.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260473_8595590738690-2.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260473</CODE>
-    <EAN>8595590738690</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>129.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Pěnivá a šumivá bomba do koupele 95 g - vánoční kapr</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Kapr ve vaně k českým Vánocům patří – tenhle ale neplave, šumí. Oranžová šumivá a pěnivá koule do koupele ve tvaru kapra váží 95 g, ve vodě se rozpustí a udělá jemnou pěnu. Ručně ji tvarujeme v naší dílně v Česku.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Kapr ve vaně k českým Vánocům patří – tenhle ale neplave, šumí. Oranžová šumivá a pěnivá koule do koupele ve tvaru kapra váží 95 g, ve vodě se rozpustí a udělá jemnou pěnu. Ručně ji tvarujeme v naší dílně v Česku.&lt;/p&gt;</DESCRIPTION>
@@ -54644,6 +54487,319 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Kosmetická sada kniha pro hasiče – sprchový gel 250 ml a šampon 250 ml</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dárkové balení kosmetiky - pro hasiče. Kosmetický dárkový balíček - sprchový gel 250 ml a vlasový šampon 250 ml s olivovým olejem - v netradičním balení - kniha pro hasiče. Po odklopení přední strany…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Dárkové balení kosmetiky - pro hasiče. Kosmetický dárkový balíček - sprchový gel 250 ml a vlasový šampon 250 ml s olivovým olejem - v netradičním balení - kniha pro hasiče. Po odklopení přední strany krabičky si můžete přečíst několik krátkých hasičských vtipů.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC126027-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2014/09/BC126027_KNIHA_HASIC_C.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/09/BC126027_KNIHA_HASIC_OP.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2018/09/BC126027s_gel_HASIC_50x120_PE-.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2018/09/BC126027v_sampon_HASIC_50x120_PE-.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2018/09/BC126027_KNIHA_HASIC.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC126027</CODE>
+    <EAN>8595590775329</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>119.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Plechový dárkový koš - s arganovým olejem</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Kovový dárkový koš s kosmetikou s arganovým olejem obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý kosmetický dárek pro ženu k narozeninám, k…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Kovový dárkový koš s kosmetikou s arganovým olejem obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý kosmetický dárek pro ženu k narozeninám, k svátku, pro radost nebo k Vánocům, navíc s praktickým plechovým boxem.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Herbs</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/86289886-f229-452a-8978-9ce2edfeba12.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200140-darkovy-plechovy-box-argan.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055005-argan-pena-do-koupele.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055003-argan-sampon.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055002-argan-sprchovy-gel.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC055006-argan-tuhe-mydlo.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC200140</CODE>
+    <EAN>8595590790667</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>699.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dekorační obrázek 20 x 35 cm - Kuchyně</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 20 x 35 cm - Kuchyně. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 20 x 35 cm - Kuchyně. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC210290-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC210290-2.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC210290</CODE>
+    <EAN>8595590709614</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>599.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dekorační obrázek 30 x 30 cm - Chaos</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 30 x 30 cm - Chaos Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 30 x 30 cm - Chaos Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC210294-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC210294-2.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC210294</CODE>
+    <EAN>8595590709652</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>599.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dekorační obrázek 30 x 30 cm - To jsme my</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 30 x 30 cm - To jsme my. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Home Decor - dekorační obraz na zavěšení 30 x 30 cm - To jsme my. Krásná dekorace do domu, bytu nebo na chalupu.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC210295-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/09/BC210295-2.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC210295</CODE>
+    <EAN>8595590709669</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>599.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dárková bedna - Dokonalá Koupel</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Bedna plná nezbytností pro dokonalou koupel. Samotnou bednu pak můžete použít třeba na kosmetiku v koupelně. Dárková bedna obsahuje: Mycí žínka na dřevěné tyčce Houbička na mytí Koupací masážní…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>Bedna plná nezbytností pro dokonalou koupel. Samotnou bednu pak můžete použít třeba na kosmetiku v koupelně.
+
+Dárková bedna obsahuje:
+&lt;ul&gt;
+ &lt;li&gt;Mycí žínka na dřevěné tyčce&lt;/li&gt;
+ &lt;li&gt;Houbička na mytí&lt;/li&gt;
+ &lt;li&gt;Koupací masážní rukavice&lt;/li&gt;
+ &lt;li&gt;Šumivá pěnivá bomba do koupele Regenerace- 100 g&lt;/li&gt;
+ &lt;li&gt;Dávkovač na mýdlo&lt;/li&gt;
+ &lt;li&gt;Svíčka ve skle&lt;/li&gt;
+&lt;/ul&gt;</DESCRIPTION>
+    <MANUFACTURER>Daruj Bednu</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC220157-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/BC210258_dakrove_baleni_do_koupele_B.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/BC210258_dakrove_baleni_do_koupele.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/bedna-lazen3.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/bedna-lazne.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/10/bedna-lazen2.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC220157</CODE>
+    <EAN>8595590773240</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>1099.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Aroma lampa s vonnými vosky pro babičku</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Nádherná aroma lampa pro babičku s kvalitními vonnými vosky.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Nádherná aroma lampa pro babičku s kvalitními vonnými vosky.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/67d91e03-fac0-41ba-a1ce-fa83399aba34.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240152_svicen_babicka_A-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/BC240152_svicen_babicka_B-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/10/vonny-vosk.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC240152</CODE>
+    <EAN>8595590728233</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>269.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vonná svíčka v porcelánu - Anděl štěstí</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Anděl štěstí je elegantní a voňavý dárek s krásným symbolickým motivem anděla, který představuje štěstí, ochranu a pozitivní energii. Spojení jemného světla svíčky a…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Vonná svíčka v porcelánu – Anděl štěstí je elegantní a voňavý dárek s krásným symbolickým motivem anděla, který představuje štěstí, ochranu a pozitivní energii. Spojení jemného světla svíčky a porcelánové nádobky vytváří příjemnou atmosféru domova. Originální dárek pro vaše blízké k narozeninám, svátku, Vánocům nebo jednoduše jako milé přání štěstí.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260362-1.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-13-at-11.59.37.jpeg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260362.png</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260362</CODE>
+    <EAN>8595590737587</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>199.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Šumivá a pěnivá bomba do vany 115 g – Bublinky štěstí</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Bublinky štěstí 115 g jsou šumivá pěnivá bomba do vany ve tvaru lahve. Bílá bomba s ozdobným štítkem na černozlaté kartě působí slavnostně a hodí se jako drobný dárek k přání.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Bublinky štěstí 115 g&lt;/strong&gt; jsou šumivá pěnivá bomba do vany ve tvaru lahve. Bílá bomba s ozdobným štítkem na černozlaté kartě působí slavnostně a hodí se jako drobný dárek k přání.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260482-pozadi-1000.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260482-samotna-bomba-1000.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260482</CODE>
+    <EAN>8595590738782</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>129.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Šumivá a pěnivá bomba do vany 95 g – Energie do vany, oranžová</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Energie do vany – oranžová 95 g je šumivá pěnivá bomba ve tvaru plechovky. Oranžová karta s bleskem a vodními motivy podtrhuje její výrazný, hravý design.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;&lt;strong&gt;Energie do vany – oranžová 95 g&lt;/strong&gt; je šumivá pěnivá bomba ve tvaru plechovky. Oranžová karta s bleskem a vodními motivy podtrhuje její výrazný, hravý design.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260487_8595590738836.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260487_8595590738836-2.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC260487-samotna-bomba-1000.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260487</CODE>
+    <EAN>8595590738836</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>129.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Pěnivá a šumivá bomba do koupele 100 g Spa Ritual - pivoňka (blistr)</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Pivoňky kvetou pár týdnů v roce, tahle růžová lahvička Spa Rituál ale voní po nich kdykoli. Koupelová bomba vážící 100 g se po vhození do vody rozsyčí, provoní koupelnu květinami a na hladině vytvoří…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Pivoňky kvetou pár týdnů v roce, tahle růžová lahvička Spa Rituál ale voní po nich kdykoli. Koupelová bomba vážící 100 g se po vhození do vody rozsyčí, provoní koupelnu květinami a na hladině vytvoří jemnou pěnu. Hodí se na romantický večer i jako malá pozornost.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Jedem Bomby</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260473_8595590738690-3.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260473_8595590738690.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/12/BC260473_8595590738690-2.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260473</CODE>
+    <EAN>8595590738690</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>129.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -55816,32 +55972,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Bytový parfém 200 ml - dobrou noc (eukalyptus, lavender, cedar wood)</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Dobrou noc (eukalyptus, levandule, cedrové dřevo) je elegantní vůně do domácnosti, která spojuje svěží eukalyptus, jemnou levanduli a hřejivé cedrové dřevo. Ideální pro…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Dobrou noc (eukalyptus, levandule, cedrové dřevo) je elegantní vůně do domácnosti, která spojuje svěží eukalyptus, jemnou levanduli a hřejivé cedrové dřevo. Ideální pro vytvoření klidné a útulné atmosféry při večerním odpočinku. Krásný voňavý dárek pro každého, kdo miluje chvíle relaxace a domácí pohody.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260297-1.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260297.png</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260297</CODE>
-    <EAN>8595590736900</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>139.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Kosmetická sada - kniha pro vojáka – gel 250 ml a šampon 250 ml</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Dárkové balení kosmetiky pro vojáka - manuál opravdového vojáka. Kosmetický balíček v netradičním balení - kniha - obsahuje sprchový gel a vlasový šampon. Po odklopení přední strany krabičky si…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Dárkové balení kosmetiky pro vojáka - manuál opravdového vojáka. Kosmetický balíček v netradičním balení - kniha - obsahuje sprchový gel a vlasový šampon. Po odklopení přední strany krabičky si můžete přečíst několik krátkých vojenských vtipů.  Krásný dárek pro muže i ženy, kteří slouží v armádě nebo mají rádi vojenskou tématiku.&lt;/p&gt;</DESCRIPTION>
@@ -55891,32 +56021,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>399.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Bílá lucerna s kostelíčkem a LED svíčkou – Vánoční pohoda</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Vánoční pohoda je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční atmosféru. Plastová lucerna o výšce 22 cm s motivem kostelíčku…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Vánoční pohoda je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční atmosféru. Plastová lucerna o výšce 22 cm s motivem kostelíčku a LED svíčkou na baterie potěší svým nostalgickým vzhledem. Dostupná ve třech variantách.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/f6f394d5-a3f0-45f6-b6b9-74dca86c98e4.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/plechova-lucerna-s-kostelickem-xx8324040.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-XX8324040</CODE>
-    <EAN>8720573637305</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>249.00</PRICE_VAT>
     <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
       <AMOUNT>0</AMOUNT>
@@ -56075,84 +56179,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>169.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Bytový parfém 200 ml - domácí pohoda (mandarin, jasmin, vanilla)</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Domácí pohoda (mandarinka, jasmín, vanilka) je příjemná vůně do domácnosti, která spojuje svěží tóny mandarinky, jemný květinový jasmín a sladkou hřejivou vanilku. Harmonická…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Domácí pohoda (mandarinka, jasmín, vanilka) je příjemná vůně do domácnosti, která spojuje svěží tóny mandarinky, jemný květinový jasmín a sladkou hřejivou vanilku. Harmonická vonná kompozice pomůže vytvořit útulnou atmosféru plnou klidu a pohody. Krásný voňavý dárek pro každého, kdo miluje příjemné chvíle doma.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260298-1.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260298.png</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260298</CODE>
-    <EAN>8595590736917</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>139.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Bílá lucerna s kostelíčkem a LED svíčkou – Vánoční světlo</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Vánoční světlo je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční atmosféru. Plastová lucerna o výšce 22 cm s motivem kostelíčku…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Vánoční světlo je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční atmosféru. Plastová lucerna o výšce 22 cm s motivem kostelíčku a LED svíčkou na baterie potěší svým nostalgickým vzhledem. Ideální jako vánoční dekorace nebo milý dárek.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/d31b3c5b-c838-493a-9236-ad92fb5efee4.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/plechova-lucerna-s-kostelickem-xx8324040.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-XX8324040-1</CODE>
-    <EAN>8720573637305</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>249.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Bílá lucerna s kostelíčkem a LED svíčkou – kouzlo vanoc</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Kouzlo Vánoc je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční pohodu. Plastová lucerna o výšce 22 cm s motivem kostelíčku a LED…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Kouzlo Vánoc je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční pohodu. Plastová lucerna o výšce 22 cm s motivem kostelíčku a LED svíčkou na baterie zaujme svým nostalgickým vzhledem. Ideální jako vánoční dekorace nebo milý dárek pro vaše blízké.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/5026eaa3-b730-4644-ba4b-6a5c458fa96f.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/plechova-lucerna-s-kostelickem-xx8324040.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-XX8324040-1-1</CODE>
-    <EAN>8720573637305</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>249.00</PRICE_VAT>
     <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
       <AMOUNT>0</AMOUNT>
@@ -56779,32 +56805,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>149.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Bytový parfém 200 ml - krásné Vánoce (bergamot, amber, sandalwood)</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Krásné Vánoce (bergamot, amber, sandalwood) je elegantní vůně do domácnosti, která spojuje svěží tóny bergamotu, hřejivou ambru a jemné santalové dřevo. Krásný voňavý doplněk…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Bytový parfém 200 ml – Krásné Vánoce (bergamot, amber, sandalwood) je elegantní vůně do domácnosti, která spojuje svěží tóny bergamotu, hřejivou ambru a jemné santalové dřevo. Krásný voňavý doplněk pro vytvoření útulné vánoční atmosféry i originální dárek pro vaše blízké.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260296-1.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260296.png</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260296</CODE>
-    <EAN>8595590736894</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>139.00</PRICE_VAT>
     <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
       <AMOUNT>0</AMOUNT>
