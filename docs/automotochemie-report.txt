@@ -1,13 +1,13 @@
 Dodavatel: Automotochemie (Drive)
 Položek ve feedu dodavatele: 1176
-Produktů ve výstupu: 896 (z toho bez skladu: 168)
-Cena z doporučené/prodejní ceny dodavatele: 0, cena z koeficientu: 896
+Produktů ve výstupu: 897 (z toho bez skladu: 169)
+Cena z doporučené/prodejní ceny dodavatele: 0, cena z koeficientu: 897
 Zboží jen pro dospělé (18+): 0
-Viditelnost v e-shopu: {'visible': 728, 'hidden': 168}
+Viditelnost v e-shopu: {'visible': 728, 'hidden': 169}
 Ruční ceny z ceny-rucne.csv: 0
 Zmizelo z feedu dodavatele – ponecháno se skladem 0: 0, vypuštěno po lhůtě: 0
 
-Vyřazené položky (280):
+Vyřazené položky (279):
   - CS10P Přísada pro utěsnění chladící soustavy - kapalina (355 ml) – nákupní cena je 0 nebo chybí
   - 21304 Těsnící přísada do posilovače řízení (355 ml) – nákupní cena je 0 nebo chybí
   - 15209 Kompletní ošetření palivové soustavy diesel na 132 litrů phm (355 ml) – nákupní cena je 0 nebo chybí
@@ -231,7 +231,6 @@ Vyřazené položky (280):
   - 80014 PX Red Cut Gasket Coating - NEW N040 – nákupní cena je 0 nebo chybí
   - 80016 PX Form Gasket Sealant - NEW N041 – nákupní cena je 0 nebo chybí
   - 85420 PX PS Gasket Dressing - NEW N042 – nákupní cena je 0 nebo chybí
-  - N044 N044 – chybí název (jen kód)
   - N045 N045 – chybí název (jen kód)
   - N046 N046 – chybí název (jen kód)
   - N047 N047 – chybí název (jen kód)
@@ -291,4 +290,5 @@ Vyřazené položky (280):
 
 Označeno jako 18+ (0) – zkontrolujte:
 
-Nezařazené do kategorie – spadly do 'Ke kontrole' (0):
+Nezařazené do kategorie – spadly do 'Ke kontrole' (1):
+  - SD0949 SD Little Bottle - Oud (5 m) (kategorie dodavatele: Kategorie produktů | PŘIPRAVUJEME)
