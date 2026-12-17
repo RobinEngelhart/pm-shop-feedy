@@ -132155,4 +132155,75 @@ TORX: T15, T20, T25, T30&lt;!--TgQPHd||||[]--&gt;&lt;!--TgQPHd||||[]--&gt;&lt;br
       <AMOUNT>5</AMOUNT>
     </STOCK>
   </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Sada na opravu bezdušových pneumatik - Compass 09419</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Sada na rychlou opravu bezdušových pneumatik&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Sada na rychlou opravu bezdušových pneumatik bez nutnosti demontáže pláště z disku. Tato sada je vhodná jak pro automobily, tak pro motocykly, čtyřkolky a další bezdušové pneumatiky.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Návod k použití:&lt;/strong&gt;&lt;br /&gt;
+&lt;strong&gt;1.&lt;/strong&gt; Najděte místo, kde je pneumatika propíchnutá a odstraňte předmět, který způsobil porušení (pokud je ještě v pneumatice).&lt;br /&gt;
+&lt;strong&gt;2.&lt;/strong&gt; Do otvoru zasuňte průtažník (šídlo / vrták), a následně ho protahujte směrem nahoru a dolu - do doby než bude snadno procházet otvorem - tímto je otvor vyčištěn a připraven.&lt;br /&gt;
+&lt;strong&gt;3.&lt;/strong&gt; Knot zbavený ochranné fólie provlékněte otvorem vidlice a naneste na něj vulkanizační roztok.&lt;br /&gt;
+&lt;strong&gt;4.&lt;/strong&gt; Zastrčte vidlici s nasazeným knotem do otvoru tak, aby jeho polovina zůstala z vnější strany pneu, poté otočte vidlicí o 1/4 a pomalu ji vytáhněte.&lt;br /&gt;
+&lt;strong&gt;5.&lt;/strong&gt; Odřízněte zbytek knotu co nejblíže k pneumatice.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Upozornění: Tuto soupravu lze použít pouze na opravy běhounu pneumatiky. Nelze požít na opravy bočnic pneumatiky. Méně zručný motorista by měl opravu svěřit odborné dílně.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Obsah balení:&lt;/strong&gt;&lt;br /&gt;
+průtažník (vrták)&lt;br /&gt;
+vidlice na knot&lt;br /&gt;
+3x opravný knot&lt;br /&gt;
+vulkanizační roztok&amp;nbsp;&lt;/p&gt;</DESCRIPTION>
+    <SUPPLIER>Automotochemie (Drive)</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Auto-moto &gt; Autodoplňky</CATEGORY>
+      <DEFAULT_CATEGORY>Auto-moto &gt; Autodoplňky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/09419a.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/09419.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/09419b.jpg</IMAGE>
+    </IMAGES>
+    <CODE>AC-09419</CODE>
+    <EAN>8591686094190</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>134.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Potah volantu omotávací - Compass 06425</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Černý omotávací potah volantu&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Potah je určen pro volanty osobních vozidel.&lt;/p&gt;
+
+&lt;p&gt;Potah se připevní na volant tak, že se prstenec potahu nasadí na obvod volantu a přiloženou tkaničkou se obmotá dokola.&lt;/p&gt;
+
+&lt;p&gt;Barva černá.&lt;/p&gt;</DESCRIPTION>
+    <SUPPLIER>Automotochemie (Drive)</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Auto-moto &gt; Autodoplňky</CATEGORY>
+      <DEFAULT_CATEGORY>Auto-moto &gt; Autodoplňky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/06425_1.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/06425.jpg</IMAGE>
+      <IMAGE>https://img.automotochemie.cz/images/Obr%C3%A1zky/V%C3%BDprodej/06425_3.jpg</IMAGE>
+    </IMAGES>
+    <CODE>AC-06425</CODE>
+    <EAN>8591686064254</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>124.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
 </SHOP>
