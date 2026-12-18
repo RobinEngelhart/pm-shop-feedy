@@ -25267,33 +25267,6 @@ Kosmetika obsahuje parfém pačule - je to vůně s výraznými zemitými, dřev
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Kameninový podtácek 10cm - pivní mok</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Kameninový podtácek pod sklenici či půllitr s pivem o průměru 10 cm s nápisem Dobrý mok. Život přidá mnohý rok. Břidlicová podložka pod hrnek, která ochrání váš stůl před zašpiněním a poškrábáním.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Kameninový podtácek pod sklenici či půllitr s pivem o průměru 10 cm s nápisem Dobrý mok. Život přidá mnohý rok. Břidlicová podložka pod hrnek, která ochrání váš stůl před zašpiněním a poškrábáním.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC190238-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC190238-podtacek-pivni-mok.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2019/10/BC190238_H_w.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC190238</CODE>
-    <EAN>8595590787254</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>49.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Osvěžovač vzduchu - bílá lilie</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Osvěžovat vzduchu 180 g s vůní bílá lilie k provonění interiéru vašeho bytu, domu nebo automobilu. Aroma difuzér je plný příjemné vůně k provonění vašeho domova.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Osvěžovat vzduchu 180 g s vůní bílá lilie k provonění interiéru vašeho bytu, domu nebo automobilu. Aroma difuzér je plný příjemné vůně k provonění vašeho domova.&lt;/p&gt;</DESCRIPTION>
@@ -40296,33 +40269,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Vonné Potpourri ve skle pro babičku</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Potpourri z vonných sušených květů a listů představuje snadný způsob, jak provonět váš domov.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Potpourri z vonných sušených květů a listů představuje snadný způsob, jak provonět váš domov.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/11/0837c93a-9d98-473f-aa27-d86418c4a20b.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/11/BC220266_potpourri_pro_babicku.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/11/POTPURRI-MIX-3-FOTO-ESHOP_1000x1000.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC220266</CODE>
-    <EAN>8595590774407</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>169.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Vonné Potpourri ve skle - Děkuji paní učitelko</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Potpourri z vonných sušených květů a listů představuje snadný způsob, jak provonět váš domov.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Potpourri z vonných sušených květů a listů představuje snadný způsob, jak provonět váš domov.&lt;/p&gt;</DESCRIPTION>
@@ -46166,32 +46112,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </IMAGES>
     <CODE>BG-BC240109</CODE>
     <EAN>8595590727724</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>139.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Potpourri 12 x 20 cm - krásné Vánoce</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Vánoční potpourri je kompozice vyrobená ze sušených okvětních lístků a éterických olejů. Zároveň je dokonalým dárkem pro vaše blízké na vánoční svátky.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Vánoční potpourri je kompozice vyrobená ze sušených okvětních lístků a éterických olejů. Zároveň je dokonalým dárkem pro vaše blízké na vánoční svátky.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC240110-vanoce-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/09/BC240110_w.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC240110</CODE>
-    <EAN>8595590727731</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>139.00</PRICE_VAT>
@@ -60816,36 +60736,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Vánoční kufřík XL - Andělské Vánoce</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Vánoční kufřík XL – Andělské Vánoce je originální dárková sada plná vánoční pohody a milých překvapení. Dekorativní červený kufřík se zimním motivem ukrývá roztomilého látkového andílka, kosmetické…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Vánoční kufřík XL – Andělské Vánoce je originální dárková sada plná vánoční pohody a milých překvapení. Dekorativní červený kufřík se zimním motivem ukrývá roztomilého látkového andílka, kosmetické produkty a srdíčko. Krásný vánoční dárek pro maminku, babičku, kamarádku nebo každého, komu chcete udělat radost.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/e02f8d98-9779-4e0f-83e7-65b3ca8b9437.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/7ffdfd80-c636-4a31-8a79-36eb7c4a90ae.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/b281e1ef-b145-4464-9a66-48bbd8b38b51.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-29-at-13.36.560.jpeg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-29-at-13.36.56.jpeg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-27-at-11.22.21.jpeg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260454</CODE>
-    <EAN>8595590738508</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>799.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Vánoční kufřík - Kouzlo Vánoc</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Vánoční kufřík – Kouzlo Vánoc je originální dárková sada plná vánočních překvapení. Elegantní červený kufřík ukrývá vonnou svíčku, vánoční ozdobu, schránku na dopisy Santovi, hřejivé ponožky, čaj a…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Vánoční kufřík – Kouzlo Vánoc je originální dárková sada plná vánočních překvapení. Elegantní červený kufřík ukrývá vonnou svíčku, vánoční ozdobu, schránku na dopisy Santovi, hřejivé ponožky, čaj a dekorativní rolničky. Krásný vánoční dárek pro rodinu, přátele i kolegy.&lt;/p&gt;</DESCRIPTION>
@@ -61141,6 +61031,116 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Kameninový podtácek 10cm - pivní mok</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Kameninový podtácek pod sklenici či půllitr s pivem o průměru 10 cm s nápisem Dobrý mok. Život přidá mnohý rok. Břidlicová podložka pod hrnek, která ochrání váš stůl před zašpiněním a poškrábáním.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Kameninový podtácek pod sklenici či půllitr s pivem o průměru 10 cm s nápisem Dobrý mok. Život přidá mnohý rok. Břidlicová podložka pod hrnek, která ochrání váš stůl před zašpiněním a poškrábáním.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Hrnky, půllitry a placatky</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/BC190238-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/09/BC190238-podtacek-pivni-mok.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2019/10/BC190238_H_w.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC190238</CODE>
+    <EAN>8595590787254</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>49.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vonné Potpourri ve skle pro babičku</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Potpourri z vonných sušených květů a listů představuje snadný způsob, jak provonět váš domov.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Potpourri z vonných sušených květů a listů představuje snadný způsob, jak provonět váš domov.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/11/0837c93a-9d98-473f-aa27-d86418c4a20b.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/11/BC220266_potpourri_pro_babicku.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2022/11/POTPURRI-MIX-3-FOTO-ESHOP_1000x1000.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC220266</CODE>
+    <EAN>8595590774407</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>169.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Potpourri 12 x 20 cm - krásné Vánoce</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Vánoční potpourri je kompozice vyrobená ze sušených okvětních lístků a éterických olejů. Zároveň je dokonalým dárkem pro vaše blízké na vánoční svátky.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Vánoční potpourri je kompozice vyrobená ze sušených okvětních lístků a éterických olejů. Zároveň je dokonalým dárkem pro vaše blízké na vánoční svátky.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC240110-vanoce-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2024/09/BC240110_w.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC240110</CODE>
+    <EAN>8595590727731</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>139.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Vánoční kufřík XL - Andělské Vánoce</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Vánoční kufřík XL – Andělské Vánoce je originální dárková sada plná vánoční pohody a milých překvapení. Dekorativní červený kufřík se zimním motivem ukrývá roztomilého látkového andílka, kosmetické…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Vánoční kufřík XL – Andělské Vánoce je originální dárková sada plná vánoční pohody a milých překvapení. Dekorativní červený kufřík se zimním motivem ukrývá roztomilého látkového andílka, kosmetické produkty a srdíčko. Krásný vánoční dárek pro maminku, babičku, kamarádku nebo každého, komu chcete udělat radost.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/e02f8d98-9779-4e0f-83e7-65b3ca8b9437.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/7ffdfd80-c636-4a31-8a79-36eb7c4a90ae.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/b281e1ef-b145-4464-9a66-48bbd8b38b51.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-29-at-13.36.560.jpeg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-29-at-13.36.56.jpeg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-27-at-11.22.21.jpeg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260454</CODE>
+    <EAN>8595590738508</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>799.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
