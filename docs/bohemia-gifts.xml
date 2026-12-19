@@ -10963,35 +10963,6 @@ Kosmetika obsahuje parfém pačule - je to vůně s výraznými zemitými, dřev
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Kosmetická sada - kniha pro policisty – gel 250 ml a šampon 250 ml</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Dárkové balení kosmetiky pro policisty. Kosmetický balíček v netradičním balení - kniha - obsahuje sprchový gel a vlasový šampon. Po odklopení přední strany krabičky si můžete přečíst několik…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Dárkové balení kosmetiky pro policisty. Kosmetický balíček v netradičním balení - kniha - obsahuje sprchový gel a vlasový šampon. Po odklopení přední strany krabičky si můžete přečíst několik krátkých plicejních vtipů.  Krásný originální dárek pro muže i ženy, kteří slouží u policie.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC200152-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200152_KNIHA_POLICIE_C.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200152-sada-pro-policisty-kniha.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200152s_gel_POLICIE_50x120_PE-.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200152v_sampon_POLICIE_50x120_PE-.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC200152</CODE>
-    <EAN>8595590791169</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>199.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Plechová dárkový koš s kosmetikou s konopným olejem</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Dárkový plechový box s konopnou kosmetikou obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele s konopným olejem. Skvělý dárek pro ženu k narozeninám, k…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Dárkový plechový box s konopnou kosmetikou obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele s konopným olejem. Skvělý dárek pro ženu k narozeninám, k svátku, pro radost nebo k Vánocům.&lt;/p&gt;</DESCRIPTION>
@@ -11009,32 +10980,6 @@ Kosmetika obsahuje parfém pačule - je to vůně s výraznými zemitými, dřev
     </IMAGES>
     <CODE>BG-BC200141</CODE>
     <EAN>8595590790674</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>699.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Plechový dárkový koš - levandule</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Plechový dárkový koš s kosmetikou s bylinnými extrakty a vůní levandule obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý dárek pro ženu k…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Plechový dárkový koš s kosmetikou s bylinnými extrakty a vůní levandule obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý dárek pro ženu k narozeninám, k svátku, pro radost nebo k Vánocům.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Herbs</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/d65c5fec-0d93-4ecd-a8ec-b6e4d3f72a7c.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200183-darkovy-plechovy-box-levandule.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC200183</CODE>
-    <EAN>8595590790711</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>699.00</PRICE_VAT>
@@ -22001,35 +21946,6 @@ Kosmetika obsahuje parfém pačule - je to vůně s výraznými zemitými, dřev
     <CURRENCY>CZK</CURRENCY>
     <VAT>12.00</VAT>
     <PRICE_VAT>39.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dřevěná dárková bedna XXL - moje maminka je krásná</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Originální dárek pro maminku k narozeninám nebo ke Dni matek. Dřevěná dárková bedna obsahuje dekorační srdce, svíčku ve skle, šumivou a pěnivou bombu do vany, originální hrnek, tekuté mýdlo a tuhé mýdlo.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Originální dárek pro maminku k narozeninám nebo ke Dni matek. Dřevěná dárková bedna obsahuje dekorační srdce, svíčku ve skle, šumivou a pěnivou bombu do vany, originální hrnek, tekuté mýdlo a tuhé mýdlo.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Daruj Bednu</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/51b457b4-6006-4ade-8b51-efd6d5ac096a.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_D.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_C.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_B.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_A.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC210090</CODE>
-    <EAN>8595590792876</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>899.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
@@ -54431,6 +54347,90 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Kosmetická sada - kniha pro policisty – gel 250 ml a šampon 250 ml</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Dárkové balení kosmetiky pro policisty. Kosmetický balíček v netradičním balení - kniha - obsahuje sprchový gel a vlasový šampon. Po odklopení přední strany krabičky si můžete přečíst několik…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Dárkové balení kosmetiky pro policisty. Kosmetický balíček v netradičním balení - kniha - obsahuje sprchový gel a vlasový šampon. Po odklopení přední strany krabičky si můžete přečíst několik krátkých plicejních vtipů.  Krásný originální dárek pro muže i ženy, kteří slouží u policie.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC200152-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200152_KNIHA_POLICIE_C.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200152-sada-pro-policisty-kniha.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200152s_gel_POLICIE_50x120_PE-.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200152v_sampon_POLICIE_50x120_PE-.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC200152</CODE>
+    <EAN>8595590791169</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>199.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Plechový dárkový koš - levandule</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Plechový dárkový koš s kosmetikou s bylinnými extrakty a vůní levandule obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý dárek pro ženu k…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Plechový dárkový koš s kosmetikou s bylinnými extrakty a vůní levandule obsahuje sprchový gel, vlasový šampon, koupelovou pěnu, toaletní mýdlo a šumivou bombu do koupele. Skvělý dárek pro ženu k narozeninám, k svátku, pro radost nebo k Vánocům.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Herbs</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/d65c5fec-0d93-4ecd-a8ec-b6e4d3f72a7c.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2020/10/BC200183-darkovy-plechovy-box-levandule.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC200183</CODE>
+    <EAN>8595590790711</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>699.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Dřevěná dárková bedna XXL - moje maminka je krásná</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Originální dárek pro maminku k narozeninám nebo ke Dni matek. Dřevěná dárková bedna obsahuje dekorační srdce, svíčku ve skle, šumivou a pěnivou bombu do vany, originální hrnek, tekuté mýdlo a tuhé mýdlo.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Originální dárek pro maminku k narozeninám nebo ke Dni matek. Dřevěná dárková bedna obsahuje dekorační srdce, svíčku ve skle, šumivou a pěnivou bombu do vany, originální hrnek, tekuté mýdlo a tuhé mýdlo.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Daruj Bednu</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/51b457b4-6006-4ade-8b51-efd6d5ac096a.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_D.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_C.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_B.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_A.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC210090</CODE>
+    <EAN>8595590792876</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>899.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
