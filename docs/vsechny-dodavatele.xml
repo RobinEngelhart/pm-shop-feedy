@@ -28552,6 +28552,35 @@ Kosmetika obsahuje parfém pačule - je to vůně s výraznými zemitými, dřev
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Dřevěná dárková bedna XXL - moje maminka je krásná</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Originální dárek pro maminku k narozeninám nebo ke Dni matek. Dřevěná dárková bedna obsahuje dekorační srdce, svíčku ve skle, šumivou a pěnivou bombu do vany, originální hrnek, tekuté mýdlo a tuhé mýdlo.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Originální dárek pro maminku k narozeninám nebo ke Dni matek. Dřevěná dárková bedna obsahuje dekorační srdce, svíčku ve skle, šumivou a pěnivou bombu do vany, originální hrnek, tekuté mýdlo a tuhé mýdlo.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Daruj Bednu</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/51b457b4-6006-4ade-8b51-efd6d5ac096a.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_D.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_C.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_B.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_A.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC210090</CODE>
+    <EAN>8595590792876</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>899.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Dřevěný dárkový box - babičky dělají život krásnější</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Originální dárek pro babičku k narozeninám, k svátku nebo k Vánocům. Dřevěná dárková bedna obsahuje dekorační srdce, svíčku ve skle, šumivou a pěnivou bombu do vany, originální hrnek, tekuté mýdlo a malé tuhé mýdlo.&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Originální dárek pro babičku k narozeninám, k svátku nebo k Vánocům. Dřevěná dárková bedna obsahuje dekorační srdce, svíčku ve skle, šumivou a pěnivou bombu do vany, originální hrnek, tekuté mýdlo a malé tuhé mýdlo.&lt;/p&gt;</DESCRIPTION>
@@ -43038,35 +43067,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Nástěnný metr do pokojíčku - dřevěný</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Roztomilým a zároveň praktickým doplňkem do každého dětského pokojíčku, holčiček i chlapců, je tento dřevěný metr na stěnu v přírodní barvě s malovanými zvířátky. Medvídkový metr se stane ozdobou…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Roztomilým a zároveň praktickým doplňkem do každého dětského pokojíčku, holčiček i chlapců, je tento dřevěný metr na stěnu v přírodní barvě s malovanými zvířátky. Medvídkový metr se stane ozdobou každého dětského interiéru a zábavným pomocníkem pro sledování růstu vašich dětí. Metr je skládací a doplněn o rámečky na oblíbené fotografie.
-
-&amp;amp;nbsp;&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/HZ2005030-interier-1000x1000-1.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/dreveny-nastenny-metr-s-fotkami.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/dreveny-nastenny-metr-skladaci.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-HZ2005030</CODE>
-    <EAN>8720573559157</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>699.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Dřevěný vánoční louskáček 25 cm</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Vánoční dřevěný louskáček, který již tradičně patří k symbolům vánoc. Louskáček do vaší domácnosti přinese tu pravou vánoční atmosféru a bude mu to slušetkdekoliv, ať už ho postavíte přímo k…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Vánoční dřevěný louskáček, který již tradičně patří k symbolům vánoc. Louskáček do vaší domácnosti přinese tu pravou vánoční atmosféru a bude mu to slušetkdekoliv, ať už ho postavíte přímo k vánočnímu stromečku, ke krbu a nebo před dveře..&lt;/p&gt;</DESCRIPTION>
@@ -43331,35 +43331,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>249.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Čokoládové doutníky s vanilkovou příchutí 75 g</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Mléčná čokoláda Gianduja s lískovými oříšky a vanilkovou příchutí ve tvaru doutníků. Čokoládové doutníky jsou vynikající sladký dárek pro muže.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Mléčná čokoláda Gianduja s lískovými oříšky a vanilkovou příchutí ve tvaru doutníků. Čokoládové doutníky jsou vynikající sladký dárek pro muže.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Becky´s</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Sladkosti</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Sladkosti</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/e1c8e5b0-c039-45ba-b4d5-6b6a0ba2a68b.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/996257_cokoladovy_doutnik_D.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/996257_cokoladovy_doutnik_C.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/996257_cokoladovy_doutnik_A.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/996257_cokoladovy_doutnik_5.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-996257</CODE>
-    <EAN>8713305814983</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>12.00</VAT>
-    <PRICE_VAT>119.00</PRICE_VAT>
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
@@ -60950,6 +60921,64 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Nástěnný metr do pokojíčku - dřevěný</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Roztomilým a zároveň praktickým doplňkem do každého dětského pokojíčku, holčiček i chlapců, je tento dřevěný metr na stěnu v přírodní barvě s malovanými zvířátky. Medvídkový metr se stane ozdobou…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Roztomilým a zároveň praktickým doplňkem do každého dětského pokojíčku, holčiček i chlapců, je tento dřevěný metr na stěnu v přírodní barvě s malovanými zvířátky. Medvídkový metr se stane ozdobou každého dětského interiéru a zábavným pomocníkem pro sledování růstu vašich dětí. Metr je skládací a doplněn o rámečky na oblíbené fotografie.
+
+&amp;amp;nbsp;&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dekorace do bytu</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/11/HZ2005030-interier-1000x1000-1.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/dreveny-nastenny-metr-s-fotkami.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/dreveny-nastenny-metr-skladaci.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-HZ2005030</CODE>
+    <EAN>8720573559157</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>699.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Čokoládové doutníky s vanilkovou příchutí 75 g</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Mléčná čokoláda Gianduja s lískovými oříšky a vanilkovou příchutí ve tvaru doutníků. Čokoládové doutníky jsou vynikající sladký dárek pro muže.&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Mléčná čokoláda Gianduja s lískovými oříšky a vanilkovou příchutí ve tvaru doutníků. Čokoládové doutníky jsou vynikající sladký dárek pro muže.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Becky´s</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Sladkosti</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Sladkosti</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/e1c8e5b0-c039-45ba-b4d5-6b6a0ba2a68b.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/996257_cokoladovy_doutnik_D.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/996257_cokoladovy_doutnik_C.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/996257_cokoladovy_doutnik_A.jpg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/996257_cokoladovy_doutnik_5.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-996257</CODE>
+    <EAN>8713305814983</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>12.00</VAT>
+    <PRICE_VAT>119.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Kosmetická sada - kniha pro policisty – gel 250 ml a šampon 250 ml</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Dárkové balení kosmetiky pro policisty. Kosmetický balíček v netradičním balení - kniha - obsahuje sprchový gel a vlasový šampon. Po odklopení přední strany krabičky si můžete přečíst několik…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Dárkové balení kosmetiky pro policisty. Kosmetický balíček v netradičním balení - kniha - obsahuje sprchový gel a vlasový šampon. Po odklopení přední strany krabičky si můžete přečíst několik krátkých plicejních vtipů.  Krásný originální dárek pro muže i ženy, kteří slouží u policie.&lt;/p&gt;</DESCRIPTION>
@@ -60999,35 +61028,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
     <PRICE_VAT>699.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Dřevěná dárková bedna XXL - moje maminka je krásná</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Originální dárek pro maminku k narozeninám nebo ke Dni matek. Dřevěná dárková bedna obsahuje dekorační srdce, svíčku ve skle, šumivou a pěnivou bombu do vany, originální hrnek, tekuté mýdlo a tuhé mýdlo.&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Originální dárek pro maminku k narozeninám nebo ke Dni matek. Dřevěná dárková bedna obsahuje dekorační srdce, svíčku ve skle, šumivou a pěnivou bombu do vany, originální hrnek, tekuté mýdlo a tuhé mýdlo.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Daruj Bednu</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Dárkové bedny a sady</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/51b457b4-6006-4ade-8b51-efd6d5ac096a.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_D.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_C.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_B.jpg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2021/04/BC210090_A.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC210090</CODE>
-    <EAN>8595590792876</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>899.00</PRICE_VAT>
     <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
       <AMOUNT>0</AMOUNT>
