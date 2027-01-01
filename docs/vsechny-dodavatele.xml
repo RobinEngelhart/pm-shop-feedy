@@ -60064,6 +60064,32 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>Prodejní stojan 12x tuhá mýdla 100 g - nostalgická kolekce</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Prodejní stojan – 12× tuhá mýdla 100 g – nostalgická kolekce je krásná sada ručně vyráběných mýdel s romantickými ilustracemi inspirovanými starými pohlednicemi a kouzlem dávných časů. Každé mýdlo o…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Prodejní stojan – 12× tuhá mýdla 100 g – nostalgická kolekce je krásná sada ručně vyráběných mýdel s romantickými ilustracemi inspirovanými starými pohlednicemi a kouzlem dávných časů. Každé mýdlo o hmotnosti 100 g je zabaleno v dekorativním papírovém obalu s jemnými květinovými motivy a nostalgickými výjevy ze života dětí a rodiny. Součástí balení je praktický kartonový prodejní stojan, který umožňuje přehledné a atraktivní vystavení všech 12 mýdel. Ideální kolekce do dárkových obchodů, prodejen s kosmetikou a obchůdků s tradičními výrobky.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260397.jpeg</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260397-1.jpeg</IMAGE>
+    </IMAGES>
+    <CODE>BG-BC260397</CODE>
+    <EAN>8595590737938</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>949.00</PRICE_VAT>
+    <VISIBILITY>visible</VISIBILITY>
+    <STOCK>
+      <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>Tekuté mýdlo 250 ml v keramickém dávkovači - adventní klid (jablko a skořice)</NAME>
     <SHORT_DESCRIPTION>&lt;p&gt;Tekuté mýdlo 250 ml v keramickém dávkovači – zelené – Adventní klid (jablko a skořice) spojuje každodenní péči o ruce s příjemnou vánoční vůní. Kombinace jablka a skořice navozuje útulnou adventní…&lt;/p&gt;</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Tekuté mýdlo 250 ml v keramickém dávkovači – zelené – Adventní klid (jablko a skořice) spojuje každodenní péči o ruce s příjemnou vánoční vůní. Kombinace jablka a skořice navozuje útulnou adventní atmosféru. Elegantní zelený keramický dávkovač je krásným doplňkem koupelny nebo kuchyně a lze jej opakovaně doplňovat.&lt;/p&gt;</DESCRIPTION>
@@ -60470,32 +60496,6 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
       <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/plechova-lucerna-s-kostelickem-xx8324040.jpg</IMAGE>
     </IMAGES>
     <CODE>BG-XX8324040-1</CODE>
-    <EAN>8720573637305</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>249.00</PRICE_VAT>
-    <VISIBILITY>visible</VISIBILITY>
-    <STOCK>
-      <AMOUNT>5</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Bílá lucerna s kostelíčkem a LED svíčkou – kouzlo vanoc</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Kouzlo Vánoc je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční pohodu. Plastová lucerna o výšce 22 cm s motivem kostelíčku a LED…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Kouzlo Vánoc je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční pohodu. Plastová lucerna o výšce 22 cm s motivem kostelíčku a LED svíčkou na baterie zaujme svým nostalgickým vzhledem. Ideální jako vánoční dekorace nebo milý dárek pro vaše blízké.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/5026eaa3-b730-4644-ba4b-6a5c458fa96f.png</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/plechova-lucerna-s-kostelickem-xx8324040.jpg</IMAGE>
-    </IMAGES>
-    <CODE>BG-XX8324040-1-1</CODE>
     <EAN>8720573637305</EAN>
     <CURRENCY>CZK</CURRENCY>
     <VAT>21.00</VAT>
@@ -61078,6 +61078,32 @@ Použití: Šňůra je vhodná k aranžování květinových vazeb nebo ikeban. 
     <VISIBILITY>visible</VISIBILITY>
     <STOCK>
       <AMOUNT>5</AMOUNT>
+    </STOCK>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>Bílá lucerna s kostelíčkem a LED svíčkou – kouzlo vanoc</NAME>
+    <SHORT_DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Kouzlo Vánoc je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční pohodu. Plastová lucerna o výšce 22 cm s motivem kostelíčku a LED…&lt;/p&gt;</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Bílá lucerna s kostelíčkem a LED svíčkou – Kouzlo Vánoc je krásnou vánoční dekorací, která vnese do domova příjemné světlo a sváteční pohodu. Plastová lucerna o výšce 22 cm s motivem kostelíčku a LED svíčkou na baterie zaujme svým nostalgickým vzhledem. Ideální jako vánoční dekorace nebo milý dárek pro vaše blízké.&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
+    <SUPPLIER>Bohemia Gifts</SUPPLIER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CATEGORIES>
+      <CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</CATEGORY>
+      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Svíčky a vůně</DEFAULT_CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/5026eaa3-b730-4644-ba4b-6a5c458fa96f.png</IMAGE>
+      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2023/09/plechova-lucerna-s-kostelickem-xx8324040.jpg</IMAGE>
+    </IMAGES>
+    <CODE>BG-XX8324040-1-1</CODE>
+    <EAN>8720573637305</EAN>
+    <CURRENCY>CZK</CURRENCY>
+    <VAT>21.00</VAT>
+    <PRICE_VAT>249.00</PRICE_VAT>
+    <VISIBILITY>hidden</VISIBILITY>
+    <STOCK>
+      <AMOUNT>0</AMOUNT>
     </STOCK>
   </SHOPITEM>
   <SHOPITEM>
@@ -64851,32 +64877,6 @@ Je to jen drobný dárek od vás, ale velký výbuch radosti pro toho, kdo jej d
     <CURRENCY>CZK</CURRENCY>
     <VAT>12.00</VAT>
     <PRICE_VAT>179.00</PRICE_VAT>
-    <VISIBILITY>hidden</VISIBILITY>
-    <STOCK>
-      <AMOUNT>0</AMOUNT>
-    </STOCK>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Prodejní stojan 12x tuhá mýdla 100 g - nostalgická kolekce</NAME>
-    <SHORT_DESCRIPTION>&lt;p&gt;Prodejní stojan – 12× tuhá mýdla 100 g – nostalgická kolekce je krásná sada ručně vyráběných mýdel s romantickými ilustracemi inspirovanými starými pohlednicemi a kouzlem dávných časů. Každé mýdlo o…&lt;/p&gt;</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Prodejní stojan – 12× tuhá mýdla 100 g – nostalgická kolekce je krásná sada ručně vyráběných mýdel s romantickými ilustracemi inspirovanými starými pohlednicemi a kouzlem dávných časů. Každé mýdlo o hmotnosti 100 g je zabaleno v dekorativním papírovém obalu s jemnými květinovými motivy a nostalgickými výjevy ze života dětí a rodiny. Součástí balení je praktický kartonový prodejní stojan, který umožňuje přehledné a atraktivní vystavení všech 12 mýdel. Ideální kolekce do dárkových obchodů, prodejen s kosmetikou a obchůdků s tradičními výrobky.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Bohemia Gifts</MANUFACTURER>
-    <SUPPLIER>Bohemia Gifts</SUPPLIER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CATEGORIES>
-      <CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</CATEGORY>
-      <DEFAULT_CATEGORY>Dárky a dekorace &gt; Kosmetika a mýdla</DEFAULT_CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260397.jpeg</IMAGE>
-      <IMAGE>https://bohemiagifts.cz/wp-content/uploads/2026/10/BC260397-1.jpeg</IMAGE>
-    </IMAGES>
-    <CODE>BG-BC260397</CODE>
-    <EAN>8595590737938</EAN>
-    <CURRENCY>CZK</CURRENCY>
-    <VAT>21.00</VAT>
-    <PRICE_VAT>949.00</PRICE_VAT>
     <VISIBILITY>hidden</VISIBILITY>
     <STOCK>
       <AMOUNT>0</AMOUNT>
