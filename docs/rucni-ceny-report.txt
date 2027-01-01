@@ -1,6 +1,6 @@
 Ruční ceny – hlídání změn v e-shopu
 
-Poslední kontrola: 31. 12. 2026 21:22 UTC – OK – načteno 3558 cen z e-shopu
+Poslední kontrola: 01. 01. 2027 06:48 UTC – CHYBA – ceny z e-shopu se nepodařilo stáhnout (HTTPError)
 
 Nově zamčeno v posledním běhu (0):
 
